@@ -4537,7 +4537,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 543,
+    "comparison_size": 542,
     "contracted": true,
     "family": "franchise",
     "id": "91a5d15f1f2b1fc8",
@@ -4675,7 +4675,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 543,
+    "comparison_size": 542,
     "contracted": true,
     "family": "franchise",
     "id": "8328dc2d2dc26ac2",
@@ -50267,7 +50267,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 542,
+    "comparison_size": 541,
     "contracted": false,
     "family": "franchise",
     "id": "15be0bdb775731cb",
@@ -50437,7 +50437,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 543,
+    "comparison_size": 542,
     "contracted": true,
     "family": "franchise",
     "id": "878bf80531c872e8",
@@ -50619,7 +50619,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 543,
+    "comparison_size": 542,
     "contracted": true,
     "family": "franchise",
     "id": "ef770ffac187fbc7",
@@ -74193,7 +74193,7 @@
    "seasons_without_all_star_game": [
     "1998-99"
    ],
-   "split_season_records": 2220,
+   "split_season_records": 2221,
    "truncated_careers": 359
   },
   "record_count": 1322,
