@@ -3075,7 +3075,7 @@
   "Anthony Davis|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 566,
+    "comparison_size": 567,
     "contracted": false,
     "family": "cap_context",
     "id": "18d0d2ece0a36426",
@@ -3291,7 +3291,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14654,
+    "comparison_size": 14655,
     "contracted": false,
     "family": "cohort",
     "id": "97fafb703b2403dc",
@@ -3304,7 +3304,7 @@
      "value": 62587158
     },
     "rank": 3,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Anthony Davis' $58.5 million in 2026-27 is the third-highest single-season salary by a player from the United States, behind Stephen Curry and Stephen Curry.",
     "type": "approaches",
     "value": 58456566
@@ -3393,7 +3393,7 @@
   "Anthony Davis|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 341,
+    "comparison_size": 342,
     "contracted": true,
     "family": "cap_context",
     "id": "13baad1617b123cd",
@@ -3493,7 +3493,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14655,
+    "comparison_size": 14656,
     "contracted": true,
     "family": "cohort",
     "id": "2b69cb0edb39d5ee",
@@ -3506,7 +3506,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Anthony Davis' $62.8 million in 2027-28 would be the highest single-season salary by a player from the United States, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 62786682
@@ -4252,7 +4252,7 @@
      "value": 12015150
     },
     "rank": 1,
-    "scope_note": "Cohort of 96 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 96 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Austin Reaves' $12 million in 2023-24 tied the highest single-season salary in the 2021 draft class, matching Herb Jones' $12 million (2023-24).",
     "type": "ties",
     "value": 12015150
@@ -4379,7 +4379,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 391,
+    "comparison_size": 392,
     "contracted": true,
     "family": "cohort",
     "id": "0a4ebacabb676321",
@@ -4392,7 +4392,7 @@
      "value": 50105628
     },
     "rank": 5,
-    "scope_note": "Cohort of 99 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 99 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Austin Reaves' $43 million in 2027-28 would be the fifth-highest single-season salary in the 2021 draft class, behind Cade Cunningham's $50.1 million (2026-27).",
     "type": "approaches",
     "value": 42954030
@@ -4497,7 +4497,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 391,
+    "comparison_size": 392,
     "contracted": true,
     "family": "cohort",
     "id": "44fc3f97e958a7fa",
@@ -4510,7 +4510,7 @@
      "value": 50105628
     },
     "rank": 5,
-    "scope_note": "Cohort of 99 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 99 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Austin Reaves' $46.3 million in 2028-29 would be the fifth-highest single-season salary in the 2021 draft class, behind Cade Cunningham's $50.1 million (2026-27).",
     "type": "approaches",
     "value": 46253250
@@ -4635,7 +4635,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 391,
+    "comparison_size": 392,
     "contracted": true,
     "family": "cohort",
     "id": "a222448ea05e8d14",
@@ -4648,7 +4648,7 @@
      "value": 50105628
     },
     "rank": 3,
-    "scope_note": "Cohort of 99 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 99 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Austin Reaves' $49.6 million in 2029-30 would be the third-highest single-season salary in the 2021 draft class, behind Cade Cunningham and Evan Mobley.",
     "type": "approaches",
     "value": 49552470
@@ -5634,7 +5634,7 @@
      "value": 27696430
     },
     "rank": 1,
-    "scope_note": "Cohort of 30 players and 214 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 30 players and 215 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Ben Simmons' $30.6 million in 2020-21 was the highest single-season salary among players out of LSU, passing Shaquille O'Neal's $27.7 million (2004-05).",
     "type": "sets",
     "value": 30559200
@@ -5736,7 +5736,7 @@
      "value": 30559200
     },
     "rank": 1,
-    "scope_note": "Cohort of 33 players and 214 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 33 players and 215 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Ben Simmons' $33 million in 2021-22 was the highest single-season salary among players out of LSU, breaking his own mark of $30.6 million in 2020-21.",
     "type": "sets",
     "value": 33003936
@@ -5834,7 +5834,7 @@
      "value": 33003936
     },
     "rank": 1,
-    "scope_note": "Cohort of 35 players and 214 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 35 players and 215 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Ben Simmons' $35.4 million in 2022-23 was the highest single-season salary among players out of LSU, breaking his own mark of $33 million in 2021-22.",
     "type": "sets",
     "value": 35448672
@@ -5948,7 +5948,7 @@
      "value": 35448672
     },
     "rank": 1,
-    "scope_note": "Cohort of 36 players and 214 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 36 players and 215 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Ben Simmons' $37.9 million in 2023-24 was the highest single-season salary among players out of LSU, breaking his own mark of $35.4 million in 2022-23.",
     "type": "sets",
     "value": 37893408
@@ -6026,7 +6026,7 @@
      "value": 37893408
     },
     "rank": 1,
-    "scope_note": "Cohort of 36 players and 214 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 36 players and 215 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Ben Simmons' $40.3 million in 2024-25 was the highest single-season salary among players out of LSU, breaking his own mark of $37.9 million in 2023-24.",
     "type": "sets",
     "value": 40338144
@@ -8772,7 +8772,7 @@
      "value": 8992080
     },
     "rank": 1,
-    "scope_note": "Cohort of 87 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 87 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Cade Cunningham's $10.1 million in 2021-22 was the highest single-season salary in the 2021 draft class, passing Jalen Green's $9 million (2021-22).",
     "type": "sets",
     "value": 10050120
@@ -8794,7 +8794,7 @@
      "value": 10050120
     },
     "rank": 1,
-    "scope_note": "Cohort of 91 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 91 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Cade Cunningham's $10.6 million in 2022-23 was the highest single-season salary in the 2021 draft class, breaking his own mark of $10.1 million in 2021-22.",
     "type": "sets",
     "value": 10552800
@@ -8816,7 +8816,7 @@
      "value": 12976362
     },
     "rank": 1,
-    "scope_note": "Cohort of 97 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 97 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Cade Cunningham's $13.9 million in 2024-25 was the highest single-season salary in the 2021 draft class, passing Austin Reaves' $13 million (2024-25).",
     "type": "sets",
     "value": 13940809
@@ -8878,7 +8878,7 @@
      "value": 46394100
     },
     "rank": 1,
-    "scope_note": "Cohort of 99 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 99 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Cade Cunningham's $46.4 million in 2025-26 tied the highest single-season salary in the 2021 draft class, matching Evan Mobley's $46.4 million (2025-26).",
     "type": "ties",
     "value": 46394100
@@ -9039,7 +9039,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 390,
+    "comparison_size": 391,
     "contracted": false,
     "family": "cohort",
     "id": "8e99c146cf66ca28",
@@ -9052,7 +9052,7 @@
      "value": 50105628
     },
     "rank": 1,
-    "scope_note": "Cohort of 99 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 99 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Cade Cunningham's $50.1 million in 2026-27 ties the highest single-season salary in the 2021 draft class, matching Evan Mobley's $50.1 million (2026-27).",
     "type": "ties",
     "value": 50105628
@@ -9137,7 +9137,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 391,
+    "comparison_size": 392,
     "contracted": true,
     "family": "cohort",
     "id": "c5a46afb73406a3a",
@@ -9150,7 +9150,7 @@
      "value": 50105628
     },
     "rank": 1,
-    "scope_note": "Cohort of 99 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 99 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Cade Cunningham's $53.8 million in 2027-28 would be the highest single-season salary in the 2021 draft class, breaking his own mark of $50.1 million in 2026-27.",
     "type": "sets",
     "value": 53817156
@@ -9271,7 +9271,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 391,
+    "comparison_size": 392,
     "contracted": true,
     "family": "cohort",
     "id": "0b3d1146ff543fac",
@@ -9284,7 +9284,7 @@
      "value": 50105628
     },
     "rank": 1,
-    "scope_note": "Cohort of 99 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 99 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Cade Cunningham's $57.5 million in 2028-29 would be the highest single-season salary in the 2021 draft class, breaking his own mark of $50.1 million in 2026-27.",
     "type": "sets",
     "value": 57528684
@@ -9311,7 +9311,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7624,
+    "comparison_size": 7625,
     "contracted": true,
     "family": "cohort",
     "id": "d0656558970a35a3",
@@ -9324,7 +9324,7 @@
      "value": 62587158
     },
     "rank": 4,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Cade Cunningham's $57.5 million in 2028-29 would be the fourth-highest single-season salary by a guard, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 57528684
@@ -9445,7 +9445,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 391,
+    "comparison_size": 392,
     "contracted": true,
     "family": "cohort",
     "id": "28f1d873a24c0fa0",
@@ -9458,7 +9458,7 @@
      "value": 50105628
     },
     "rank": 1,
-    "scope_note": "Cohort of 99 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 99 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Cade Cunningham's $61.2 million in 2029-30 would be the highest single-season salary in the 2021 draft class, breaking his own mark of $50.1 million in 2026-27.",
     "type": "sets",
     "value": 61240212
@@ -9485,7 +9485,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14655,
+    "comparison_size": 14656,
     "contracted": true,
     "family": "cohort",
     "id": "77ebda3ec17e8833",
@@ -9498,7 +9498,7 @@
      "value": 62587158
     },
     "rank": 2,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Cade Cunningham's $61.2 million in 2029-30 would be the second-highest single-season salary by a player from the United States, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 61240212
@@ -9545,7 +9545,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7624,
+    "comparison_size": 7625,
     "contracted": true,
     "family": "cohort",
     "id": "e4811d21ced33a42",
@@ -9558,7 +9558,7 @@
      "value": 62587158
     },
     "rank": 2,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Cade Cunningham's $61.2 million in 2029-30 would be the second-highest single-season salary by a guard, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 61240212
@@ -10317,7 +10317,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14655,
+    "comparison_size": 14656,
     "contracted": true,
     "family": "cohort",
     "id": "f8f5dc8d68036a74",
@@ -10330,7 +10330,7 @@
      "value": 62587158
     },
     "rank": 3,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Cason Wallace's $59.6 million in 2030-31 would be the third-highest single-season salary by a player from the United States, behind Stephen Curry and Stephen Curry.",
     "type": "approaches",
     "value": 59586207
@@ -10377,7 +10377,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7624,
+    "comparison_size": 7625,
     "contracted": true,
     "family": "cohort",
     "id": "2d1ca224a88dcf43",
@@ -10390,7 +10390,7 @@
      "value": 62587158
     },
     "rank": 3,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Cason Wallace's $59.6 million in 2030-31 would be the third-highest single-season salary by a guard, behind Stephen Curry and Stephen Curry.",
     "type": "approaches",
     "value": 59586207
@@ -14813,7 +14813,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7624,
+    "comparison_size": 7625,
     "contracted": true,
     "family": "cohort",
     "id": "0f911ad3356e2a59",
@@ -14826,7 +14826,7 @@
      "value": 62587158
     },
     "rank": 4,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "De'Aaron Fox's $57.4 million in 2028-29 would be the fourth-highest single-season salary by a guard, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 57406428
@@ -14971,7 +14971,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14655,
+    "comparison_size": 14656,
     "contracted": true,
     "family": "cohort",
     "id": "31bdac70149cf13c",
@@ -14984,7 +14984,7 @@
      "value": 62587158
     },
     "rank": 2,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "De'Aaron Fox's $61.4 million in 2029-30 would be the second-highest single-season salary by a player from the United States, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 61365492
@@ -15031,7 +15031,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7624,
+    "comparison_size": 7625,
     "contracted": true,
     "family": "cohort",
     "id": "e8ceddceb1cf6be1",
@@ -15044,7 +15044,7 @@
      "value": 62587158
     },
     "rank": 2,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "De'Aaron Fox's $61.4 million in 2029-30 would be the second-highest single-season salary by a guard, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 61365492
@@ -17781,7 +17781,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7623,
+    "comparison_size": 7624,
     "contracted": false,
     "family": "cohort",
     "id": "202e2433ce54305f",
@@ -17794,7 +17794,7 @@
      "value": 62587158
     },
     "rank": 4,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Devin Booker's $57.1 million in 2026-27 is the fourth-highest single-season salary by a guard, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 57078728
@@ -17823,7 +17823,7 @@
   "Devin Booker|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 341,
+    "comparison_size": 342,
     "contracted": true,
     "family": "cap_context",
     "id": "844cbfeeb60ff8fb",
@@ -17923,7 +17923,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14655,
+    "comparison_size": 14656,
     "contracted": true,
     "family": "cohort",
     "id": "eac31bc75c1e990b",
@@ -17936,7 +17936,7 @@
      "value": 62587158
     },
     "rank": 2,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Devin Booker's $61 million in 2027-28 would be the second-highest single-season salary by a player from the United States, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 61015192
@@ -17963,7 +17963,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7624,
+    "comparison_size": 7625,
     "contracted": true,
     "family": "cohort",
     "id": "27c2c7295af546bc",
@@ -17976,7 +17976,7 @@
      "value": 62587158
     },
     "rank": 2,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Devin Booker's $61 million in 2027-28 would be the second-highest single-season salary by a guard, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 61015192
@@ -18121,7 +18121,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14655,
+    "comparison_size": 14656,
     "contracted": true,
     "family": "cohort",
     "id": "fba5e5d7b98ba85b",
@@ -18134,7 +18134,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Devin Booker's $69.9 million in 2028-29 would be the highest single-season salary by a player from the United States, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 69877500
@@ -18161,7 +18161,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7624,
+    "comparison_size": 7625,
     "contracted": true,
     "family": "cohort",
     "id": "d582eed0cfa6a7cf",
@@ -18174,7 +18174,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Devin Booker's $69.9 million in 2028-29 would be the highest single-season salary by a guard, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 69877500
@@ -18335,7 +18335,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14655,
+    "comparison_size": 14656,
     "contracted": true,
     "family": "cohort",
     "id": "3544d7f507ef29a3",
@@ -18348,7 +18348,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Devin Booker's $75.5 million in 2029-30 would be the highest single-season salary by a player from the United States, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 75467700
@@ -18375,7 +18375,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7624,
+    "comparison_size": 7625,
     "contracted": true,
     "family": "cohort",
     "id": "3f986209d2adf2a5",
@@ -18388,7 +18388,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Devin Booker's $75.5 million in 2029-30 would be the highest single-season salary by a guard, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 75467700
@@ -20337,7 +20337,7 @@
   "Donovan Mitchell|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 341,
+    "comparison_size": 342,
     "contracted": true,
     "family": "cap_context",
     "id": "0e81d0acc6ef3279",
@@ -20469,7 +20469,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14655,
+    "comparison_size": 14656,
     "contracted": true,
     "family": "cohort",
     "id": "eaa84d53ed5b562b",
@@ -20482,7 +20482,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Donovan Mitchell's $63.5 million in 2027-28 would be the highest single-season salary by a player from the United States, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 63509985
@@ -20509,7 +20509,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7624,
+    "comparison_size": 7625,
     "contracted": true,
     "family": "cohort",
     "id": "10a5c25f8d45dce3",
@@ -20522,7 +20522,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Donovan Mitchell's $63.5 million in 2027-28 would be the highest single-season salary by a guard, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 63509985
@@ -20549,7 +20549,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 342,
+    "comparison_size": 343,
     "contracted": true,
     "family": "rank_shift",
     "id": "9e6cb24d74a117c7",
@@ -20667,7 +20667,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14655,
+    "comparison_size": 14656,
     "contracted": true,
     "family": "cohort",
     "id": "9a4825494c4b6df8",
@@ -20680,7 +20680,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Donovan Mitchell's $68.6 million in 2028-29 would be the highest single-season salary by a player from the United States, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 68590784
@@ -20707,7 +20707,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7624,
+    "comparison_size": 7625,
     "contracted": true,
     "family": "cohort",
     "id": "2084bc05d7e30f65",
@@ -20720,7 +20720,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Donovan Mitchell's $68.6 million in 2028-29 would be the highest single-season salary by a guard, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 68590784
@@ -20865,7 +20865,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14655,
+    "comparison_size": 14656,
     "contracted": true,
     "family": "cohort",
     "id": "29aab197efe5ea72",
@@ -20878,7 +20878,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Donovan Mitchell's $73.7 million in 2029-30 would be the highest single-season salary by a player from the United States, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 73671583
@@ -20905,7 +20905,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7624,
+    "comparison_size": 7625,
     "contracted": true,
     "family": "cohort",
     "id": "5aab644702ae5752",
@@ -20918,7 +20918,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Donovan Mitchell's $73.7 million in 2029-30 would be the highest single-season salary by a guard, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 73671583
@@ -21063,7 +21063,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14655,
+    "comparison_size": 14656,
     "contracted": true,
     "family": "cohort",
     "id": "9022a97505e8e23f",
@@ -21076,7 +21076,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Donovan Mitchell's $78.8 million in 2030-31 would be the highest single-season salary by a player from the United States, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 78752382
@@ -21103,7 +21103,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7624,
+    "comparison_size": 7625,
     "contracted": true,
     "family": "cohort",
     "id": "e74c984cfebd0cd5",
@@ -21116,7 +21116,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Donovan Mitchell's $78.8 million in 2030-31 would be the highest single-season salary by a guard, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 78752382
@@ -22462,7 +22462,7 @@
      "value": 46394100
     },
     "rank": 1,
-    "scope_note": "Cohort of 99 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 99 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Evan Mobley's $46.4 million in 2025-26 tied the highest single-season salary in the 2021 draft class, matching Cade Cunningham's $46.4 million (2025-26).",
     "type": "ties",
     "value": 46394100
@@ -22583,7 +22583,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 390,
+    "comparison_size": 391,
     "contracted": false,
     "family": "cohort",
     "id": "d963e36a72e35dee",
@@ -22596,7 +22596,7 @@
      "value": 50105628
     },
     "rank": 1,
-    "scope_note": "Cohort of 99 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 99 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Evan Mobley's $50.1 million in 2026-27 ties the highest single-season salary in the 2021 draft class, matching Cade Cunningham's $50.1 million (2026-27).",
     "type": "ties",
     "value": 50105628
@@ -22677,7 +22677,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 391,
+    "comparison_size": 392,
     "contracted": true,
     "family": "cohort",
     "id": "d6a5f1f1b8a74645",
@@ -22690,7 +22690,7 @@
      "value": 50105628
     },
     "rank": 1,
-    "scope_note": "Cohort of 99 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 99 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Evan Mobley's $53.8 million in 2027-28 would be the highest single-season salary in the 2021 draft class, ahead of Cade Cunningham's $50.1 million (2026-27).",
     "type": "sets",
     "value": 53817156
@@ -22755,7 +22755,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 391,
+    "comparison_size": 392,
     "contracted": true,
     "family": "cohort",
     "id": "89442d0258a73984",
@@ -22768,7 +22768,7 @@
      "value": 50105628
     },
     "rank": 1,
-    "scope_note": "Cohort of 99 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 99 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Evan Mobley's $57.5 million in 2028-29 would be the highest single-season salary in the 2021 draft class, ahead of Cade Cunningham's $50.1 million (2026-27).",
     "type": "sets",
     "value": 57528684
@@ -22925,7 +22925,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 391,
+    "comparison_size": 392,
     "contracted": true,
     "family": "cohort",
     "id": "2090712b39291ec2",
@@ -22938,7 +22938,7 @@
      "value": 50105628
     },
     "rank": 1,
-    "scope_note": "Cohort of 99 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 99 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Evan Mobley's $61.2 million in 2029-30 would be the highest single-season salary in the 2021 draft class, ahead of Cade Cunningham's $50.1 million (2026-27).",
     "type": "sets",
     "value": 61240212
@@ -22965,7 +22965,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14655,
+    "comparison_size": 14656,
     "contracted": true,
     "family": "cohort",
     "id": "b917a392ebe1b581",
@@ -22978,7 +22978,7 @@
      "value": 62587158
     },
     "rank": 2,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Evan Mobley's $61.2 million in 2029-30 would be the second-highest single-season salary by a player from the United States, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 61240212
@@ -23321,7 +23321,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 390,
+    "comparison_size": 391,
     "contracted": false,
     "family": "cohort",
     "id": "fc1e79e84c55027c",
@@ -23334,7 +23334,7 @@
      "value": 50105628
     },
     "rank": 5,
-    "scope_note": "Cohort of 99 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 99 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Franz Wagner's $41.8 million in 2026-27 is the fifth-highest single-season salary in the 2021 draft class, behind Cade Cunningham's $50.1 million (2026-27).",
     "type": "approaches",
     "value": 41754690
@@ -23463,7 +23463,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 391,
+    "comparison_size": 392,
     "contracted": true,
     "family": "cohort",
     "id": "c07dab993b43a4db",
@@ -23476,7 +23476,7 @@
      "value": 50105628
     },
     "rank": 5,
-    "scope_note": "Cohort of 99 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 99 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Franz Wagner's $44.8 million in 2027-28 would be the fifth-highest single-season salary in the 2021 draft class, behind Cade Cunningham's $50.1 million (2026-27).",
     "type": "approaches",
     "value": 44847630
@@ -23641,7 +23641,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 391,
+    "comparison_size": 392,
     "contracted": true,
     "family": "cohort",
     "id": "4dbd6c38a25017b8",
@@ -23654,7 +23654,7 @@
      "value": 50105628
     },
     "rank": 3,
-    "scope_note": "Cohort of 99 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 99 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Franz Wagner's $47.9 million in 2028-29 would be the third-highest single-season salary in the 2021 draft class, behind Cade Cunningham and Evan Mobley.",
     "type": "approaches",
     "value": 47940570
@@ -23819,7 +23819,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 391,
+    "comparison_size": 392,
     "contracted": true,
     "family": "cohort",
     "id": "7ce73921346ab4b1",
@@ -23832,7 +23832,7 @@
      "value": 50105628
     },
     "rank": 1,
-    "scope_note": "Cohort of 99 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 99 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Franz Wagner's $51 million in 2029-30 would be the highest single-season salary in the 2021 draft class, passing Cade Cunningham's $50.1 million (2026-27).",
     "type": "sets",
     "value": 51033510
@@ -25581,7 +25581,7 @@
   "Giannis Antetokounmpo|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 566,
+    "comparison_size": 567,
     "contracted": false,
     "family": "cap_context",
     "id": "303188806ec615d6",
@@ -25843,7 +25843,7 @@
   "Giannis Antetokounmpo|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 341,
+    "comparison_size": 342,
     "contracted": true,
     "family": "cap_context",
     "id": "cbefcca4fdeb673a",
@@ -27264,7 +27264,7 @@
      "value": 12015150
     },
     "rank": 1,
-    "scope_note": "Cohort of 96 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 96 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Herb Jones' $12 million in 2023-24 tied the highest single-season salary in the 2021 draft class, matching Austin Reaves' $12 million (2023-24).",
     "type": "ties",
     "value": 12015150
@@ -31761,7 +31761,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7624,
+    "comparison_size": 7625,
     "contracted": true,
     "family": "cohort",
     "id": "fa2a0b1934618904",
@@ -31774,7 +31774,7 @@
      "value": 62587158
     },
     "rank": 4,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Jamal Murray's $57.5 million in 2028-29 would be the fourth-highest single-season salary by a guard, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 57528684
@@ -32517,7 +32517,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 546,
+    "comparison_size": 547,
     "contracted": false,
     "family": "franchise",
     "id": "af20a69fd776a77b",
@@ -32557,7 +32557,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 21,
+    "comparison_size": 22,
     "contracted": false,
     "family": "rank_shift",
     "id": "9d69346620f53fa0",
@@ -32566,7 +32566,7 @@
     "margin": null,
     "previous_holder": null,
     "rank": 1,
-    "scope_note": "Same franchise in consecutive seasons. Roster of 21 players with a salary on file.",
+    "scope_note": "Same franchise in consecutive seasons. Roster of 22 players with a salary on file.",
     "text": "Jaren Jackson Jr is the Jazz's highest-paid player in 2026-27 after ranking second on the roster in 2025-26.",
     "type": "rank_shift",
     "value": 49000000
@@ -32651,7 +32651,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 547,
+    "comparison_size": 548,
     "contracted": true,
     "family": "franchise",
     "id": "33f4042daf576fed",
@@ -32769,7 +32769,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 547,
+    "comparison_size": 548,
     "contracted": true,
     "family": "franchise",
     "id": "a449cb932e7b80d5",
@@ -32903,7 +32903,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 547,
+    "comparison_size": 548,
     "contracted": true,
     "family": "franchise",
     "id": "4513fea44e63a275",
@@ -33687,7 +33687,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14654,
+    "comparison_size": 14655,
     "contracted": false,
     "family": "cohort",
     "id": "4cdac6d9d8c6c065",
@@ -33700,7 +33700,7 @@
      "value": 62587158
     },
     "rank": 5,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Jaylen Brown's $57.7 million in 2026-27 is the fifth-highest single-season salary by a player from the United States, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 57736350
@@ -33747,7 +33747,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7623,
+    "comparison_size": 7624,
     "contracted": false,
     "family": "cohort",
     "id": "e62dbdfba2b79be5",
@@ -33760,7 +33760,7 @@
      "value": 62587158
     },
     "rank": 3,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Jaylen Brown's $57.7 million in 2026-27 is the third-highest single-season salary by a guard, behind Stephen Curry and Stephen Curry.",
     "type": "approaches",
     "value": 57736350
@@ -33789,7 +33789,7 @@
   "Jaylen Brown|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 341,
+    "comparison_size": 342,
     "contracted": true,
     "family": "cap_context",
     "id": "6fd5fceac0976e72",
@@ -33885,7 +33885,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14655,
+    "comparison_size": 14656,
     "contracted": true,
     "family": "cohort",
     "id": "106d043421af2c76",
@@ -33898,7 +33898,7 @@
      "value": 62587158
     },
     "rank": 2,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Jaylen Brown's $61.7 million in 2027-28 would be the second-highest single-season salary by a player from the United States, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 61672814
@@ -33945,7 +33945,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7624,
+    "comparison_size": 7625,
     "contracted": true,
     "family": "cohort",
     "id": "b2604016e7579f4e",
@@ -33958,7 +33958,7 @@
      "value": 62587158
     },
     "rank": 2,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Jaylen Brown's $61.7 million in 2027-28 would be the second-highest single-season salary by a guard, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 61672814
@@ -34079,7 +34079,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14655,
+    "comparison_size": 14656,
     "contracted": true,
     "family": "cohort",
     "id": "44ce90ec3c88521e",
@@ -34092,7 +34092,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Jaylen Brown's $65.6 million in 2028-29 would be the highest single-season salary by a player from the United States, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 65609278
@@ -34139,7 +34139,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7624,
+    "comparison_size": 7625,
     "contracted": true,
     "family": "cohort",
     "id": "b31d6954ea5fb78a",
@@ -34152,7 +34152,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Jaylen Brown's $65.6 million in 2028-29 would be the highest single-season salary by a guard, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 65609278
@@ -34401,7 +34401,7 @@
   "Jayson Tatum|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 566,
+    "comparison_size": 567,
     "contracted": false,
     "family": "cap_context",
     "id": "5819f24d380bbc71",
@@ -34577,7 +34577,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14654,
+    "comparison_size": 14655,
     "contracted": false,
     "family": "cohort",
     "id": "adee653ec823a5fc",
@@ -34590,7 +34590,7 @@
      "value": 62587158
     },
     "rank": 3,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Jayson Tatum's $58.5 million in 2026-27 is the third-highest single-season salary by a player from the United States, behind Stephen Curry and Stephen Curry.",
     "type": "approaches",
     "value": 58456566
@@ -34679,7 +34679,7 @@
   "Jayson Tatum|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 341,
+    "comparison_size": 342,
     "contracted": true,
     "family": "cap_context",
     "id": "09e50a389baf8b78",
@@ -34795,7 +34795,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14655,
+    "comparison_size": 14656,
     "contracted": true,
     "family": "cohort",
     "id": "63994a3110d9e53e",
@@ -34808,7 +34808,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Jayson Tatum's $62.8 million in 2027-28 would be the highest single-season salary by a player from the United States, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 62786682
@@ -34997,7 +34997,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14655,
+    "comparison_size": 14656,
     "contracted": true,
     "family": "cohort",
     "id": "ff51f73be1cd0acf",
@@ -35010,7 +35010,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Jayson Tatum's $67.1 million in 2028-29 would be the highest single-season salary by a player from the United States, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 67116798
@@ -35215,7 +35215,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14655,
+    "comparison_size": 14656,
     "contracted": true,
     "family": "cohort",
     "id": "f9319d028b706173",
@@ -35228,7 +35228,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Jayson Tatum's $71.4 million in 2029-30 would be the highest single-season salary by a player from the United States, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 71446914
@@ -37461,7 +37461,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14654,
+    "comparison_size": 14655,
     "contracted": false,
     "family": "cohort",
     "id": "81e24bf26e575088",
@@ -37474,7 +37474,7 @@
      "value": 62587158
     },
     "rank": 5,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Joel Embiid's $57.7 million in 2026-27 is the fifth-highest single-season salary by a player from the United States, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 57736350
@@ -37563,7 +37563,7 @@
   "Joel Embiid|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 341,
+    "comparison_size": 342,
     "contracted": true,
     "family": "cap_context",
     "id": "5d498253662a0d1c",
@@ -37659,7 +37659,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14655,
+    "comparison_size": 14656,
     "contracted": true,
     "family": "cohort",
     "id": "d0ac9b1ee91d90d8",
@@ -37672,7 +37672,7 @@
      "value": 62587158
     },
     "rank": 2,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Joel Embiid's $62.4 million in 2027-28 would be the second-highest single-season salary by a player from the United States, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 62355258
@@ -37873,7 +37873,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14655,
+    "comparison_size": 14656,
     "contracted": true,
     "family": "cohort",
     "id": "106db75719f6ca09",
@@ -37886,7 +37886,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Joel Embiid's $67 million in 2028-29 would be the highest single-season salary by a player from the United States, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 66974166
@@ -41841,7 +41841,7 @@
   "Karl-Anthony Towns|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 341,
+    "comparison_size": 342,
     "contracted": true,
     "family": "cap_context",
     "id": "80f34857e76d03f8",
@@ -42801,7 +42801,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14655,
+    "comparison_size": 14656,
     "contracted": true,
     "family": "cohort",
     "id": "8c5902a5fc664c32",
@@ -42814,7 +42814,7 @@
      "value": 62587158
     },
     "rank": 3,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Kawhi Leonard's $58.9 million in 2028-29 would be the third-highest single-season salary by a player from the United States, behind Stephen Curry and Stephen Curry.",
     "type": "approaches",
     "value": 58900000
@@ -48771,7 +48771,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 546,
+    "comparison_size": 547,
     "contracted": false,
     "family": "franchise",
     "id": "0fb161622ff8aabb",
@@ -48811,7 +48811,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 21,
+    "comparison_size": 22,
     "contracted": false,
     "family": "rank_shift",
     "id": "44312c18b5ea9bd3",
@@ -48820,7 +48820,7 @@
     "margin": null,
     "previous_holder": null,
     "rank": 2,
-    "scope_note": "Same franchise in consecutive seasons. Roster of 21 players with a salary on file.",
+    "scope_note": "Same franchise in consecutive seasons. Roster of 22 players with a salary on file.",
     "text": "Lauri Markkanen is no longer the Jazz's highest-paid player in 2026-27 after holding that spot in 2025-26.",
     "type": "rank_shift",
     "value": 46113154
@@ -48905,7 +48905,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 547,
+    "comparison_size": 548,
     "contracted": true,
     "family": "franchise",
     "id": "6b90ce7862800679",
@@ -49063,7 +49063,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 547,
+    "comparison_size": 548,
     "contracted": true,
     "family": "franchise",
     "id": "56e29dcc72eebb40",
@@ -50559,7 +50559,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7624,
+    "comparison_size": 7625,
     "contracted": true,
     "family": "cohort",
     "id": "55bc25f429dde883",
@@ -50572,7 +50572,7 @@
      "value": 62587158
     },
     "rank": 3,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Luka Doncic's $59.2 million in 2028-29 would be the third-highest single-season salary by a guard, behind Stephen Curry and Stephen Curry.",
     "type": "approaches",
     "value": 59198976
@@ -55149,7 +55149,7 @@
   "Nikola Jokic|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 566,
+    "comparison_size": 567,
     "contracted": false,
     "family": "cap_context",
     "id": "239bac848a894b82",
@@ -55471,7 +55471,7 @@
   "Nikola Jokic|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 341,
+    "comparison_size": 342,
     "contracted": true,
     "family": "cap_context",
     "id": "bb66588c11f56c0a",
@@ -58066,7 +58066,7 @@
      "value": 27525281
     },
     "rank": 1,
-    "scope_note": "Cohort of 36 players and 286 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 36 players and 287 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Pascal Siakam's $30.6 million in 2020-21 was the highest single-season salary by a No. 27 pick, passing Rudy Gobert's $27.5 million (2020-21).",
     "type": "sets",
     "value": 30559200
@@ -58380,7 +58380,7 @@
      "value": 43827586
     },
     "rank": 1,
-    "scope_note": "Cohort of 41 players and 286 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 41 players and 287 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Pascal Siakam's $45.6 million in 2025-26 was the highest single-season salary by a No. 27 pick, passing Rudy Gobert's $43.8 million (2024-25).",
     "type": "sets",
     "value": 45550512
@@ -58581,7 +58581,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 285,
+    "comparison_size": 286,
     "contracted": false,
     "family": "cohort",
     "id": "efa878d0dcdfbe74",
@@ -58594,7 +58594,7 @@
      "value": 45550512
     },
     "rank": 1,
-    "scope_note": "Cohort of 42 players and 286 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 42 players and 287 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Pascal Siakam's $48.9 million in 2026-27 is the highest single-season salary by a No. 27 pick, breaking his own mark of $45.6 million in 2025-26.",
     "type": "sets",
     "value": 48924624
@@ -58699,7 +58699,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 286,
+    "comparison_size": 287,
     "contracted": true,
     "family": "cohort",
     "id": "235b8d9c59add553",
@@ -58712,7 +58712,7 @@
      "value": 48924624
     },
     "rank": 1,
-    "scope_note": "Cohort of 42 players and 286 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 42 players and 287 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Pascal Siakam's $52.3 million in 2027-28 would be the highest single-season salary by a No. 27 pick, breaking his own mark of $48.9 million in 2026-27.",
     "type": "sets",
     "value": 52298736
@@ -61296,7 +61296,7 @@
      "value": 14800000
     },
     "rank": 1,
-    "scope_note": "Cohort of 33 players and 286 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 33 players and 287 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Rudy Gobert's $21.2 million in 2017-18 was the highest single-season salary by a No. 27 pick, passing DeMarre Carroll's $14.8 million (2017-18).",
     "type": "sets",
     "value": 21224719
@@ -61354,7 +61354,7 @@
      "value": 21224719
     },
     "rank": 1,
-    "scope_note": "Cohort of 34 players and 286 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 34 players and 287 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Rudy Gobert's $23.5 million in 2018-19 was the highest single-season salary by a No. 27 pick, breaking his own mark of $21.2 million in 2017-18.",
     "type": "sets",
     "value": 23491573
@@ -61396,7 +61396,7 @@
      "value": 23491573
     },
     "rank": 1,
-    "scope_note": "Cohort of 35 players and 286 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 35 players and 287 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Rudy Gobert's $25.3 million in 2019-20 was the highest single-season salary by a No. 27 pick, breaking his own mark of $23.5 million in 2018-19.",
     "type": "sets",
     "value": 25258427
@@ -61472,7 +61472,7 @@
      "value": 33003936
     },
     "rank": 1,
-    "scope_note": "Cohort of 37 players and 286 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 37 players and 287 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Rudy Gobert's $35.3 million in 2021-22 was the highest single-season salary by a No. 27 pick, passing Pascal Siakam's $33 million (2021-22).",
     "type": "sets",
     "value": 35344828
@@ -61586,7 +61586,7 @@
      "value": 35448672
     },
     "rank": 1,
-    "scope_note": "Cohort of 38 players and 286 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 38 players and 287 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Rudy Gobert's $38.2 million in 2022-23 was the highest single-season salary by a No. 27 pick, passing Pascal Siakam's $35.4 million (2022-23).",
     "type": "sets",
     "value": 38172414
@@ -61684,7 +61684,7 @@
      "value": 38172414
     },
     "rank": 1,
-    "scope_note": "Cohort of 39 players and 286 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 39 players and 287 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Rudy Gobert's $41 million in 2023-24 was the highest single-season salary by a No. 27 pick, breaking his own mark of $38.2 million in 2022-23.",
     "type": "sets",
     "value": 41000000
@@ -61762,7 +61762,7 @@
      "value": 42176400
     },
     "rank": 1,
-    "scope_note": "Cohort of 40 players and 286 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 40 players and 287 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Rudy Gobert's $43.8 million in 2024-25 was the highest single-season salary by a No. 27 pick, passing Pascal Siakam's $42.2 million (2024-25).",
     "type": "sets",
     "value": 43827586
@@ -63319,7 +63319,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 390,
+    "comparison_size": 391,
     "contracted": false,
     "family": "cohort",
     "id": "bc7c115b10cde52f",
@@ -63332,7 +63332,7 @@
      "value": 50105628
     },
     "rank": 5,
-    "scope_note": "Cohort of 99 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 99 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Scottie Barnes' $41.8 million in 2026-27 is the fifth-highest single-season salary in the 2021 draft class, behind Cade Cunningham's $50.1 million (2026-27).",
     "type": "approaches",
     "value": 41754690
@@ -63453,7 +63453,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 391,
+    "comparison_size": 392,
     "contracted": true,
     "family": "cohort",
     "id": "bacced5417b6b5b0",
@@ -63466,7 +63466,7 @@
      "value": 50105628
     },
     "rank": 5,
-    "scope_note": "Cohort of 99 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 99 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Scottie Barnes' $44.8 million in 2027-28 would be the fifth-highest single-season salary in the 2021 draft class, behind Cade Cunningham's $50.1 million (2026-27).",
     "type": "approaches",
     "value": 44847630
@@ -63591,7 +63591,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 391,
+    "comparison_size": 392,
     "contracted": true,
     "family": "cohort",
     "id": "59f69dbd12d5cb20",
@@ -63604,7 +63604,7 @@
      "value": 50105628
     },
     "rank": 3,
-    "scope_note": "Cohort of 99 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 99 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Scottie Barnes' $47.9 million in 2028-29 would be the third-highest single-season salary in the 2021 draft class, behind Cade Cunningham and Evan Mobley.",
     "type": "approaches",
     "value": 47940570
@@ -63729,7 +63729,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 391,
+    "comparison_size": 392,
     "contracted": true,
     "family": "cohort",
     "id": "a1c8a08e232709f5",
@@ -63742,7 +63742,7 @@
      "value": 50105628
     },
     "rank": 1,
-    "scope_note": "Cohort of 99 players and 391 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 99 players and 392 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Scottie Barnes' $51 million in 2029-30 would be the highest single-season salary in the 2021 draft class, passing Cade Cunningham's $50.1 million (2026-27).",
     "type": "sets",
     "value": 51033444
@@ -64093,7 +64093,7 @@
   "Shai Gilgeous-Alexander|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 341,
+    "comparison_size": 342,
     "contracted": true,
     "family": "cap_context",
     "id": "e51f2b2e894f50ba",
@@ -64265,7 +64265,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7624,
+    "comparison_size": 7625,
     "contracted": true,
     "family": "cohort",
     "id": "7dc157f391ea2cea",
@@ -64278,7 +64278,7 @@
      "value": 62587158
     },
     "rank": 2,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Shai Gilgeous-Alexander's $61.6 million in 2027-28 would be the second-highest single-season salary by a guard, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 61600000
@@ -64325,7 +64325,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 342,
+    "comparison_size": 343,
     "contracted": true,
     "family": "rank_shift",
     "id": "40f7e4ca57654a70",
@@ -64515,7 +64515,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7624,
+    "comparison_size": 7625,
     "contracted": true,
     "family": "cohort",
     "id": "3bda2f6774971dfd",
@@ -64528,7 +64528,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Shai Gilgeous-Alexander's $66.5 million in 2028-29 would be the highest single-season salary by a guard, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 66528000
@@ -64717,7 +64717,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7624,
+    "comparison_size": 7625,
     "contracted": true,
     "family": "cohort",
     "id": "84d988f2cf86fae0",
@@ -64730,7 +64730,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Shai Gilgeous-Alexander's $71.5 million in 2029-30 would be the highest single-season salary by a guard, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 71456000
@@ -64935,7 +64935,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7624,
+    "comparison_size": 7625,
     "contracted": true,
     "family": "cohort",
     "id": "f7e190564233b80a",
@@ -64948,7 +64948,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Shai Gilgeous-Alexander's $76.4 million in 2030-31 would be the highest single-season salary by a guard, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 76384000
@@ -65092,7 +65092,7 @@
      "value": 33285709
     },
     "rank": 1,
-    "scope_note": "Cohort of 1874 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 1874 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $34.7 million in 2017-18 was the highest single-season salary by a player from the United States, passing LeBron James' $33.3 million (2017-18).",
     "type": "sets",
     "value": 34682550
@@ -65152,7 +65152,7 @@
      "value": 33140000
     },
     "rank": 1,
-    "scope_note": "Cohort of 956 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 956 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $34.7 million in 2017-18 was the highest single-season salary by a guard, passing Michael Jordan's $33.1 million (1997-98).",
     "type": "sets",
     "value": 34682550
@@ -65302,7 +65302,7 @@
      "value": 35665000
     },
     "rank": 1,
-    "scope_note": "Cohort of 1955 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 1955 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $37.5 million in 2018-19 was the highest single-season salary by a player from the United States, passing Russell Westbrook's $35.7 million (2018-19).",
     "type": "sets",
     "value": 37457154
@@ -65362,7 +65362,7 @@
      "value": 35665000
     },
     "rank": 1,
-    "scope_note": "Cohort of 1015 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 1015 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $37.5 million in 2018-19 was the highest single-season salary by a guard, passing Russell Westbrook's $35.7 million (2018-19).",
     "type": "sets",
     "value": 37457154
@@ -65480,7 +65480,7 @@
      "value": 38506482
     },
     "rank": 1,
-    "scope_note": "Cohort of 2028 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 2028 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $40.2 million in 2019-20 was the highest single-season salary by a player from the United States, passing Chris Paul's $38.5 million (2019-20).",
     "type": "sets",
     "value": 40231758
@@ -65540,7 +65540,7 @@
      "value": 38506482
     },
     "rank": 1,
-    "scope_note": "Cohort of 1065 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 1065 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $40.2 million in 2019-20 was the highest single-season salary by a guard, passing Chris Paul's $38.5 million (2019-20).",
     "type": "sets",
     "value": 40231758
@@ -65658,7 +65658,7 @@
      "value": 41358814
     },
     "rank": 1,
-    "scope_note": "Cohort of 2099 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 2099 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $43 million in 2020-21 was the highest single-season salary by a player from the United States, passing Chris Paul's $41.4 million (2020-21).",
     "type": "sets",
     "value": 43006362
@@ -65718,7 +65718,7 @@
      "value": 41358814
     },
     "rank": 1,
-    "scope_note": "Cohort of 1115 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 1115 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $43 million in 2020-21 was the highest single-season salary by a guard, passing Chris Paul's $41.4 million (2020-21).",
     "type": "sets",
     "value": 43006362
@@ -65836,7 +65836,7 @@
      "value": 44310840
     },
     "rank": 1,
-    "scope_note": "Cohort of 2190 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 2190 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $45.8 million in 2021-22 was the highest single-season salary by a player from the United States, passing James Harden's $44.3 million (2021-22).",
     "type": "sets",
     "value": 45780966
@@ -65896,7 +65896,7 @@
      "value": 44310840
     },
     "rank": 1,
-    "scope_note": "Cohort of 1181 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 1181 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $45.8 million in 2021-22 was the highest single-season salary by a guard, passing James Harden's $44.3 million (2021-22).",
     "type": "sets",
     "value": 45780966
@@ -66014,7 +66014,7 @@
      "value": 47345760
     },
     "rank": 1,
-    "scope_note": "Cohort of 2260 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 2260 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $48.1 million in 2022-23 was the highest single-season salary by a player from the United States, passing John Wall's $47.3 million (2022-23).",
     "type": "sets",
     "value": 48070014
@@ -66074,7 +66074,7 @@
      "value": 47345760
     },
     "rank": 1,
-    "scope_note": "Cohort of 1226 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 1226 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $48.1 million in 2022-23 was the highest single-season salary by a guard, passing John Wall's $47.3 million (2022-23).",
     "type": "sets",
     "value": 48070014
@@ -66176,7 +66176,7 @@
      "value": 48070014
     },
     "rank": 1,
-    "scope_note": "Cohort of 2334 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 2334 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $51.9 million in 2023-24 was the highest single-season salary by a player from the United States, breaking his own mark of $48.1 million in 2022-23.",
     "type": "sets",
     "value": 51915615
@@ -66236,7 +66236,7 @@
      "value": 48070014
     },
     "rank": 1,
-    "scope_note": "Cohort of 1273 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 1273 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $51.9 million in 2023-24 was the highest single-season salary by a guard, breaking his own mark of $48.1 million in 2022-23.",
     "type": "sets",
     "value": 51915615
@@ -66354,7 +66354,7 @@
      "value": 51915615
     },
     "rank": 1,
-    "scope_note": "Cohort of 2395 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 2395 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $55.8 million in 2024-25 was the highest single-season salary by a player from the United States, breaking his own mark of $51.9 million in 2023-24.",
     "type": "sets",
     "value": 55761217
@@ -66414,7 +66414,7 @@
      "value": 51915615
     },
     "rank": 1,
-    "scope_note": "Cohort of 1311 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 1311 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $55.8 million in 2024-25 was the highest single-season salary by a guard, breaking his own mark of $51.9 million in 2023-24.",
     "type": "sets",
     "value": 55761217
@@ -66516,7 +66516,7 @@
      "value": 55761217
     },
     "rank": 1,
-    "scope_note": "Cohort of 2477 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 2477 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $59.6 million in 2025-26 was the highest single-season salary by a player from the United States, breaking his own mark of $55.8 million in 2024-25.",
     "type": "sets",
     "value": 59606817
@@ -66576,7 +66576,7 @@
      "value": 55761217
     },
     "rank": 1,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $59.6 million in 2025-26 was the highest single-season salary by a guard, breaking his own mark of $55.8 million in 2024-25.",
     "type": "sets",
     "value": 59606817
@@ -66605,7 +66605,7 @@
   "Stephen Curry|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 566,
+    "comparison_size": 567,
     "contracted": false,
     "family": "cap_context",
     "id": "858ea700ecf4aec3",
@@ -66821,7 +66821,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14654,
+    "comparison_size": 14655,
     "contracted": false,
     "family": "cohort",
     "id": "3c9d8dd1eca4ef9b",
@@ -66834,7 +66834,7 @@
      "value": 59606817
     },
     "rank": 1,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $62.6 million in 2026-27 is the highest single-season salary by a player from the United States, breaking his own mark of $59.6 million in 2025-26.",
     "type": "sets",
     "value": 62587158
@@ -66881,7 +66881,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7623,
+    "comparison_size": 7624,
     "contracted": false,
     "family": "cohort",
     "id": "fa7fe093453bc15d",
@@ -66894,7 +66894,7 @@
      "value": 59606817
     },
     "rank": 1,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $62.6 million in 2026-27 is the highest single-season salary by a guard, breaking his own mark of $59.6 million in 2025-26.",
     "type": "sets",
     "value": 62587158
@@ -67025,7 +67025,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14655,
+    "comparison_size": 14656,
     "contracted": true,
     "family": "cohort",
     "id": "073fbe0e7a2d4df7",
@@ -67038,7 +67038,7 @@
      "value": 62587158
     },
     "rank": 2,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Stephen Curry's $60.2 million in 2028-29 would be the second-highest single-season salary by a player from the United States, behind his own $62.6 million (2026-27).",
     "type": "approaches",
     "value": 60156000
@@ -67085,7 +67085,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7624,
+    "comparison_size": 7625,
     "contracted": true,
     "family": "cohort",
     "id": "b5ccb58a7000349c",
@@ -67098,7 +67098,7 @@
      "value": 62587158
     },
     "rank": 2,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Stephen Curry's $60.2 million in 2028-29 would be the second-highest single-season salary by a guard, behind his own $62.6 million (2026-27).",
     "type": "approaches",
     "value": 60156000
@@ -70075,7 +70075,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14655,
+    "comparison_size": 14656,
     "contracted": true,
     "family": "cohort",
     "id": "ca6d3b2f3778c00b",
@@ -70088,7 +70088,7 @@
      "value": 62587158
     },
     "rank": 5,
-    "scope_note": "Cohort of 2521 players and 14655 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2521 players and 14656 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Trae Young's $58.4 million in 2029-30 would be the fifth-highest single-season salary by a player from the United States, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 58396194
@@ -70135,7 +70135,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 7624,
+    "comparison_size": 7625,
     "contracted": true,
     "family": "cohort",
     "id": "48b1b30e704219ab",
@@ -70148,7 +70148,7 @@
      "value": 62587158
     },
     "rank": 3,
-    "scope_note": "Cohort of 1376 players and 7624 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 1376 players and 7625 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Trae Young's $58.4 million in 2029-30 would be the third-highest single-season salary by a guard, behind Stephen Curry and Stephen Curry.",
     "type": "approaches",
     "value": 58396194
@@ -74029,7 +74029,6 @@
     "Buddy Boeheim",
     "CJ Huntley",
     "Caleb Houstan",
-    "Cam Thomas",
     "Cameron Payne",
     "Chris Boucher",
     "Chris Livingston",
