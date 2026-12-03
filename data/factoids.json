@@ -30320,6 +30320,26 @@
     "text": "Jalen Green will have earned $110.4 million by the end of 2026-27, the fourth-most in the 2021 draft class, behind Cade Cunningham's $142.1 million (2026-27).",
     "type": "approaches",
     "value": 110392947
+   },
+   {
+    "ahead": null,
+    "comparison_size": 385,
+    "contracted": false,
+    "family": "franchise",
+    "id": "45d835f9e639bc10",
+    "key": "franchise|NOP|Jalen Green|2026-27",
+    "lead": null,
+    "margin": -5915344,
+    "previous_holder": {
+     "player": "Zion Williamson",
+     "season": "2026-27",
+     "value": 42166510
+    },
+    "rank": 4,
+    "scope_note": "Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Pelicans franchise history here includes the New Orleans Hornets and New Orleans/Oklahoma City Hornets seasons.",
+    "text": "Jalen Green's $36.3 million in 2026-27 is the fourth-highest single-season salary in Pelicans history, behind Zion Williamson's $42.2 million (2026-27).",
+    "type": "approaches",
+    "value": 36251166
    }
   ],
   "Jalen Johnson|2025-26": [
@@ -73983,7 +74003,7 @@
  },
  "meta": {
   "current_season": "2026-27",
-  "factoid_count": 3724,
+  "factoid_count": 3725,
   "families": [
    "cap_context",
    "career_earnings",
