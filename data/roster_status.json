@@ -1,5 +1,5 @@
 {
- "built": "2026-12-02T00:49:34.717168",
+ "built": "2026-12-03T05:59:27.175549",
  "season": "2026-27",
  "players": [
   {
@@ -1262,7 +1262,7 @@
   },
   {
    "player": "Dejounte Murray",
-   "team": "NOP",
+   "team": "PHX",
    "contract": "guaranteed",
    "current_salary": 32785071,
    "dead_money": [],
@@ -2163,7 +2163,7 @@
   },
   {
    "player": "Jalen Green",
-   "team": "PHX",
+   "team": "NOP",
    "contract": "guaranteed",
    "current_salary": 36251166,
    "dead_money": [],
