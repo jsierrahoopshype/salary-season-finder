@@ -3,7 +3,7 @@
   "AJ Dybantsa|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 60,
+    "comparison_size": 61,
     "contracted": false,
     "family": "cohort",
     "id": "b2312924ca641741",
@@ -16,14 +16,14 @@
      "value": 13195320
     },
     "rank": 1,
-    "scope_note": "Ranked on money already paid against 61 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. AJ Dybantsa is still playing, so this is his total to date.",
+    "scope_note": "Ranked on money already paid against 62 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. AJ Dybantsa is still playing, so this is his total to date.",
     "text": "AJ Dybantsa will have earned $14.7 million by the end of 2026-27, more than anyone else in the 2026 draft class, passing Darryn Peterson's $13.2 million (2026-27).",
     "type": "sets",
     "value": 14748000
    },
    {
     "ahead": null,
-    "comparison_size": 60,
+    "comparison_size": 61,
     "contracted": false,
     "family": "cohort",
     "id": "9130fee12291468c",
@@ -36,7 +36,7 @@
      "value": 13195320
     },
     "rank": 1,
-    "scope_note": "Cohort of 61 players and 61 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "AJ Dybantsa's $14.7 million in 2026-27 is the highest single-season salary in the 2026 draft class, passing Darryn Peterson's $13.2 million (2026-27).",
     "type": "sets",
     "value": 14748000
@@ -45,7 +45,7 @@
   "AJ Dybantsa|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 61,
+    "comparison_size": 62,
     "contracted": true,
     "family": "cohort",
     "id": "921c7020a8c460d6",
@@ -58,7 +58,7 @@
      "value": 14748000
     },
     "rank": 1,
-    "scope_note": "Cohort of 61 players and 61 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "AJ Dybantsa's $15.5 million in 2027-28 would be the highest single-season salary in the 2026 draft class, breaking his own mark of $14.7 million in 2026-27.",
     "type": "sets",
     "value": 15485760
@@ -67,7 +67,7 @@
   "AJ Dybantsa|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 61,
+    "comparison_size": 62,
     "contracted": true,
     "family": "cohort",
     "id": "2d6948b200ecb39c",
@@ -80,7 +80,7 @@
      "value": 14748000
     },
     "rank": 1,
-    "scope_note": "Cohort of 61 players and 61 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "AJ Dybantsa's $16.2 million in 2028-29 would be the highest single-season salary in the 2026 draft class, breaking his own mark of $14.7 million in 2026-27.",
     "type": "sets",
     "value": 16223040
@@ -89,7 +89,7 @@
   "AJ Dybantsa|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 61,
+    "comparison_size": 62,
     "contracted": true,
     "family": "cohort",
     "id": "9a4cd3c0942ef959",
@@ -102,7 +102,7 @@
      "value": 14748000
     },
     "rank": 1,
-    "scope_note": "Cohort of 61 players and 61 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "AJ Dybantsa's $20.5 million in 2029-30 would be the highest single-season salary in the 2026 draft class, breaking his own mark of $14.7 million in 2026-27.",
     "type": "sets",
     "value": 20457253
@@ -203,7 +203,7 @@
   "Aaron Gordon|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "83890bf2534670d9",
@@ -323,7 +323,7 @@
   "Aaron Gordon|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "7f8d85a5950c1c6a",
@@ -586,7 +586,7 @@
      "value": 27696430
     },
     "rank": 1,
-    "scope_note": "Cohort of 427 players and 3318 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 427 players and 3319 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Al Horford's $27.7 million in 2017-18 was the highest single-season salary by a center, passing Shaquille O'Neal's $27.7 million (2004-05).",
     "type": "sets",
     "value": 27734405
@@ -720,7 +720,7 @@
      "value": 27734405
     },
     "rank": 1,
-    "scope_note": "Cohort of 437 players and 3318 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 437 players and 3319 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Al Horford's $28.9 million in 2018-19 was the highest single-season salary by a center, breaking his own mark of $27.7 million in 2017-18.",
     "type": "sets",
     "value": 28928710
@@ -805,7 +805,7 @@
   "Al Horford|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "5dbc3ae1e0a44a95",
@@ -901,7 +901,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 524,
+    "comparison_size": 525,
     "contracted": false,
     "family": "cohort",
     "id": "8614113706ab3d95",
@@ -914,7 +914,7 @@
      "value": 379675240
     },
     "rank": 5,
-    "scope_note": "Ranked on money already paid against 525 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Al Horford is still playing, so this is his total to date.",
+    "scope_note": "Ranked on money already paid against 526 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Al Horford is still playing, so this is his total to date.",
     "text": "Al Horford will have earned $301.7 million by the end of 2026-27, the fifth-most by a center, behind Joel Embiid's $379.7 million (2026-27).",
     "type": "approaches",
     "value": 301735232
@@ -1049,7 +1049,7 @@
   "Alex Caruso|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "4347e3d1ea4a8c87",
@@ -1301,7 +1301,7 @@
   "Alperen Sengun|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "e7a5ab22c664631c",
@@ -1359,7 +1359,7 @@
   "Alperen Sengun|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "be3321b126029504",
@@ -1433,7 +1433,7 @@
   "Alperen Sengun|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "a2735db9a5cfe900",
@@ -1551,7 +1551,7 @@
   "Amen Thompson|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "2339eee32a1ca211",
@@ -1589,7 +1589,7 @@
   "Amen Thompson|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "92de23b3a108eb74",
@@ -1645,7 +1645,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2178,
+    "comparison_size": 2179,
     "contracted": true,
     "family": "negative_space",
     "id": "75f9f0674ffea8c8",
@@ -2587,7 +2587,7 @@
   "Andrew Wiggins|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "e2d9f735fccc116c",
@@ -3075,7 +3075,7 @@
   "Anthony Davis|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 567,
+    "comparison_size": 568,
     "contracted": false,
     "family": "cap_context",
     "id": "18d0d2ece0a36426",
@@ -3095,7 +3095,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "815a3c27a94db5d1",
@@ -3291,7 +3291,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14659,
+    "comparison_size": 14660,
     "contracted": false,
     "family": "cohort",
     "id": "97fafb703b2403dc",
@@ -3304,7 +3304,7 @@
      "value": 62587158
     },
     "rank": 3,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Anthony Davis' $58.5 million in 2026-27 is the third-highest single-season salary by a player from the United States, behind Stephen Curry and Stephen Curry.",
     "type": "approaches",
     "value": 58456566
@@ -3371,7 +3371,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 549,
+    "comparison_size": 550,
     "contracted": false,
     "family": "franchise",
     "id": "de9828412e030ba0",
@@ -3493,7 +3493,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14660,
+    "comparison_size": 14661,
     "contracted": true,
     "family": "cohort",
     "id": "2b69cb0edb39d5ee",
@@ -3506,7 +3506,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Anthony Davis' $62.8 million in 2027-28 would be the highest single-season salary by a player from the United States, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 62786682
@@ -3573,7 +3573,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 550,
+    "comparison_size": 551,
     "contracted": true,
     "family": "franchise",
     "id": "9a3b1c21aa3f4fff",
@@ -3819,7 +3819,7 @@
   "Anthony Edwards|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "ccc283f632feb2e0",
@@ -3937,7 +3937,7 @@
   "Anthony Edwards|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "1a05fb7ab95486b7",
@@ -4015,7 +4015,7 @@
   "Anthony Edwards|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "1a04a25b6a7d2d3c",
@@ -4201,7 +4201,7 @@
   "Ausar Thompson|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "2b32006fa59beed1",
@@ -4301,7 +4301,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3254,
+    "comparison_size": 3255,
     "contracted": false,
     "family": "cohort",
     "id": "7f3a2aeea421a3e4",
@@ -4314,14 +4314,14 @@
      "value": 42846615
     },
     "rank": 2,
-    "scope_note": "Cohort of 978 players and 3255 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 979 players and 3256 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Austin Reaves' $41.2 million in 2026-27 is the second-highest single-season salary by an undrafted player, behind Fred VanVleet's $42.8 million (2024-25).",
     "type": "approaches",
     "value": 41240250
    },
    {
     "ahead": null,
-    "comparison_size": 2178,
+    "comparison_size": 2179,
     "contracted": false,
     "family": "negative_space",
     "id": "55fc2bce26e9e40d",
@@ -4343,7 +4343,7 @@
   "Austin Reaves|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "35a90c32630b9577",
@@ -4399,7 +4399,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3255,
+    "comparison_size": 3256,
     "contracted": true,
     "family": "cohort",
     "id": "a196f374f3612624",
@@ -4412,14 +4412,14 @@
      "value": 42846615
     },
     "rank": 1,
-    "scope_note": "Cohort of 978 players and 3255 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 979 players and 3256 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Austin Reaves' $43 million in 2027-28 would be the highest single-season salary by an undrafted player, passing Fred VanVleet's $42.8 million (2024-25).",
     "type": "sets",
     "value": 42954030
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "bed34ccfa342301b",
@@ -4439,7 +4439,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2178,
+    "comparison_size": 2179,
     "contracted": true,
     "family": "negative_space",
     "id": "77c85cc22d07f14f",
@@ -4461,7 +4461,7 @@
   "Austin Reaves|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "8ef2cf713191e35b",
@@ -4517,7 +4517,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3255,
+    "comparison_size": 3256,
     "contracted": true,
     "family": "cohort",
     "id": "bc9b7df923edf480",
@@ -4530,7 +4530,7 @@
      "value": 42846615
     },
     "rank": 1,
-    "scope_note": "Cohort of 978 players and 3255 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 979 players and 3256 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Austin Reaves' $46.3 million in 2028-29 would be the highest single-season salary by an undrafted player, passing Fred VanVleet's $42.8 million (2024-25).",
     "type": "sets",
     "value": 46253250
@@ -4557,7 +4557,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "6e116546f8c39710",
@@ -4577,7 +4577,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2178,
+    "comparison_size": 2179,
     "contracted": true,
     "family": "negative_space",
     "id": "61c0b9bd0051495f",
@@ -4599,7 +4599,7 @@
   "Austin Reaves|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "e62f60a545624c2a",
@@ -4655,7 +4655,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3255,
+    "comparison_size": 3256,
     "contracted": true,
     "family": "cohort",
     "id": "4977229454189f0d",
@@ -4668,7 +4668,7 @@
      "value": 42846615
     },
     "rank": 1,
-    "scope_note": "Cohort of 978 players and 3255 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 979 players and 3256 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Austin Reaves' $49.6 million in 2029-30 would be the highest single-season salary by an undrafted player, passing Fred VanVleet's $42.8 million (2024-25).",
     "type": "sets",
     "value": 49552470
@@ -4695,7 +4695,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "7a389fe06ee0265e",
@@ -4715,7 +4715,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2178,
+    "comparison_size": 2179,
     "contracted": true,
     "family": "negative_space",
     "id": "f835ee4e96212714",
@@ -4859,7 +4859,7 @@
   "Ayo Dosunmu|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "b393799d38aef49f",
@@ -5071,7 +5071,7 @@
   "Bam Adebayo|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "a05a0442ba787e43",
@@ -5227,7 +5227,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": false,
     "family": "negative_space",
     "id": "b73d3ea17b2831db",
@@ -5265,7 +5265,7 @@
   "Bam Adebayo|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "2dda7e285228192f",
@@ -5381,7 +5381,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "d6f732f3b0afcc78",
@@ -5403,7 +5403,7 @@
   "Bam Adebayo|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "6d00c00fea6044b5",
@@ -5499,7 +5499,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3318,
+    "comparison_size": 3319,
     "contracted": true,
     "family": "cohort",
     "id": "810d9cafe577d271",
@@ -5512,7 +5512,7 @@
      "value": 59033114
     },
     "rank": 3,
-    "scope_note": "Cohort of 526 players and 3318 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 527 players and 3319 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Bam Adebayo's $57.4 million in 2028-29 would be the third-highest single-season salary by a center, behind Nikola Jokic and Joel Embiid.",
     "type": "approaches",
     "value": 57406428
@@ -5539,7 +5539,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "64697fcac4c2bb0b",
@@ -6349,7 +6349,7 @@
   "Bobby Portis|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "6ff4ea6ec2f6b5d9",
@@ -7151,7 +7151,7 @@
   "Bradley Beal|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "15ad1b21b4523db0",
@@ -7251,7 +7251,7 @@
   "Brandin Podziemski|2030-31": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "78364e646c29c40b",
@@ -7307,7 +7307,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "ab9b1eb9a8786400",
@@ -7327,7 +7327,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2178,
+    "comparison_size": 2179,
     "contracted": true,
     "family": "negative_space",
     "id": "927dd3ac07ccf161",
@@ -7499,7 +7499,7 @@
   "Brandon Ingram|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "584510639688b6d5",
@@ -7617,7 +7617,7 @@
   "Brandon Ingram|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "687f66b3e55661e3",
@@ -7857,7 +7857,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "b7812acc7cbae403",
@@ -7877,7 +7877,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2178,
+    "comparison_size": 2179,
     "contracted": true,
     "family": "negative_space",
     "id": "e0a21ad99ff591b4",
@@ -7915,7 +7915,7 @@
   "Brandon Miller|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "583fd8b8a7c00762",
@@ -8011,7 +8011,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2178,
+    "comparison_size": 2179,
     "contracted": true,
     "family": "negative_space",
     "id": "5d29c49397bd49bf",
@@ -8033,7 +8033,7 @@
   "Brandon Miller|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "5e1e621e452fefcb",
@@ -8302,7 +8302,7 @@
      "value": 8500000
     },
     "rank": 1,
-    "scope_note": "Cohort of 16 players and 72 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 16 players and 73 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Bruce Brown's $22 million in 2023-24 was the highest single-season salary among players out of Miami, 2.5 times as much as the next player out of Miami, John Salmons.",
     "type": "sets",
     "value": 22000000
@@ -8344,7 +8344,7 @@
      "value": 22000000
     },
     "rank": 1,
-    "scope_note": "Cohort of 17 players and 72 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 17 players and 73 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Bruce Brown's $23 million in 2024-25 was the highest single-season salary among players out of Miami, breaking his own mark of $22 million in 2023-24.",
     "type": "sets",
     "value": 23000000
@@ -8685,7 +8685,7 @@
   "CJ McCollum|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "151389f4d94e919f",
@@ -8923,7 +8923,7 @@
   "Cade Cunningham|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "317d87483438705c",
@@ -9081,7 +9081,7 @@
   "Cade Cunningham|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "c8b8b796998d73b0",
@@ -9199,7 +9199,7 @@
   "Cade Cunningham|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "2105464b90ad2d52",
@@ -9215,7 +9215,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "b9c3d7d5710520e1",
@@ -9389,7 +9389,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "c5f83c62544ed448",
@@ -9485,7 +9485,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14660,
+    "comparison_size": 14661,
     "contracted": true,
     "family": "cohort",
     "id": "77ebda3ec17e8833",
@@ -9498,7 +9498,7 @@
      "value": 62587158
     },
     "rank": 2,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Cade Cunningham's $61.2 million in 2029-30 would be the second-highest single-season salary by a player from the United States, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 61240212
@@ -9603,7 +9603,7 @@
   "Caleb Wilson|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 60,
+    "comparison_size": 61,
     "contracted": false,
     "family": "cohort",
     "id": "f5814dfe8351719d",
@@ -9616,14 +9616,14 @@
      "value": 14748000
     },
     "rank": 4,
-    "scope_note": "Ranked on money already paid against 61 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Caleb Wilson is still playing, so this is his total to date.",
+    "scope_note": "Ranked on money already paid against 62 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Caleb Wilson is still playing, so this is his total to date.",
     "text": "Caleb Wilson will have earned $10.7 million by the end of 2026-27, the fourth-most in the 2026 draft class, behind AJ Dybantsa's $14.7 million (2026-27).",
     "type": "approaches",
     "value": 10683720
    },
    {
     "ahead": null,
-    "comparison_size": 60,
+    "comparison_size": 61,
     "contracted": false,
     "family": "cohort",
     "id": "fd2401944e5ef753",
@@ -9636,7 +9636,7 @@
      "value": 14748000
     },
     "rank": 4,
-    "scope_note": "Cohort of 61 players and 61 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Caleb Wilson's $10.7 million in 2026-27 is the fourth-highest single-season salary in the 2026 draft class, behind AJ Dybantsa's $14.7 million (2026-27).",
     "type": "approaches",
     "value": 10683720
@@ -9645,7 +9645,7 @@
   "Caleb Wilson|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 61,
+    "comparison_size": 62,
     "contracted": true,
     "family": "cohort",
     "id": "321cde803023e2a7",
@@ -9658,7 +9658,7 @@
      "value": 14748000
     },
     "rank": 4,
-    "scope_note": "Cohort of 61 players and 61 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Caleb Wilson's $11.2 million in 2027-28 would be the fourth-highest single-season salary in the 2026 draft class, behind AJ Dybantsa's $14.7 million (2026-27).",
     "type": "approaches",
     "value": 11217960
@@ -9667,7 +9667,7 @@
   "Caleb Wilson|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 61,
+    "comparison_size": 62,
     "contracted": true,
     "family": "cohort",
     "id": "ad6c3b73bf63d60f",
@@ -9680,7 +9680,7 @@
      "value": 14748000
     },
     "rank": 4,
-    "scope_note": "Cohort of 61 players and 61 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Caleb Wilson's $11.8 million in 2028-29 would be the fourth-highest single-season salary in the 2026 draft class, behind AJ Dybantsa's $14.7 million (2026-27).",
     "type": "approaches",
     "value": 11752320
@@ -9689,7 +9689,7 @@
   "Caleb Wilson|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 61,
+    "comparison_size": 62,
     "contracted": true,
     "family": "cohort",
     "id": "23732189f1ae7613",
@@ -9702,7 +9702,7 @@
      "value": 14748000
     },
     "rank": 1,
-    "scope_note": "Cohort of 61 players and 61 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Caleb Wilson's $14.9 million in 2029-30 would be the highest single-season salary in the 2026 draft class, passing AJ Dybantsa's $14.7 million (2026-27).",
     "type": "sets",
     "value": 14866685
@@ -9727,7 +9727,7 @@
   "Cameron Boozer|2026-27": [
    {
     "ahead": "AJ Dybantsa and Darryn Peterson",
-    "comparison_size": 60,
+    "comparison_size": 61,
     "contracted": false,
     "family": "cohort",
     "id": "29fbba71f7a6e053",
@@ -9740,14 +9740,14 @@
      "value": 14748000
     },
     "rank": 3,
-    "scope_note": "Ranked on money already paid against 61 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Cameron Boozer is still playing, so this is his total to date.",
+    "scope_note": "Ranked on money already paid against 62 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Cameron Boozer is still playing, so this is his total to date.",
     "text": "Cameron Boozer will have earned $11.8 million by the end of 2026-27, the third-most in the 2026 draft class, behind AJ Dybantsa and Darryn Peterson.",
     "type": "approaches",
     "value": 11849760
    },
    {
     "ahead": null,
-    "comparison_size": 60,
+    "comparison_size": 61,
     "contracted": false,
     "family": "cohort",
     "id": "6ab17e746bebe390",
@@ -9760,7 +9760,7 @@
      "value": 14748000
     },
     "rank": 3,
-    "scope_note": "Cohort of 61 players and 61 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Cameron Boozer's $11.8 million in 2026-27 is the third-highest single-season salary in the 2026 draft class, behind AJ Dybantsa and Darryn Peterson.",
     "type": "approaches",
     "value": 11849760
@@ -9769,7 +9769,7 @@
   "Cameron Boozer|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 61,
+    "comparison_size": 62,
     "contracted": true,
     "family": "cohort",
     "id": "49a9294b8486afce",
@@ -9782,7 +9782,7 @@
      "value": 14748000
     },
     "rank": 3,
-    "scope_note": "Cohort of 61 players and 61 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Cameron Boozer's $12.4 million in 2027-28 would be the third-highest single-season salary in the 2026 draft class, behind AJ Dybantsa and Darryn Peterson.",
     "type": "approaches",
     "value": 12441840
@@ -9791,7 +9791,7 @@
   "Cameron Boozer|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 61,
+    "comparison_size": 62,
     "contracted": true,
     "family": "cohort",
     "id": "acd28fc7fc05060b",
@@ -9804,7 +9804,7 @@
      "value": 14748000
     },
     "rank": 3,
-    "scope_note": "Cohort of 61 players and 61 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Cameron Boozer's $13 million in 2028-29 would be the third-highest single-season salary in the 2026 draft class, behind AJ Dybantsa and Darryn Peterson.",
     "type": "approaches",
     "value": 13034880
@@ -9829,7 +9829,7 @@
   "Cameron Boozer|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 61,
+    "comparison_size": 62,
     "contracted": true,
     "family": "cohort",
     "id": "506ca2c561ac7834",
@@ -9842,7 +9842,7 @@
      "value": 14748000
     },
     "rank": 1,
-    "scope_note": "Cohort of 61 players and 61 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Cameron Boozer's $16.5 million in 2029-30 would be the highest single-season salary in the 2026 draft class, passing AJ Dybantsa's $14.7 million (2026-27).",
     "type": "sets",
     "value": 16476088
@@ -9873,7 +9873,7 @@
   "Cameron Johnson|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "6ee6935c51afee38",
@@ -10205,7 +10205,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "f375ce267c465f5d",
@@ -10221,7 +10221,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "7e53c8a42a3a6c1f",
@@ -10317,7 +10317,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14660,
+    "comparison_size": 14661,
     "contracted": true,
     "family": "cohort",
     "id": "f8f5dc8d68036a74",
@@ -10330,7 +10330,7 @@
      "value": 62587158
     },
     "rank": 3,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Cason Wallace's $59.6 million in 2030-31 would be the third-highest single-season salary by a player from the United States, behind Stephen Curry and Stephen Curry.",
     "type": "approaches",
     "value": 59586207
@@ -10417,7 +10417,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "730a91611982d625",
@@ -10437,7 +10437,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2178,
+    "comparison_size": 2179,
     "contracted": true,
     "family": "negative_space",
     "id": "485636e4da6ddcec",
@@ -10735,7 +10735,7 @@
   "Chet Holmgren|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "8448d766f3816b94",
@@ -10849,7 +10849,7 @@
   "Chet Holmgren|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "eafa537592f2157d",
@@ -10947,7 +10947,7 @@
   "Chet Holmgren|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "7130cc8cc5b18332",
@@ -11081,7 +11081,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "f8a87f1b38a3cba8",
@@ -11877,7 +11877,7 @@
   "Christian Braun|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "69ba3289c3b05f43",
@@ -12033,7 +12033,7 @@
   "Clint Capela|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "781298bc8562f2c9",
@@ -12109,7 +12109,7 @@
   "Coby White|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "5750e350c999bf2c",
@@ -12309,7 +12309,7 @@
   "Collin Sexton|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "14acfb56b1b9be26",
@@ -13075,7 +13075,7 @@
   "Damian Lillard|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "b6a63a98ea9f30e0",
@@ -13257,7 +13257,7 @@
   "Daniel Gafford|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "cc2b426ebd082bfc",
@@ -13551,7 +13551,7 @@
   "Darius Acuff|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 61,
+    "comparison_size": 62,
     "contracted": true,
     "family": "cohort",
     "id": "368886240232b7a9",
@@ -13564,7 +13564,7 @@
      "value": 14748000
     },
     "rank": 4,
-    "scope_note": "Cohort of 61 players and 61 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Darius Acuff's $11.2 million in 2029-30 would be the fourth-highest single-season salary in the 2026 draft class, behind AJ Dybantsa's $14.7 million (2026-27).",
     "type": "approaches",
     "value": 11205972
@@ -13793,7 +13793,7 @@
   "Darius Garland|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "40ed62772769a0cd",
@@ -13927,7 +13927,7 @@
   "Darius Garland|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "79b997d0ebe3a2ac",
@@ -14023,7 +14023,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "8dd66ccbd2768f0c",
@@ -14045,7 +14045,7 @@
   "Darryn Peterson|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 60,
+    "comparison_size": 61,
     "contracted": false,
     "family": "cohort",
     "id": "f6009db830532223",
@@ -14058,14 +14058,14 @@
      "value": 14748000
     },
     "rank": 2,
-    "scope_note": "Ranked on money already paid against 61 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Darryn Peterson is still playing, so this is his total to date.",
+    "scope_note": "Ranked on money already paid against 62 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Darryn Peterson is still playing, so this is his total to date.",
     "text": "Darryn Peterson will have earned $13.2 million by the end of 2026-27, the second-most in the 2026 draft class, behind AJ Dybantsa's $14.7 million (2026-27).",
     "type": "approaches",
     "value": 13195320
    },
    {
     "ahead": null,
-    "comparison_size": 60,
+    "comparison_size": 61,
     "contracted": false,
     "family": "cohort",
     "id": "978760c99c7c3036",
@@ -14078,7 +14078,7 @@
      "value": 14748000
     },
     "rank": 2,
-    "scope_note": "Cohort of 61 players and 61 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Darryn Peterson's $13.2 million in 2026-27 is the second-highest single-season salary in the 2026 draft class, behind AJ Dybantsa's $14.7 million (2026-27).",
     "type": "approaches",
     "value": 13195320
@@ -14087,7 +14087,7 @@
   "Darryn Peterson|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 61,
+    "comparison_size": 62,
     "contracted": true,
     "family": "cohort",
     "id": "19ea67d9a0144ec5",
@@ -14100,7 +14100,7 @@
      "value": 14748000
     },
     "rank": 2,
-    "scope_note": "Cohort of 61 players and 61 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Darryn Peterson's $13.9 million in 2027-28 would be the second-highest single-season salary in the 2026 draft class, behind AJ Dybantsa's $14.7 million (2026-27).",
     "type": "approaches",
     "value": 13855320
@@ -14109,7 +14109,7 @@
   "Darryn Peterson|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 61,
+    "comparison_size": 62,
     "contracted": true,
     "family": "cohort",
     "id": "d7d563a89e380564",
@@ -14122,7 +14122,7 @@
      "value": 14748000
     },
     "rank": 2,
-    "scope_note": "Cohort of 61 players and 61 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Darryn Peterson's $14.5 million in 2028-29 would be the second-highest single-season salary in the 2026 draft class, behind AJ Dybantsa's $14.7 million (2026-27).",
     "type": "approaches",
     "value": 14515320
@@ -14131,7 +14131,7 @@
   "Darryn Peterson|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 61,
+    "comparison_size": 62,
     "contracted": true,
     "family": "cohort",
     "id": "753daa66247eaa1c",
@@ -14144,7 +14144,7 @@
      "value": 14748000
     },
     "rank": 1,
-    "scope_note": "Cohort of 61 players and 61 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Darryn Peterson's $18.3 million in 2029-30 would be the highest single-season salary in the 2026 draft class, passing AJ Dybantsa's $14.7 million (2026-27).",
     "type": "sets",
     "value": 18318334
@@ -14441,7 +14441,7 @@
   "De'Aaron Fox|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "88d89a791b46ab03",
@@ -14599,7 +14599,7 @@
   "De'Aaron Fox|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "05cefa4fb309053f",
@@ -14717,7 +14717,7 @@
   "De'Aaron Fox|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "bc496d0fbeb79ea3",
@@ -14875,7 +14875,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "bc243947ec90550f",
@@ -14971,7 +14971,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14660,
+    "comparison_size": 14661,
     "contracted": true,
     "family": "cohort",
     "id": "31bdac70149cf13c",
@@ -14984,7 +14984,7 @@
      "value": 62587158
     },
     "rank": 2,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "De'Aaron Fox's $61.4 million in 2029-30 would be the second-highest single-season salary by a player from the United States, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 61365492
@@ -15089,7 +15089,7 @@
   "De'Andre Hunter|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "c287ded9f0574cc3",
@@ -16155,7 +16155,7 @@
   "Dejounte Murray|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "e01bbeb595f5c89e",
@@ -16721,7 +16721,7 @@
   "Derrick White|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "894c33bbf857168b",
@@ -16779,7 +16779,7 @@
   "Derrick White|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "51357fc15f611e5d",
@@ -16837,7 +16837,7 @@
   "Desmond Bane|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "621142013090df22",
@@ -16933,7 +16933,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2178,
+    "comparison_size": 2179,
     "contracted": false,
     "family": "negative_space",
     "id": "9e9417c571944efd",
@@ -16955,7 +16955,7 @@
   "Desmond Bane|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "76ed9b9645501a64",
@@ -17011,7 +17011,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2178,
+    "comparison_size": 2179,
     "contracted": true,
     "family": "negative_space",
     "id": "0198f2a397ab9f44",
@@ -17033,7 +17033,7 @@
   "Desmond Bane|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "34ad3e24c645a3c3",
@@ -17109,7 +17109,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "1a23c18d58aa0765",
@@ -17129,7 +17129,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2178,
+    "comparison_size": 2179,
     "contracted": true,
     "family": "negative_space",
     "id": "0cf825789e77704e",
@@ -17605,7 +17605,7 @@
   "Devin Booker|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "ca0a9eca33c6f40b",
@@ -17923,7 +17923,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14660,
+    "comparison_size": 14661,
     "contracted": true,
     "family": "cohort",
     "id": "eac31bc75c1e990b",
@@ -17936,7 +17936,7 @@
      "value": 62587158
     },
     "rank": 2,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Devin Booker's $61 million in 2027-28 would be the second-highest single-season salary by a player from the United States, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 61015192
@@ -18025,7 +18025,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "5c1c3a5327dbca57",
@@ -18121,7 +18121,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14660,
+    "comparison_size": 14661,
     "contracted": true,
     "family": "cohort",
     "id": "fba5e5d7b98ba85b",
@@ -18134,7 +18134,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Devin Booker's $69.9 million in 2028-29 would be the highest single-season salary by a player from the United States, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 69877500
@@ -18239,7 +18239,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "06275d61e35e2d62",
@@ -18335,7 +18335,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14660,
+    "comparison_size": 14661,
     "contracted": true,
     "family": "cohort",
     "id": "3544d7f507ef29a3",
@@ -18348,7 +18348,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Devin Booker's $75.5 million in 2029-30 would be the highest single-season salary by a player from the United States, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 75467700
@@ -18513,7 +18513,7 @@
   "Devin Vassell|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "8185427c3756b429",
@@ -18633,7 +18633,7 @@
   "Devin Vassell|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "19654e08ead51275",
@@ -18963,7 +18963,7 @@
   "Dillon Brooks|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "0312e2d7cfcf3eb7",
@@ -19493,7 +19493,7 @@
   "Domantas Sabonis|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "d3813328a20a9686",
@@ -19671,7 +19671,7 @@
   "Domantas Sabonis|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "46959a65be2e190a",
@@ -20139,7 +20139,7 @@
   "Donovan Mitchell|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "701b93144ef37c78",
@@ -20357,7 +20357,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "f0c2af6ffa04c5de",
@@ -20373,7 +20373,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "4489be90dff6cce8",
@@ -20469,7 +20469,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14660,
+    "comparison_size": 14661,
     "contracted": true,
     "family": "cohort",
     "id": "eaa84d53ed5b562b",
@@ -20482,7 +20482,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Donovan Mitchell's $63.5 million in 2027-28 would be the highest single-season salary by a player from the United States, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 63509985
@@ -20667,7 +20667,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14660,
+    "comparison_size": 14661,
     "contracted": true,
     "family": "cohort",
     "id": "9a4825494c4b6df8",
@@ -20680,7 +20680,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Donovan Mitchell's $68.6 million in 2028-29 would be the highest single-season salary by a player from the United States, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 68590784
@@ -20769,7 +20769,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "f487c370eda072c0",
@@ -20865,7 +20865,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14660,
+    "comparison_size": 14661,
     "contracted": true,
     "family": "cohort",
     "id": "29aab197efe5ea72",
@@ -20878,7 +20878,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Donovan Mitchell's $73.7 million in 2029-30 would be the highest single-season salary by a player from the United States, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 73671583
@@ -20967,7 +20967,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "1c879e4b3b3fe3e9",
@@ -21063,7 +21063,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14660,
+    "comparison_size": 14661,
     "contracted": true,
     "family": "cohort",
     "id": "9022a97505e8e23f",
@@ -21076,7 +21076,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Donovan Mitchell's $78.8 million in 2030-31 would be the highest single-season salary by a player from the United States, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 78752382
@@ -21167,7 +21167,7 @@
   "Dorian Finney-Smith|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "ee053c77bf9ebbf2",
@@ -21383,7 +21383,7 @@
   "Draymond Green|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "1b17ceb9b942b715",
@@ -21521,7 +21521,7 @@
   "Duncan Robinson|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "83b91d70be38f628",
@@ -21557,7 +21557,7 @@
    },
    {
     "ahead": "Fred VanVleet and Wesley Matthews",
-    "comparison_size": 976,
+    "comparison_size": 977,
     "contracted": false,
     "family": "cohort",
     "id": "70946b6264dc3fb7",
@@ -21570,7 +21570,7 @@
      "value": 215684923
     },
     "rank": 3,
-    "scope_note": "Ranked on money already paid against 977 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Duncan Robinson is still playing, so this is his total to date.",
+    "scope_note": "Ranked on money already paid against 978 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Duncan Robinson is still playing, so this is his total to date.",
     "text": "Duncan Robinson will have earned $106.1 million by the end of 2026-27, the third-most by an undrafted player, behind Fred VanVleet and Wesley Matthews.",
     "type": "approaches",
     "value": 106097612
@@ -21875,7 +21875,7 @@
   "Dyson Daniels|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "b59a6181b0e60dcb",
@@ -22507,7 +22507,7 @@
   "Evan Mobley|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "621f73d801bcd871",
@@ -22641,7 +22641,7 @@
   "Evan Mobley|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "390a5adf2f27efd8",
@@ -22719,7 +22719,7 @@
   "Evan Mobley|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "f165325506779c0e",
@@ -22795,7 +22795,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3318,
+    "comparison_size": 3319,
     "contracted": true,
     "family": "cohort",
     "id": "1ca199e2940d6f7c",
@@ -22808,7 +22808,7 @@
      "value": 59033114
     },
     "rank": 3,
-    "scope_note": "Cohort of 526 players and 3318 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 527 players and 3319 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Evan Mobley's $57.5 million in 2028-29 would be the third-highest single-season salary by a center, behind Nikola Jokic and Joel Embiid.",
     "type": "approaches",
     "value": 57528684
@@ -22873,7 +22873,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "0513e6bf848cd5e8",
@@ -22889,7 +22889,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "d82d901912862ee8",
@@ -22965,7 +22965,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14660,
+    "comparison_size": 14661,
     "contracted": true,
     "family": "cohort",
     "id": "b917a392ebe1b581",
@@ -22978,7 +22978,7 @@
      "value": 62587158
     },
     "rank": 2,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Evan Mobley's $61.2 million in 2029-30 would be the second-highest single-season salary by a player from the United States, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 61240212
@@ -23025,7 +23025,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3318,
+    "comparison_size": 3319,
     "contracted": true,
     "family": "cohort",
     "id": "1bc0043c64779296",
@@ -23038,7 +23038,7 @@
      "value": 59033114
     },
     "rank": 1,
-    "scope_note": "Cohort of 526 players and 3318 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 527 players and 3319 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Evan Mobley's $61.2 million in 2029-30 would be the highest single-season salary by a center, passing Nikola Jokic's $59 million (2026-27).",
     "type": "sets",
     "value": 61240212
@@ -23185,7 +23185,7 @@
   "Franz Wagner|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "fb6583302fbf38a3",
@@ -23401,7 +23401,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2178,
+    "comparison_size": 2179,
     "contracted": false,
     "family": "negative_space",
     "id": "e57243613563eb46",
@@ -23543,7 +23543,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "e22abec174436e7c",
@@ -23563,7 +23563,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2178,
+    "comparison_size": 2179,
     "contracted": true,
     "family": "negative_space",
     "id": "e7a6a1f881e55176",
@@ -23585,7 +23585,7 @@
   "Franz Wagner|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "1997f3c96b5459e1",
@@ -23721,7 +23721,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "508d61dc52b0781b",
@@ -23741,7 +23741,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2178,
+    "comparison_size": 2179,
     "contracted": true,
     "family": "negative_space",
     "id": "82cc318bd8e32b5c",
@@ -23763,7 +23763,7 @@
   "Franz Wagner|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "a89fc814ad97daad",
@@ -23899,7 +23899,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "efb6bf18c252d392",
@@ -23919,7 +23919,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2178,
+    "comparison_size": 2179,
     "contracted": true,
     "family": "negative_space",
     "id": "64bdf6e0e8ea6dcc",
@@ -23992,7 +23992,7 @@
      "value": 19360228
     },
     "rank": 1,
-    "scope_note": "Cohort of 721 players and 3255 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 721 players and 3256 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Fred VanVleet's $21.2 million in 2020-21 was the highest single-season salary by an undrafted player, passing Wesley Matthews' $19.4 million (2018-19).",
     "type": "sets",
     "value": 21250000
@@ -24014,7 +24014,7 @@
      "value": 21250000
     },
     "rank": 1,
-    "scope_note": "Cohort of 826 players and 3255 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 826 players and 3256 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Fred VanVleet's $21.2 million in 2022-23 tied the highest single-season salary by an undrafted player, matching his own $21.2 million (2020-21).",
     "type": "ties",
     "value": 21250000
@@ -24072,7 +24072,7 @@
      "value": 21250000
     },
     "rank": 1,
-    "scope_note": "Cohort of 867 players and 3255 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 867 players and 3256 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Fred VanVleet's $40.8 million in 2023-24 was the highest single-season salary by an undrafted player, breaking his own mark of $21.2 million in 2020-21.",
     "type": "sets",
     "value": 40806300
@@ -24130,7 +24130,7 @@
      "value": 40806300
     },
     "rank": 1,
-    "scope_note": "Cohort of 900 players and 3255 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 900 players and 3256 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Fred VanVleet's $42.8 million in 2024-25 was the highest single-season salary by an undrafted player, breaking his own mark of $40.8 million in 2023-24.",
     "type": "sets",
     "value": 42846615
@@ -24157,7 +24157,7 @@
   "Fred VanVleet|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "9dc224badf1263ea",
@@ -24173,7 +24173,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 976,
+    "comparison_size": 977,
     "contracted": false,
     "family": "cohort",
     "id": "0a430af6552e59a3",
@@ -24186,14 +24186,14 @@
      "value": 118030476
     },
     "rank": 1,
-    "scope_note": "Ranked on money already paid against 977 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Fred VanVleet is still playing, so this is his total to date.",
+    "scope_note": "Ranked on money already paid against 978 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Fred VanVleet is still playing, so this is his total to date.",
     "text": "Fred VanVleet will have earned $215.7 million by the end of 2026-27, more than any other undrafted player, ahead of Wesley Matthews' $118 million (2023-24).",
     "type": "sets",
     "value": 215684923
    },
    {
     "ahead": null,
-    "comparison_size": 3254,
+    "comparison_size": 3255,
     "contracted": false,
     "family": "cohort",
     "id": "0ab3d23080162dca",
@@ -24206,7 +24206,7 @@
      "value": 42846615
     },
     "rank": 4,
-    "scope_note": "Cohort of 978 players and 3255 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 979 players and 3256 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Fred VanVleet's $25 million in 2026-27 is the fourth-highest single-season salary by an undrafted player, behind his own $42.8 million (2024-25).",
     "type": "approaches",
     "value": 25000000
@@ -24639,7 +24639,7 @@
   "Gary Trent Jr|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "c9af6cc23a95859f",
@@ -25581,7 +25581,7 @@
   "Giannis Antetokounmpo|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 567,
+    "comparison_size": 568,
     "contracted": false,
     "family": "cap_context",
     "id": "303188806ec615d6",
@@ -25863,7 +25863,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "754859047786028d",
@@ -27379,7 +27379,7 @@
   "Herb Jones|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "f8893d2daa024aa2",
@@ -27619,7 +27619,7 @@
   "Immanuel Quickley|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "db39b0a488ffce80",
@@ -27699,7 +27699,7 @@
   "Immanuel Quickley|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "44b0968938af3f01",
@@ -27823,7 +27823,7 @@
   "Isaiah Hartenstein|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "e08f866ae3d3ae66",
@@ -27943,7 +27943,7 @@
   "Isaiah Hartenstein|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "ba0df98aa4872d1b",
@@ -28231,7 +28231,7 @@
   "Ivica Zubac|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "4133da88e8c00cd6",
@@ -28565,7 +28565,7 @@
   "Ja Morant|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "7e0321f7f0676b48",
@@ -28663,7 +28663,7 @@
   "Ja Morant|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "1e956b8a154138af",
@@ -28913,7 +28913,7 @@
   "Jabari Smith|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "59de74fe4e172109",
@@ -28973,7 +28973,7 @@
   "Jabari Smith|2030-31": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "96eab4b72f5e5b5c",
@@ -29109,7 +29109,7 @@
   "Jaden McDaniels|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "e1d14d1679968f70",
@@ -29209,7 +29209,7 @@
   "Jaden McDaniels|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "813e0d2525f52b4d",
@@ -29265,7 +29265,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2178,
+    "comparison_size": 2179,
     "contracted": true,
     "family": "negative_space",
     "id": "d84b22ee8ec06c2b",
@@ -29343,7 +29343,7 @@
   "Jakob Poeltl|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "c7cdb5be2e4c9416",
@@ -29361,7 +29361,7 @@
   "Jakob Poeltl|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "e50f95b3511508d0",
@@ -29379,7 +29379,7 @@
   "Jakob Poeltl|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "e21c7a73a6681dfb",
@@ -29535,7 +29535,7 @@
   "Jalen Brunson|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "30770278a979aa30",
@@ -29775,7 +29775,7 @@
   "Jalen Brunson|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "38e945b72bac3b1e",
@@ -30037,7 +30037,7 @@
   "Jalen Duren|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "eb3db18a6a0ca742",
@@ -30115,7 +30115,7 @@
   "Jalen Duren|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "891de014483c1074",
@@ -30193,7 +30193,7 @@
   "Jalen Duren|2030-31": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "d319799270e21af2",
@@ -30287,7 +30287,7 @@
   "Jalen Green|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "884cf0a7044dc6d7",
@@ -30445,7 +30445,7 @@
   "Jalen Johnson|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "3c21371bbc561aa1",
@@ -30545,7 +30545,7 @@
   "Jalen Johnson|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "01d4a4975d67b740",
@@ -30669,7 +30669,7 @@
   "Jalen Suggs|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "ec1f4813ca9755c8",
@@ -30687,7 +30687,7 @@
   "Jalen Suggs|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "ac18dbd55b97151c",
@@ -30803,7 +30803,7 @@
   "Jalen Williams|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "5f793533ae1a7842",
@@ -30881,7 +30881,7 @@
   "Jalen Williams|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "302b2c961a43c606",
@@ -30959,7 +30959,7 @@
   "Jalen Williams|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "4d227d6839579ed4",
@@ -31073,7 +31073,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "65bacbb108e11305",
@@ -31325,7 +31325,7 @@
   "Jamal Murray|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "b821afdf44fcf504",
@@ -31543,7 +31543,7 @@
   "Jamal Murray|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "37a0fcb9ae0b310c",
@@ -32101,7 +32101,7 @@
   "James Harden|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3326,
+    "comparison_size": 3327,
     "contracted": false,
     "family": "career_earnings",
     "id": "aba2012b1ec732d0",
@@ -32181,7 +32181,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2521,
+    "comparison_size": 2522,
     "contracted": false,
     "family": "cohort",
     "id": "23705d47564aba78",
@@ -32194,7 +32194,7 @@
      "value": 587825955
     },
     "rank": 5,
-    "scope_note": "Ranked on money already paid against 2522 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. James Harden is still playing, so this is his total to date.",
+    "scope_note": "Ranked on money already paid against 2523 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. James Harden is still playing, so this is his total to date.",
     "text": "James Harden will have earned $444.2 million by the end of 2026-27, the fifth-most by a player from the United States, behind LeBron James' $587.8 million (2026-27).",
     "type": "approaches",
     "value": 444204586
@@ -32263,7 +32263,7 @@
   "James Harden|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "bb0e5ed8065ed27d",
@@ -32421,7 +32421,7 @@
   "Jaren Jackson Jr|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "b696b1b63dc446b6",
@@ -32557,7 +32557,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": false,
     "family": "negative_space",
     "id": "a31c5db028623937",
@@ -32595,7 +32595,7 @@
   "Jaren Jackson Jr|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "172521767da55be2",
@@ -32691,7 +32691,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "1c7bb0d30cf48c97",
@@ -32713,7 +32713,7 @@
   "Jaren Jackson Jr|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "6c72a040c97ce8a5",
@@ -32809,7 +32809,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "19fbed0726e8bb85",
@@ -32847,7 +32847,7 @@
   "Jaren Jackson Jr|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "a1e6843226e2cb14",
@@ -32943,7 +32943,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "8ba529af81fab2db",
@@ -33207,7 +33207,7 @@
   "Jarrett Allen|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "45de59c19cae7b4b",
@@ -33245,7 +33245,7 @@
   "Jarrett Allen|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "6a8b83e544536776",
@@ -33571,7 +33571,7 @@
   "Jaylen Brown|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "b75c208d935494e1",
@@ -33707,7 +33707,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14659,
+    "comparison_size": 14660,
     "contracted": false,
     "family": "cohort",
     "id": "4cdac6d9d8c6c065",
@@ -33720,7 +33720,7 @@
      "value": 62587158
     },
     "rank": 5,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Jaylen Brown's $57.7 million in 2026-27 is the fifth-highest single-season salary by a player from the United States, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 57736350
@@ -33829,7 +33829,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "1435537f941ab942",
@@ -33905,7 +33905,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14660,
+    "comparison_size": 14661,
     "contracted": true,
     "family": "cohort",
     "id": "106d043421af2c76",
@@ -33918,7 +33918,7 @@
      "value": 62587158
     },
     "rank": 2,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Jaylen Brown's $61.7 million in 2027-28 would be the second-highest single-season salary by a player from the United States, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 61672814
@@ -34023,7 +34023,7 @@
   "Jaylen Brown|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "54fce672db9e2665",
@@ -34099,7 +34099,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14660,
+    "comparison_size": 14661,
     "contracted": true,
     "family": "cohort",
     "id": "44ce90ec3c88521e",
@@ -34112,7 +34112,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Jaylen Brown's $65.6 million in 2028-29 would be the highest single-season salary by a player from the United States, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 65609278
@@ -34421,7 +34421,7 @@
   "Jayson Tatum|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 567,
+    "comparison_size": 568,
     "contracted": false,
     "family": "cap_context",
     "id": "5819f24d380bbc71",
@@ -34441,7 +34441,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "6d6f44738fc3cd56",
@@ -34597,7 +34597,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14659,
+    "comparison_size": 14660,
     "contracted": false,
     "family": "cohort",
     "id": "adee653ec823a5fc",
@@ -34610,7 +34610,7 @@
      "value": 62587158
     },
     "rank": 3,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Jayson Tatum's $58.5 million in 2026-27 is the third-highest single-season salary by a player from the United States, behind Stephen Curry and Stephen Curry.",
     "type": "approaches",
     "value": 58456566
@@ -34719,7 +34719,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "5573fd5f5cb45173",
@@ -34815,7 +34815,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14660,
+    "comparison_size": 14661,
     "contracted": true,
     "family": "cohort",
     "id": "63994a3110d9e53e",
@@ -34828,7 +34828,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Jayson Tatum's $62.8 million in 2027-28 would be the highest single-season salary by a player from the United States, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 62786682
@@ -35017,7 +35017,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14660,
+    "comparison_size": 14661,
     "contracted": true,
     "family": "cohort",
     "id": "ff51f73be1cd0acf",
@@ -35030,7 +35030,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Jayson Tatum's $67.1 million in 2028-29 would be the highest single-season salary by a player from the United States, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 67116798
@@ -35139,7 +35139,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "e09cae620e116f75",
@@ -35235,7 +35235,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14660,
+    "comparison_size": 14661,
     "contracted": true,
     "family": "cohort",
     "id": "f9319d028b706173",
@@ -35248,7 +35248,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Jayson Tatum's $71.4 million in 2029-30 would be the highest single-season salary by a player from the United States, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 71446914
@@ -35591,7 +35591,7 @@
   "Jerami Grant|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "5480e5cc2afc111b",
@@ -36421,7 +36421,7 @@
   "Jimmy Butler|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "99e7c9d814661f8e",
@@ -37044,7 +37044,7 @@
      "value": 47607350
     },
     "rank": 1,
-    "scope_note": "Cohort of 491 players and 3318 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 491 players and 3319 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Joel Embiid's $47.6 million in 2023-24 tied the highest single-season salary by a center, matching Nikola Jokic's $47.6 million (2023-24).",
     "type": "ties",
     "value": 47607350
@@ -37194,7 +37194,7 @@
      "value": 51415938
     },
     "rank": 1,
-    "scope_note": "Cohort of 505 players and 3318 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 505 players and 3319 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Joel Embiid's $51.4 million in 2024-25 tied the highest single-season salary by a center, matching Nikola Jokic's $51.4 million (2024-25).",
     "type": "ties",
     "value": 51415938
@@ -37312,7 +37312,7 @@
      "value": 55224526
     },
     "rank": 1,
-    "scope_note": "Cohort of 519 players and 3318 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 519 players and 3319 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Joel Embiid's $55.2 million in 2025-26 tied the highest single-season salary by a center, matching Nikola Jokic's $55.2 million (2025-26).",
     "type": "ties",
     "value": 55224526
@@ -37401,7 +37401,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 524,
+    "comparison_size": 525,
     "contracted": false,
     "family": "cohort",
     "id": "236dcf17ddddeb02",
@@ -37414,7 +37414,7 @@
      "value": 364017409
     },
     "rank": 1,
-    "scope_note": "Ranked on money already paid against 525 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Joel Embiid is still playing, so this is his total to date.",
+    "scope_note": "Ranked on money already paid against 526 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Joel Embiid is still playing, so this is his total to date.",
     "text": "Joel Embiid will have earned $379.7 million by the end of 2026-27, more than any other center, passing Nikola Jokic's $364 million (2026-27).",
     "type": "sets",
     "value": 379675240
@@ -37481,7 +37481,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14659,
+    "comparison_size": 14660,
     "contracted": false,
     "family": "cohort",
     "id": "81e24bf26e575088",
@@ -37494,7 +37494,7 @@
      "value": 62587158
     },
     "rank": 5,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Joel Embiid's $57.7 million in 2026-27 is the fifth-highest single-season salary by a player from the United States, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 57736350
@@ -37541,7 +37541,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3317,
+    "comparison_size": 3318,
     "contracted": false,
     "family": "cohort",
     "id": "022107e9a5e7aa8a",
@@ -37554,7 +37554,7 @@
      "value": 59033114
     },
     "rank": 2,
-    "scope_note": "Cohort of 526 players and 3318 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 527 players and 3319 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Joel Embiid's $57.7 million in 2026-27 is the second-highest single-season salary by a center, behind Nikola Jokic's $59 million (2026-27).",
     "type": "approaches",
     "value": 57736350
@@ -37603,7 +37603,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "005816314ce9117d",
@@ -37679,7 +37679,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14660,
+    "comparison_size": 14661,
     "contracted": true,
     "family": "cohort",
     "id": "d0ac9b1ee91d90d8",
@@ -37692,7 +37692,7 @@
      "value": 62587158
     },
     "rank": 2,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Joel Embiid's $62.4 million in 2027-28 would be the second-highest single-season salary by a player from the United States, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 62355258
@@ -37739,7 +37739,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3318,
+    "comparison_size": 3319,
     "contracted": true,
     "family": "cohort",
     "id": "f42d503c0ba27c19",
@@ -37752,7 +37752,7 @@
      "value": 59033114
     },
     "rank": 1,
-    "scope_note": "Cohort of 526 players and 3318 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 527 players and 3319 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Joel Embiid's $62.4 million in 2027-28 would be the highest single-season salary by a center, passing Nikola Jokic's $59 million (2026-27).",
     "type": "sets",
     "value": 62355258
@@ -37817,7 +37817,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "2fd4d5225aa6e46e",
@@ -37893,7 +37893,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14660,
+    "comparison_size": 14661,
     "contracted": true,
     "family": "cohort",
     "id": "106db75719f6ca09",
@@ -37906,7 +37906,7 @@
      "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Joel Embiid's $67 million in 2028-29 would be the highest single-season salary by a player from the United States, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
     "value": 66974166
@@ -37953,7 +37953,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3318,
+    "comparison_size": 3319,
     "contracted": true,
     "family": "cohort",
     "id": "6ea8c7eb23244f18",
@@ -37966,7 +37966,7 @@
      "value": 59033114
     },
     "rank": 1,
-    "scope_note": "Cohort of 526 players and 3318 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 527 players and 3319 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Joel Embiid's $67 million in 2028-29 would be the highest single-season salary by a center, passing Nikola Jokic's $59 million (2026-27).",
     "type": "sets",
     "value": 66974166
@@ -38065,7 +38065,7 @@
   "John Collins|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "3c8bf683ebae8f83",
@@ -39359,7 +39359,7 @@
   "Jordan Poole|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "734a6f818554bc58",
@@ -39557,7 +39557,7 @@
   "Josh Giddey|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "fc9ba512c17d9597",
@@ -39575,7 +39575,7 @@
   "Josh Hart|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "e070394eb1463559",
@@ -40343,7 +40343,7 @@
   "Julius Randle|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "a1f002731fc0c50f",
@@ -40421,7 +40421,7 @@
   "Julius Randle|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "8bda2a1efb59414a",
@@ -41503,7 +41503,7 @@
   "Karl-Anthony Towns|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "a3738b1a3a703b22",
@@ -41619,7 +41619,7 @@
    },
    {
     "ahead": "Joel Embiid and Nikola Jokic",
-    "comparison_size": 524,
+    "comparison_size": 525,
     "contracted": false,
     "family": "cohort",
     "id": "56afa078a85c02b1",
@@ -41632,7 +41632,7 @@
      "value": 379675240
     },
     "rank": 3,
-    "scope_note": "Ranked on money already paid against 525 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Karl-Anthony Towns is still playing, so this is his total to date.",
+    "scope_note": "Ranked on money already paid against 526 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Karl-Anthony Towns is still playing, so this is his total to date.",
     "text": "Karl-Anthony Towns will have earned $343.4 million by the end of 2026-27, the third-most by a center, behind Joel Embiid and Nikola Jokic.",
     "type": "approaches",
     "value": 343399827
@@ -41779,7 +41779,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3317,
+    "comparison_size": 3318,
     "contracted": false,
     "family": "cohort",
     "id": "f92b30c681bfa1b3",
@@ -41792,7 +41792,7 @@
      "value": 59033114
     },
     "rank": 3,
-    "scope_note": "Cohort of 526 players and 3318 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 527 players and 3319 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Karl-Anthony Towns' $57.1 million in 2026-27 is the third-highest single-season salary by a center, behind Nikola Jokic and Joel Embiid.",
     "type": "approaches",
     "value": 57078728
@@ -41881,7 +41881,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "5a4a879ce9844451",
@@ -42037,7 +42037,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3318,
+    "comparison_size": 3319,
     "contracted": true,
     "family": "cohort",
     "id": "9cecaee0dd2aac8e",
@@ -42050,7 +42050,7 @@
      "value": 59033114
     },
     "rank": 1,
-    "scope_note": "Cohort of 526 players and 3318 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 527 players and 3319 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Karl-Anthony Towns' $61 million in 2027-28 would be the highest single-season salary by a center, passing Nikola Jokic's $59 million (2026-27).",
     "type": "sets",
     "value": 61015192
@@ -42545,7 +42545,7 @@
   "Kawhi Leonard|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "0e79ce26e268a032",
@@ -42765,7 +42765,7 @@
   "Kawhi Leonard|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "dc3c6b43cc75a694",
@@ -42821,7 +42821,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14660,
+    "comparison_size": 14661,
     "contracted": true,
     "family": "cohort",
     "id": "8c5902a5fc664c32",
@@ -42834,7 +42834,7 @@
      "value": 62587158
     },
     "rank": 3,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Kawhi Leonard's $58.9 million in 2028-29 would be the third-highest single-season salary by a player from the United States, behind Stephen Curry and Stephen Curry.",
     "type": "approaches",
     "value": 58900000
@@ -42883,7 +42883,7 @@
   "Keaton Wagler|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 60,
+    "comparison_size": 61,
     "contracted": false,
     "family": "cohort",
     "id": "5b400ef5dc51ba99",
@@ -42896,14 +42896,14 @@
      "value": 14748000
     },
     "rank": 5,
-    "scope_note": "Ranked on money already paid against 61 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Keaton Wagler is still playing, so this is his total to date.",
+    "scope_note": "Ranked on money already paid against 62 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Keaton Wagler is still playing, so this is his total to date.",
     "text": "Keaton Wagler will have earned $9.7 million by the end of 2026-27, the fifth-most in the 2026 draft class, behind AJ Dybantsa's $14.7 million (2026-27).",
     "type": "approaches",
     "value": 9674760
    },
    {
     "ahead": null,
-    "comparison_size": 60,
+    "comparison_size": 61,
     "contracted": false,
     "family": "cohort",
     "id": "a5904ea7fa25888d",
@@ -42916,7 +42916,7 @@
      "value": 14748000
     },
     "rank": 5,
-    "scope_note": "Cohort of 61 players and 61 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Keaton Wagler's $9.7 million in 2026-27 is the fifth-highest single-season salary in the 2026 draft class, behind AJ Dybantsa's $14.7 million (2026-27).",
     "type": "approaches",
     "value": 9674760
@@ -42925,7 +42925,7 @@
   "Keaton Wagler|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 61,
+    "comparison_size": 62,
     "contracted": true,
     "family": "cohort",
     "id": "8a78cde4893d47a9",
@@ -42938,7 +42938,7 @@
      "value": 14748000
     },
     "rank": 5,
-    "scope_note": "Cohort of 61 players and 61 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Keaton Wagler's $10.2 million in 2027-28 would be the fifth-highest single-season salary in the 2026 draft class, behind AJ Dybantsa's $14.7 million (2026-27).",
     "type": "approaches",
     "value": 10158240
@@ -42947,7 +42947,7 @@
   "Keaton Wagler|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 61,
+    "comparison_size": 62,
     "contracted": true,
     "family": "cohort",
     "id": "ad323df6952257c0",
@@ -42960,7 +42960,7 @@
      "value": 14748000
     },
     "rank": 5,
-    "scope_note": "Cohort of 61 players and 61 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Keaton Wagler's $10.6 million in 2028-29 would be the fifth-highest single-season salary in the 2026 draft class, behind AJ Dybantsa's $14.7 million (2026-27).",
     "type": "approaches",
     "value": 10641960
@@ -42985,7 +42985,7 @@
   "Keaton Wagler|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 61,
+    "comparison_size": 62,
     "contracted": true,
     "family": "cohort",
     "id": "35eb384ef0849f34",
@@ -42998,7 +42998,7 @@
      "value": 14748000
     },
     "rank": 2,
-    "scope_note": "Cohort of 61 players and 61 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Keaton Wagler's $13.5 million in 2029-30 would be the second-highest single-season salary in the 2026 draft class, behind AJ Dybantsa's $14.7 million (2026-27).",
     "type": "approaches",
     "value": 13483363
@@ -43179,7 +43179,7 @@
   "Keegan Murray|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "1641d8d7575b06a2",
@@ -43255,7 +43255,7 @@
   "Keegan Murray|2030-31": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "7c2ba46efe4015b0",
@@ -43953,7 +43953,7 @@
   "Kentavious Caldwell-Pope|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "e768662f2f8c8f61",
@@ -44861,7 +44861,7 @@
   "Kevin Durant|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3326,
+    "comparison_size": 3327,
     "contracted": false,
     "family": "career_earnings",
     "id": "247311cf62e9c109",
@@ -44941,7 +44941,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2521,
+    "comparison_size": 2522,
     "contracted": false,
     "family": "cohort",
     "id": "31d5a82774a57ce6",
@@ -44954,7 +44954,7 @@
      "value": 587825955
     },
     "rank": 2,
-    "scope_note": "Ranked on money already paid against 2522 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Kevin Durant is still playing, so this is his total to date.",
+    "scope_note": "Ranked on money already paid against 2523 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Kevin Durant is still playing, so this is his total to date.",
     "text": "Kevin Durant will have earned $555.7 million by the end of 2026-27, the second-most by a player from the United States, behind LeBron James' $587.8 million (2026-27).",
     "type": "approaches",
     "value": 555730087
@@ -45207,7 +45207,7 @@
   "Kevin Huerter|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "377b08c8c9034a3c",
@@ -45667,7 +45667,7 @@
   "Keyonte George|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "f41788b9360b6a50",
@@ -46243,7 +46243,7 @@
   "Khris Middleton|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "17cf60800e6fd264",
@@ -46261,7 +46261,7 @@
   "Kingston Flemings|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 61,
+    "comparison_size": 62,
     "contracted": true,
     "family": "cohort",
     "id": "6481002d3a92dbb7",
@@ -46274,7 +46274,7 @@
      "value": 14748000
     },
     "rank": 5,
-    "scope_note": "Cohort of 61 players and 61 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Kingston Flemings' $10.3 million in 2029-30 would be the fifth-highest single-season salary in the 2026 draft class, behind AJ Dybantsa's $14.7 million (2026-27).",
     "type": "approaches",
     "value": 10282441
@@ -46913,7 +46913,7 @@
   "Kristaps Porzingis|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "942fe12310ca79a2",
@@ -48095,7 +48095,7 @@
   "Kyrie Irving|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "a8eed3f0611074bf",
@@ -48307,7 +48307,7 @@
   "LaMelo Ball|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "b347a64fe5def48f",
@@ -48363,7 +48363,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "b7100c1df9dfd862",
@@ -48385,7 +48385,7 @@
   "LaMelo Ball|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "cae80ad4e86986b9",
@@ -48441,7 +48441,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "dacf336f9ca747d5",
@@ -48655,7 +48655,7 @@
   "Lauri Markkanen|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "76177cfacc3b285d",
@@ -48811,7 +48811,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": false,
     "family": "negative_space",
     "id": "908d196dc754677a",
@@ -48849,7 +48849,7 @@
   "Lauri Markkanen|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "f47d65ba4e5419d3",
@@ -48945,7 +48945,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "85bdaf4b89fdcfe3",
@@ -48967,7 +48967,7 @@
   "Lauri Markkanen|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "9bc423c93ed96442",
@@ -49103,7 +49103,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "9c529bbbf0e7c4ce",
@@ -49735,7 +49735,7 @@
   "LeBron James|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3326,
+    "comparison_size": 3327,
     "contracted": false,
     "family": "career_earnings",
     "id": "c92b9197efc2f1d9",
@@ -49795,7 +49795,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2521,
+    "comparison_size": 2522,
     "contracted": false,
     "family": "cohort",
     "id": "ca23262cd0a0ec87",
@@ -49808,7 +49808,7 @@
      "value": 555730087
     },
     "rank": 1,
-    "scope_note": "Ranked on money already paid against 2522 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. LeBron James is still playing, so this is his total to date.",
+    "scope_note": "Ranked on money already paid against 2523 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. LeBron James is still playing, so this is his total to date.",
     "text": "LeBron James will have earned $587.8 million by the end of 2026-27, more than any other player from the United States, ahead of Kevin Durant's $555.7 million (2026-27).",
     "type": "sets",
     "value": 587825955
@@ -50191,7 +50191,7 @@
   "Luka Doncic|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "bc137519faef4b75",
@@ -50325,7 +50325,7 @@
   "Luka Doncic|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "16f07b2a5a94cfac",
@@ -50341,7 +50341,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "3de3e55e52780154",
@@ -51129,7 +51129,7 @@
   "Malik Monk|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "de6e2d7e0b26a950",
@@ -51617,7 +51617,7 @@
   "Marcus Smart|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "1bb502c04b0b2901",
@@ -51769,7 +51769,7 @@
     "id": "8180bd3c0248ad84",
     "key": "cohort_career|draft_slot|22|Mason Plumlee|2026-27",
     "lead": null,
-    "margin": -47624160,
+    "margin": -50364465,
     "previous_holder": {
      "player": "Jarrett Allen",
      "season": "2026-27",
@@ -51777,9 +51777,9 @@
     },
     "rank": 3,
     "scope_note": "Ranked on money already paid against 43 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Mason Plumlee is still playing, so this is his total to date.",
-    "text": "Mason Plumlee will have earned $90.4 million by the end of 2026-27, the third-most by a No. 22 pick, behind Jarrett Allen and Bobby Portis.",
+    "text": "Mason Plumlee will have earned $87.7 million by the end of 2026-27, the third-most by a No. 22 pick, behind Jarrett Allen and Bobby Portis.",
     "type": "approaches",
-    "value": 90410422
+    "value": 87670117
    }
   ],
   "Max Strus|2023-24": [
@@ -52213,7 +52213,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2178,
+    "comparison_size": 2179,
     "contracted": false,
     "family": "negative_space",
     "id": "b0c3b7753077c399",
@@ -52335,7 +52335,7 @@
   "Mikal Bridges|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "54f745ba0be9fb69",
@@ -52393,7 +52393,7 @@
   "Mikal Bridges|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "baae048784f49b4f",
@@ -52451,7 +52451,7 @@
   "Mikal Bridges|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "0dc094b15a0e2dc0",
@@ -52527,7 +52527,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2178,
+    "comparison_size": 2179,
     "contracted": true,
     "family": "negative_space",
     "id": "2282377c7a0a05c9",
@@ -52897,7 +52897,7 @@
   "Mike Conley|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "2e88a1f6d134d9ef",
@@ -53015,7 +53015,7 @@
   "Mikel Brown|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 61,
+    "comparison_size": 62,
     "contracted": true,
     "family": "cohort",
     "id": "fc7506e4b42896fb",
@@ -53028,7 +53028,7 @@
      "value": 14748000
     },
     "rank": 3,
-    "scope_note": "Cohort of 61 players and 61 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Mikel Brown's $12.3 million in 2029-30 would be the third-highest single-season salary in the 2026 draft class, behind AJ Dybantsa and Darryn Peterson.",
     "type": "approaches",
     "value": 12256488
@@ -53081,7 +53081,7 @@
   "Mitchell Robinson|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "5ea0554726bce29b",
@@ -53511,7 +53511,7 @@
   "Myles Turner|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "9202dee20aef9851",
@@ -53655,7 +53655,7 @@
   "Naz Reid|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "6c0fea82bcc02cb2",
@@ -53671,7 +53671,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3255,
+    "comparison_size": 3256,
     "contracted": true,
     "family": "cohort",
     "id": "822d54b1ff8d2eb2",
@@ -53684,7 +53684,7 @@
      "value": 42846615
     },
     "rank": 4,
-    "scope_note": "Cohort of 978 players and 3255 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 979 players and 3256 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Naz Reid's $25 million in 2027-28 would be the fourth-highest single-season salary by an undrafted player, behind Fred VanVleet's $42.8 million (2024-25).",
     "type": "approaches",
     "value": 25000000
@@ -53693,7 +53693,7 @@
   "Naz Reid|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3255,
+    "comparison_size": 3256,
     "contracted": true,
     "family": "cohort",
     "id": "dcd99ad4f7d6fc5e",
@@ -53706,7 +53706,7 @@
      "value": 42846615
     },
     "rank": 4,
-    "scope_note": "Cohort of 978 players and 3255 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 979 players and 3256 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Naz Reid's $26.7 million in 2028-29 would be the fourth-highest single-season salary by an undrafted player, behind Fred VanVleet's $42.8 million (2024-25).",
     "type": "approaches",
     "value": 26724138
@@ -53715,7 +53715,7 @@
   "Naz Reid|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "ce739719f7e7f179",
@@ -53731,7 +53731,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3255,
+    "comparison_size": 3256,
     "contracted": true,
     "family": "cohort",
     "id": "45ca6fcd4bfb98c1",
@@ -53744,7 +53744,7 @@
      "value": 42846615
     },
     "rank": 4,
-    "scope_note": "Cohort of 978 players and 3255 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 979 players and 3256 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Naz Reid's $28.4 million in 2029-30 would be the fourth-highest single-season salary by an undrafted player, behind Fred VanVleet's $42.8 million (2024-25).",
     "type": "approaches",
     "value": 28448276
@@ -54183,7 +54183,7 @@
   "Nicolas Claxton|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "7caf301ac980bb36",
@@ -54712,7 +54712,7 @@
      "value": 47607350
     },
     "rank": 1,
-    "scope_note": "Cohort of 491 players and 3318 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 491 players and 3319 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Nikola Jokic's $47.6 million in 2023-24 tied the highest single-season salary by a center, matching Joel Embiid's $47.6 million (2023-24).",
     "type": "ties",
     "value": 47607350
@@ -54906,7 +54906,7 @@
      "value": 51415938
     },
     "rank": 1,
-    "scope_note": "Cohort of 505 players and 3318 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 505 players and 3319 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Nikola Jokic's $51.4 million in 2024-25 tied the highest single-season salary by a center, matching Joel Embiid's $51.4 million (2024-25).",
     "type": "ties",
     "value": 51415938
@@ -55100,7 +55100,7 @@
      "value": 55224526
     },
     "rank": 1,
-    "scope_note": "Cohort of 519 players and 3318 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 519 players and 3319 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Nikola Jokic's $55.2 million in 2025-26 tied the highest single-season salary by a center, matching Joel Embiid's $55.2 million (2025-26).",
     "type": "ties",
     "value": 55224526
@@ -55169,7 +55169,7 @@
   "Nikola Jokic|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 567,
+    "comparison_size": 568,
     "contracted": false,
     "family": "cap_context",
     "id": "239bac848a894b82",
@@ -55269,7 +55269,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 524,
+    "comparison_size": 525,
     "contracted": false,
     "family": "cohort",
     "id": "84da15a2b0d5a00d",
@@ -55282,7 +55282,7 @@
      "value": 379675240
     },
     "rank": 2,
-    "scope_note": "Ranked on money already paid against 525 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Nikola Jokic is still playing, so this is his total to date.",
+    "scope_note": "Ranked on money already paid against 526 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Nikola Jokic is still playing, so this is his total to date.",
     "text": "Nikola Jokic will have earned $364 million by the end of 2026-27, the second-most by a center, behind Joel Embiid's $379.7 million (2026-27).",
     "type": "approaches",
     "value": 364017409
@@ -55409,7 +55409,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3317,
+    "comparison_size": 3318,
     "contracted": false,
     "family": "cohort",
     "id": "a02f2278ece240aa",
@@ -55422,7 +55422,7 @@
      "value": 57736350
     },
     "rank": 1,
-    "scope_note": "Cohort of 526 players and 3318 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 527 players and 3319 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Nikola Jokic's $59 million in 2026-27 is the highest single-season salary by a center, passing Joel Embiid's $57.7 million (2026-27).",
     "type": "sets",
     "value": 59033114
@@ -55511,7 +55511,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "7c1133da8e63e4a3",
@@ -55607,7 +55607,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3318,
+    "comparison_size": 3319,
     "contracted": true,
     "family": "cohort",
     "id": "4b4bf61981da773b",
@@ -55620,7 +55620,7 @@
      "value": 59033114
     },
     "rank": 1,
-    "scope_note": "Cohort of 526 players and 3318 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 527 players and 3319 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Nikola Jokic's $62.8 million in 2027-28 would be the highest single-season salary by a center, breaking his own mark of $59 million in 2026-27.",
     "type": "sets",
     "value": 62841702
@@ -56195,7 +56195,7 @@
   "Norman Powell|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "20ee76982ce2795a",
@@ -56479,7 +56479,7 @@
   "OG Anunoby|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "cdea5b8e93ed7bfe",
@@ -56635,7 +56635,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2178,
+    "comparison_size": 2179,
     "contracted": false,
     "family": "negative_space",
     "id": "a728bb879b7750a9",
@@ -56657,7 +56657,7 @@
   "OG Anunoby|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "f0dcbc624fa99af7",
@@ -56753,7 +56753,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "cd7efb2c19b4c8b5",
@@ -56773,7 +56773,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2178,
+    "comparison_size": 2179,
     "contracted": true,
     "family": "negative_space",
     "id": "1dc08be2ced942e7",
@@ -56795,7 +56795,7 @@
   "OG Anunoby|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "56ffeedc605cfd90",
@@ -56891,7 +56891,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "fb998c0e8164922a",
@@ -56911,7 +56911,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2178,
+    "comparison_size": 2179,
     "contracted": true,
     "family": "negative_space",
     "id": "02613f45914d4252",
@@ -57271,7 +57271,7 @@
   "PJ Washington|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "13cf4e246e39e6ea",
@@ -57307,7 +57307,7 @@
   "PJ Washington|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "bf3098a1efdb8551",
@@ -57493,7 +57493,7 @@
   "Paolo Banchero|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "74323d5c5ad83d77",
@@ -57589,7 +57589,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "2e369dbe91580bee",
@@ -57611,7 +57611,7 @@
   "Paolo Banchero|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "aa0ae812cbff3de8",
@@ -57707,7 +57707,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "bc55f30299f46330",
@@ -57729,7 +57729,7 @@
   "Paolo Banchero|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "bb355b7cec31b0c8",
@@ -57825,7 +57825,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "5927449da6dcfcd6",
@@ -57899,7 +57899,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "fa0becda172cdde4",
@@ -58015,7 +58015,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "52c1ca9d21fd557e",
@@ -58485,7 +58485,7 @@
   "Pascal Siakam|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "cf3d342ceba1fb7b",
@@ -58683,7 +58683,7 @@
   "Pascal Siakam|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "90e28231568491bf",
@@ -59039,7 +59039,7 @@
   "Patrick Williams|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "15c4f8a5583f942f",
@@ -59785,7 +59785,7 @@
   "Paul George|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3326,
+    "comparison_size": 3327,
     "contracted": false,
     "family": "career_earnings",
     "id": "36718f0ed925368f",
@@ -59865,7 +59865,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2521,
+    "comparison_size": 2522,
     "contracted": false,
     "family": "cohort",
     "id": "872935c2d9f9e963",
@@ -59878,7 +59878,7 @@
      "value": 587825955
     },
     "rank": 4,
-    "scope_note": "Ranked on money already paid against 2522 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Paul George is still playing, so this is his total to date.",
+    "scope_note": "Ranked on money already paid against 2523 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Paul George is still playing, so this is his total to date.",
     "text": "Paul George will have earned $462.1 million by the end of 2026-27, the fourth-most by a player from the United States, behind LeBron James' $587.8 million (2026-27).",
     "type": "approaches",
     "value": 462093207
@@ -60027,7 +60027,7 @@
   "Paul George|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "8ae2350a43ca2412",
@@ -61143,7 +61143,7 @@
   "Robert Williams|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "72ab845098e7c0fa",
@@ -61532,7 +61532,7 @@
      "value": 31650600
     },
     "rank": 1,
-    "scope_note": "Cohort of 475 players and 3318 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 475 players and 3319 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Rudy Gobert's $35.3 million in 2021-22 was the highest single-season salary by a center, passing Karl-Anthony Towns' $31.7 million (2021-22).",
     "type": "sets",
     "value": 35344828
@@ -61646,7 +61646,7 @@
      "value": 35344828
     },
     "rank": 1,
-    "scope_note": "Cohort of 483 players and 3318 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 483 players and 3319 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Rudy Gobert's $38.2 million in 2022-23 was the highest single-season salary by a center, breaking his own mark of $35.3 million in 2021-22.",
     "type": "sets",
     "value": 38172414
@@ -61849,7 +61849,7 @@
   "Rudy Gobert|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "c2f7d035cf4bf152",
@@ -61925,7 +61925,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 524,
+    "comparison_size": 525,
     "contracted": false,
     "family": "cohort",
     "id": "7f41d2eb8a9f02a8",
@@ -61938,7 +61938,7 @@
      "value": 379675240
     },
     "rank": 4,
-    "scope_note": "Ranked on money already paid against 525 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Rudy Gobert is still playing, so this is his total to date.",
+    "scope_note": "Ranked on money already paid against 526 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Rudy Gobert is still playing, so this is his total to date.",
     "text": "Rudy Gobert will have earned $332.8 million by the end of 2026-27, the fourth-most by a center, behind Joel Embiid's $379.7 million (2026-27).",
     "type": "approaches",
     "value": 332848195
@@ -63223,7 +63223,7 @@
   "Scottie Barnes|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "f18f188855d1c518",
@@ -63417,7 +63417,7 @@
   "Scottie Barnes|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "c4a88bb292143fba",
@@ -63533,7 +63533,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "53c80a3e1845278f",
@@ -63555,7 +63555,7 @@
   "Scottie Barnes|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "5d53280c6cc31fe5",
@@ -63671,7 +63671,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "10d722ee8904f433",
@@ -63693,7 +63693,7 @@
   "Scottie Barnes|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "d637140833ad9fa1",
@@ -63809,7 +63809,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "bd3275ac6c447031",
@@ -63883,7 +63883,7 @@
   "Shaedon Sharpe|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "33f2bb9f28fad227",
@@ -64133,7 +64133,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "de13e8e3aa8f51ff",
@@ -64149,7 +64149,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "fecd15d7dd5acbb6",
@@ -64399,7 +64399,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "d67e0d52a9a9e8b6",
@@ -64819,7 +64819,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "662512705a7c6e03",
@@ -65112,7 +65112,7 @@
      "value": 33285709
     },
     "rank": 1,
-    "scope_note": "Cohort of 1874 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 1874 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $34.7 million in 2017-18 was the highest single-season salary by a player from the United States, passing LeBron James' $33.3 million (2017-18).",
     "type": "sets",
     "value": 34682550
@@ -65322,7 +65322,7 @@
      "value": 35665000
     },
     "rank": 1,
-    "scope_note": "Cohort of 1955 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 1955 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $37.5 million in 2018-19 was the highest single-season salary by a player from the United States, passing Russell Westbrook's $35.7 million (2018-19).",
     "type": "sets",
     "value": 37457154
@@ -65500,7 +65500,7 @@
      "value": 38506482
     },
     "rank": 1,
-    "scope_note": "Cohort of 2028 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 2028 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $40.2 million in 2019-20 was the highest single-season salary by a player from the United States, passing Chris Paul's $38.5 million (2019-20).",
     "type": "sets",
     "value": 40231758
@@ -65678,7 +65678,7 @@
      "value": 41358814
     },
     "rank": 1,
-    "scope_note": "Cohort of 2099 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 2099 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $43 million in 2020-21 was the highest single-season salary by a player from the United States, passing Chris Paul's $41.4 million (2020-21).",
     "type": "sets",
     "value": 43006362
@@ -65856,7 +65856,7 @@
      "value": 44310840
     },
     "rank": 1,
-    "scope_note": "Cohort of 2190 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 2190 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $45.8 million in 2021-22 was the highest single-season salary by a player from the United States, passing James Harden's $44.3 million (2021-22).",
     "type": "sets",
     "value": 45780966
@@ -66034,7 +66034,7 @@
      "value": 47345760
     },
     "rank": 1,
-    "scope_note": "Cohort of 2260 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 2260 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $48.1 million in 2022-23 was the highest single-season salary by a player from the United States, passing John Wall's $47.3 million (2022-23).",
     "type": "sets",
     "value": 48070014
@@ -66196,7 +66196,7 @@
      "value": 48070014
     },
     "rank": 1,
-    "scope_note": "Cohort of 2334 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 2334 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $51.9 million in 2023-24 was the highest single-season salary by a player from the United States, breaking his own mark of $48.1 million in 2022-23.",
     "type": "sets",
     "value": 51915615
@@ -66374,7 +66374,7 @@
      "value": 51915615
     },
     "rank": 1,
-    "scope_note": "Cohort of 2395 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 2395 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $55.8 million in 2024-25 was the highest single-season salary by a player from the United States, breaking his own mark of $51.9 million in 2023-24.",
     "type": "sets",
     "value": 55761217
@@ -66536,7 +66536,7 @@
      "value": 55761217
     },
     "rank": 1,
-    "scope_note": "Cohort of 2477 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 2477 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $59.6 million in 2025-26 was the highest single-season salary by a player from the United States, breaking his own mark of $55.8 million in 2024-25.",
     "type": "sets",
     "value": 59606817
@@ -66625,7 +66625,7 @@
   "Stephen Curry|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 567,
+    "comparison_size": 568,
     "contracted": false,
     "family": "cap_context",
     "id": "858ea700ecf4aec3",
@@ -66645,7 +66645,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "dafb3b2d7b2cf422",
@@ -66661,7 +66661,7 @@
    },
    {
     "ahead": "LeBron James and Kevin Durant",
-    "comparison_size": 3326,
+    "comparison_size": 3327,
     "contracted": false,
     "family": "career_earnings",
     "id": "a7e1ea9c74487758",
@@ -66721,7 +66721,7 @@
    },
    {
     "ahead": "LeBron James and Kevin Durant",
-    "comparison_size": 2521,
+    "comparison_size": 2522,
     "contracted": false,
     "family": "cohort",
     "id": "f35e5c0731c67037",
@@ -66734,7 +66734,7 @@
      "value": 587825955
     },
     "rank": 3,
-    "scope_note": "Ranked on money already paid against 2522 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Stephen Curry is still playing, so this is his total to date.",
+    "scope_note": "Ranked on money already paid against 2523 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Stephen Curry is still playing, so this is his total to date.",
     "text": "Stephen Curry will have earned $535.8 million by the end of 2026-27, the third-most by a player from the United States, behind LeBron James and Kevin Durant.",
     "type": "approaches",
     "value": 535799873
@@ -66841,7 +66841,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14659,
+    "comparison_size": 14660,
     "contracted": false,
     "family": "cohort",
     "id": "3c9d8dd1eca4ef9b",
@@ -66854,7 +66854,7 @@
      "value": 59606817
     },
     "rank": 1,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Stephen Curry's $62.6 million in 2026-27 is the highest single-season salary by a player from the United States, breaking his own mark of $59.6 million in 2025-26.",
     "type": "sets",
     "value": 62587158
@@ -67045,7 +67045,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14660,
+    "comparison_size": 14661,
     "contracted": true,
     "family": "cohort",
     "id": "073fbe0e7a2d4df7",
@@ -67058,7 +67058,7 @@
      "value": 62587158
     },
     "rank": 2,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Stephen Curry's $60.2 million in 2028-29 would be the second-highest single-season salary by a player from the United States, behind his own $62.6 million (2026-27).",
     "type": "approaches",
     "value": 60156000
@@ -67446,7 +67446,7 @@
      "value": 29542010
     },
     "rank": 1,
-    "scope_note": "Cohort of 459 players and 3318 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 459 players and 3319 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Steven Adams' $29.6 million in 2020-21 was the highest single-season salary by a center, passing Joel Embiid's $29.5 million (2020-21).",
     "type": "sets",
     "value": 29592695
@@ -67593,7 +67593,7 @@
   "Steven Adams|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "c704ebac4481bd50",
@@ -69649,7 +69649,7 @@
   "Trae Young|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "d884f603bd03620d",
@@ -69785,7 +69785,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 549,
+    "comparison_size": 550,
     "contracted": false,
     "family": "franchise",
     "id": "d3c4e09618babaf8",
@@ -69807,7 +69807,7 @@
   "Trae Young|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "683d1b8894271639",
@@ -69883,7 +69883,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 550,
+    "comparison_size": 551,
     "contracted": true,
     "family": "franchise",
     "id": "56f7a6bd14dfad79",
@@ -69905,7 +69905,7 @@
   "Trae Young|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "d4dbd4b85ccdb212",
@@ -69981,7 +69981,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 550,
+    "comparison_size": 551,
     "contracted": true,
     "family": "franchise",
     "id": "ff8df680e4a19806",
@@ -70019,7 +70019,7 @@
   "Trae Young|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "52232c454b9ffd32",
@@ -70095,7 +70095,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 14660,
+    "comparison_size": 14661,
     "contracted": true,
     "family": "cohort",
     "id": "ca6d3b2f3778c00b",
@@ -70108,7 +70108,7 @@
      "value": 62587158
     },
     "rank": 5,
-    "scope_note": "Cohort of 2525 players and 14660 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
+    "scope_note": "Cohort of 2526 players and 14661 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Trae Young's $58.4 million in 2029-30 would be the fifth-highest single-season salary by a player from the United States, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 58396194
@@ -70175,7 +70175,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 550,
+    "comparison_size": 551,
     "contracted": true,
     "family": "franchise",
     "id": "f78668a0730fa687",
@@ -70405,7 +70405,7 @@
   "Trey Murphy|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "713c796a77e7a75b",
@@ -70795,7 +70795,7 @@
   "Tyrese Haliburton|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "fce554406dcca6d9",
@@ -71009,7 +71009,7 @@
   "Tyrese Haliburton|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "a11ae0fe5329dbfd",
@@ -71143,7 +71143,7 @@
   "Tyrese Haliburton|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "6af1bfb3bdd84d39",
@@ -71321,7 +71321,7 @@
   "Tyrese Maxey|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "84080ea786aa72cf",
@@ -71399,7 +71399,7 @@
   "Tyrese Maxey|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "3f557e1834d5ab97",
@@ -71457,7 +71457,7 @@
   "Tyrese Maxey|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "ec16b60d77209409",
@@ -72017,7 +72017,7 @@
   "Victor Wembanyama|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "f5adb720a36d2239",
@@ -72095,7 +72095,7 @@
   "Victor Wembanyama|2029-30": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "458831bef867271c",
@@ -72339,7 +72339,7 @@
   "Walker Kessler|2028-29": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "349216910924199e",
@@ -72479,7 +72479,7 @@
   "Wendell Carter Jr|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "c0e70a938cf5a299",
@@ -72532,7 +72532,7 @@
      "value": 17145838
     },
     "rank": 1,
-    "scope_note": "Cohort of 587 players and 3255 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 587 players and 3256 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Wesley Matthews' $17.9 million in 2017-18 was the highest single-season salary by an undrafted player, breaking his own mark of $17.1 million in 2016-17.",
     "type": "sets",
     "value": 17884175
@@ -72570,7 +72570,7 @@
      "value": 19245370
     },
     "rank": 1,
-    "scope_note": "Cohort of 635 players and 3255 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
+    "scope_note": "Cohort of 635 players and 3256 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
     "text": "Wesley Matthews' $19.4 million in 2018-19 was the highest single-season salary by an undrafted player, passing Tyler Johnson's $19.2 million (2018-19).",
     "type": "sets",
     "value": 19360228
@@ -73221,7 +73221,7 @@
   "Zach LaVine|2026-27": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": false,
     "family": "career_earnings",
     "id": "324884b778ef2c65",
@@ -73397,7 +73397,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": false,
     "family": "negative_space",
     "id": "0d38a0daacf77e21",
@@ -73885,7 +73885,7 @@
   "Zion Williamson|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 3327,
+    "comparison_size": 3328,
     "contracted": true,
     "family": "career_earnings",
     "id": "b3b63d3bd84658c9",
@@ -73981,7 +73981,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 2848,
+    "comparison_size": 2849,
     "contracted": true,
     "family": "negative_space",
     "id": "0b17d8087441d51f",
