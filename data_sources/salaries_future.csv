@@ -34,9 +34,9 @@ Jordan Walsh,Boston,,,,"$2,406,205","$2,406,205",GUARANTEED,"$5,000,000","$5,000
 Devin Carter,Boston,,,,"$678,882",$0,TWO-WAY,,,,,,,,,,,,,"$9,612,720"
 Amari Williams,Boston,,,,"$678,882",$0,TWO-WAY,,,,,,,,,,,,,"$490,128"
 Dillon Mitchell,Boston,,,,"$678,882",$0,TWO-WAY,,,,,,,,,,,,,"$490,128"
-Michael Porter,Brooklyn,,,,"$40,806,150","$40,806,150",GUARANTEED,,,,,,,,,,,,,"$114,999,150"
+Jordan Poole,Brooklyn,,,,"$34,044,642","$34,044,642",GUARANTEED,,,,,,,,,,,,,"$95,544,643"
 Julius Randle,Brooklyn,,,,"$33,333,334","$33,333,334",GUARANTEED,"$35,802,468","$35,802,468",PLAYER OPT,,,,,,,,,,"$133,073,920"
-Terance Mann,Brooklyn,,,,"$15,500,000","$15,500,000",GUARANTEED,"$16,000,000","$16,000,000",GUARANTEED,,,,,,,,,,"$58,423,077"
+Trey Murphy,Brooklyn,,,,"$27,000,000","$27,000,000",GUARANTEED,"$29,000,000","$29,000,000",GUARANTEED,"$31,000,000","$31,000,000",GUARANTEED,,,,,,,"$117,159,854"
 Day'Ron Sharpe,Brooklyn,,,,"$10,000,000","$10,000,000",GUARANTEED,"$10,000,000",$0,TEAM OPT,,,,,,,,,,"$20,239,122"
 Keon Ellis,Brooklyn,,,,"$9,000,000","$9,000,000",GUARANTEED,"$9,000,000",$0,TEAM OPT,,,,,,,,,,"$13,422,280"
 Moritz Wagner,Brooklyn,,,,"$9,000,000","$9,000,000",GUARANTEED,"$9,450,000",$0,TEAM OPT,,,,,,,,,,"$25,000,000"
@@ -317,9 +317,9 @@ Zyon Pullin,Minnesota,,,,"$678,882",$0,TWO-WAY,,,,,,,,,,,,,$0
 Rocco Zikarsky,Minnesota,,,,"$678,882",$0,TWO-WAY,,,,,,,,,,,,,$0
 Johni Broome,Minnesota,,,,"$589,145",$0,TWO-WAY,,,,,,,,,,,,,"$26,080,921"
 Zion Williamson,New Orleans,,,,"$42,166,510","$42,166,510",GUARANTEED,"$44,886,930",$0,NOT G,,,,,,,,,,"$118,338,270"
+Michael Porter,New Orleans,,,,"$40,806,150","$40,806,150",GUARANTEED,,,,,,,,,,,,,"$114,999,150"
 Jalen Green,New Orleans,,,,"$36,251,166","$36,251,166",GUARANTEED,"$36,000,000","$36,000,000",PLAYER OPT,,,,,,,,,,"$118,318,713"
-Jordan Poole,New Orleans,,,,"$34,044,642","$34,044,642",GUARANTEED,,,,,,,,,,,,,"$95,544,643"
-Trey Murphy,New Orleans,,,,"$27,000,000","$27,000,000",GUARANTEED,"$29,000,000","$29,000,000",GUARANTEED,"$31,000,000","$31,000,000",GUARANTEED,,,,,,,"$117,159,854"
+Terance Mann,New Orleans,,,,"$15,500,000","$15,500,000",GUARANTEED,"$16,000,000","$16,000,000",GUARANTEED,,,,,,,,,,"$58,423,077"
 Herb Jones,New Orleans,,,,"$14,898,786","$14,898,786",GUARANTEED,"$20,858,300","$20,858,300",GUARANTEED,"$22,526,964","$22,526,964",GUARANTEED,"$24,195,628","$24,195,628",PLAYER OPT,,,,"$109,393,614"
 Jeremiah Fears,New Orleans,,,,"$7,896,240","$7,896,240",GUARANTEED,"$8,271,960","$8,271,960",GUARANTEED,"$10,505,389",$0,TEAM OPT,,,,,,,"$23,688,240"
 Bennedict Mathurin,New Orleans,,,,"$7,500,000","$7,500,000",GUARANTEED,"$7,875,000","$7,875,000",PLAYER OPT,,,,,,,,,,"$31,808,293"
@@ -404,10 +404,6 @@ Adem Bona,Philadelphia,,,,"$2,296,271","$2,296,271",GUARANTEED,"$2,486,995",$0,N
 Caleb Love,Philadelphia,,,,"$678,882",$0,TWO-WAY,,,,,,,,,,,,,$0
 Rayan Rupert,Philadelphia,,,,"$678,882",$0,TWO-WAY,,,,,,,,,,,,,"$1,891,857"
 Tacko Fall,Philadelphia,,,,"$678,882",$0,TWO-WAY,,,,,,,,,,,,,$0
-Dillon Jones,Philadelphia,,,,,,,,,,,,,,,,,,,"$2,622,360"
-Taye Fields,Philadelphia,,,,,,,,,,,,,,,,,,,$0
-Jameer Nelson Jr,Philadelphia,,,,,,,,,,,,,,,,,,,$0
-Cris Carroll,Philadelphia,,,,,,,,,,,,,,,,,,,$0
 Devin Booker,Phoenix,,,,"$57,078,728","$57,078,728",GUARANTEED,"$61,015,192","$61,015,192",GUARANTEED,"$69,877,500","$69,877,500",GUARANTEED,"$75,467,700","$75,467,700",GUARANTEED,,,,"$365,787,184"
 Dejounte Murray,Phoenix,,,,"$32,785,071","$32,785,071",GUARANTEED,"$30,751,504","$30,751,504",PLAYER OPT,,,,,,,,,,"$123,154,813"
 Miles Bridges,Phoenix,,,,"$22,826,087","$22,826,087",GUARANTEED,,,,,,,,,,,,,"$75,000,000"
@@ -528,7 +524,7 @@ Tristan Vukcevic,Washington,,,,"$3,000,000","$3,000,000",GUARANTEED,"$3,000,000"
 Justin Champagnie,Washington,,,,"$2,667,944",$0,NOT G,"$3,005,085",$0,TEAM OPT,,,,,,,,,,"$4,149,578"
 Jamir Watkins,Washington,,,,"$678,882",$0,TWO-WAY,,,,,,,,,,,,,"$1,131,970"
 Felix Okpara,Washington,,,,"$678,882",$0,TWO-WAY,,,,,,,,,,,,,"$1,131,970"
-John Ukomadu,Washington,,,,"$487,703",$0,TWO-WAY,,,,,,,,,,,,,$0
+John Ukomadu,Washington,,,,"$487,703",$0,TWO-WAY,"$716,081",$0,TWO-WAY,,,,,,,,,,$0
 Bruce Brown,,,,,,,,,,,,,,,,,,,,"$26,080,921"
 Russell Westbrook,,,,,,,,,,,,,,,,,,,,"$6,937,924"
 Jonas Valanciunas,,,,,,,,,,,,,,,,,,,,"$20,295,000"
@@ -629,6 +625,7 @@ CJ Huntley,,,,,,,,,,,,,,,,,,,,$0
 Dalano Banton,,,,,,,,,,,,,,,,,,,,"$2,225,263"
 Isaiah Stevens,,,,,,,,,,,,,,,,,,,,$0
 Tristen Newton,,,,,,,,,,,,,,,,,,,,"$26,080,921"
+Dillon Jones,,,,,,,,,,,,,,,,,,,,"$2,622,360"
 Garrett Temple,,,,,,,,,,,,,,,,,,,,"$6,937,924"
 Jahmir Young,,,,,,,,,,,,,,,,,,,,"$23,546"
 Trey Jemison,,,,,,,,,,,,,,,,,,,,$0
@@ -651,12 +648,6 @@ Trentyn Flowers,,,,,,,,,,,,,,,,,,,,$0
 Chris Boucher,,,,,,,,,,,,,,,,,,,,"$10,810,000"
 Markelle Fultz,,,,,,,,,,,,,,,,,,,,"$981,902"
 Orlando Robinson,,,,,,,,,,,,,,,,,,,,$0
-Chris Livingston,,,,,,,,,,,,,,,,,,,,"$1,891,857"
-Chris Paul,,,,,,,,,,,,,,,,,,,,"$10,983,000"
-Jacob Toppin,,,,,,,,,,,,,,,,,,,,$0
-Monte Morris,,,,,,,,,,,,,,,,,,,,"$2,800,834"
-Colby Jones,,,,,,,,,,,,,,,,,,,,"$2,120,691"
-Jahmyl Telfort,,,,,,,,,,,,,,,,,,,,$0
 Hunter Sallis,,,,,,,,,,,,,,,,,,,,$0
 Reece Beekman,,,,,,,,,,,,,,,,,,,,$0
 Drew Peterson,,,,,,,,,,,,,,,,,,,,$0

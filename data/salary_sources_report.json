@@ -2,8 +2,8 @@
  "cutover": {
   "current": {
    "2024-25": {
-    "also_in_the_historical_tab": 449,
-    "dollars_offered": 5191635517,
+    "also_in_the_historical_tab": 444,
+    "dollars_offered": 5173707232,
     "missing_from_the_historical_tab": [
      {
       "player": "Drew Timme",
@@ -318,7 +318,7 @@
       "salary": 100000
      }
     ],
-    "player_seasons_offered": 527
+    "player_seasons_offered": 522
    },
    "2025-26": {
     "also_in_the_historical_tab": 530,
@@ -1578,8 +1578,8 @@
    "future": 526
   },
   "2027-28": {
-   "current_and_dead": 343,
-   "future": 332
+   "current_and_dead": 344,
+   "future": 333
   },
   "2028-29": {
    "current_and_dead": 204,

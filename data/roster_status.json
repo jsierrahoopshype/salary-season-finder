@@ -1,5 +1,5 @@
 {
- "built": "2026-12-10T21:43:27.300749",
+ "built": "2026-12-11T22:43:19.384825",
  "season": "2026-27",
  "players": [
   {
@@ -2765,7 +2765,7 @@
   },
   {
    "player": "Jordan Poole",
-   "team": "NOP",
+   "team": "BKN",
    "contract": "guaranteed",
    "current_salary": 34044642,
    "dead_money": [],
@@ -3702,7 +3702,7 @@
   },
   {
    "player": "Michael Porter",
-   "team": "BKN",
+   "team": "NOP",
    "contract": "guaranteed",
    "current_salary": 40806150,
    "dead_money": [],
@@ -4838,7 +4838,7 @@
   },
   {
    "player": "Terance Mann",
-   "team": "BKN",
+   "team": "NOP",
    "contract": "guaranteed",
    "current_salary": 15500000,
    "dead_money": [],
@@ -5069,7 +5069,7 @@
   },
   {
    "player": "Trey Murphy",
-   "team": "NOP",
+   "team": "BKN",
    "contract": "guaranteed",
    "current_salary": 27000000,
    "dead_money": [],
