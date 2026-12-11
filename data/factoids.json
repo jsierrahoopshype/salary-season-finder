@@ -3393,7 +3393,7 @@
   "Anthony Davis|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 342,
+    "comparison_size": 343,
     "contracted": true,
     "family": "cap_context",
     "id": "13baad1617b123cd",
@@ -17823,7 +17823,7 @@
   "Devin Booker|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 342,
+    "comparison_size": 343,
     "contracted": true,
     "family": "cap_context",
     "id": "844cbfeeb60ff8fb",
@@ -20337,7 +20337,7 @@
   "Donovan Mitchell|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 342,
+    "comparison_size": 343,
     "contracted": true,
     "family": "cap_context",
     "id": "0e81d0acc6ef3279",
@@ -20549,7 +20549,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 343,
+    "comparison_size": 344,
     "contracted": true,
     "family": "rank_shift",
     "id": "9e6cb24d74a117c7",
@@ -25843,7 +25843,7 @@
   "Giannis Antetokounmpo|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 342,
+    "comparison_size": 343,
     "contracted": true,
     "family": "cap_context",
     "id": "cbefcca4fdeb673a",
@@ -27432,6 +27432,22 @@
     "text": "Herb Jones' $22.5 million in 2028-29 would be the highest single-season salary among players out of Alabama, passing Collin Sexton's $19.2 million (2025-26).",
     "type": "sets",
     "value": 22526964
+   },
+   {
+    "ahead": null,
+    "comparison_size": 4,
+    "contracted": true,
+    "family": "rank_shift",
+    "id": "3037b387d73ddddb",
+    "key": "team_high_becomes|Herb Jones|2028-29",
+    "lead": null,
+    "margin": null,
+    "previous_holder": null,
+    "rank": 1,
+    "scope_note": "Same franchise in consecutive seasons. Roster of 4 players with a salary on file.",
+    "text": "Herb Jones would be the Pelicans' highest-paid player in 2028-29 after ranking third on the roster in 2027-28.",
+    "type": "rank_shift",
+    "value": 22526964
    }
   ],
   "Herb Jones|2029-30": [
@@ -27493,22 +27509,6 @@
     "scope_note": "Cohort of 37 players and 200 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Herb Jones' $24.2 million in 2029-30 would be the fourth-highest single-season salary by a No. 35 pick, behind Draymond Green's $27.7 million (2026-27).",
     "type": "approaches",
-    "value": 24195628
-   },
-   {
-    "ahead": null,
-    "comparison_size": 2,
-    "contracted": true,
-    "family": "rank_shift",
-    "id": "d1701e0cb8c565f1",
-    "key": "team_high_becomes|Herb Jones|2029-30",
-    "lead": null,
-    "margin": null,
-    "previous_holder": null,
-    "rank": 1,
-    "scope_note": "Same franchise in consecutive seasons. Roster of 2 players with a salary on file.",
-    "text": "Herb Jones would be the Pelicans' highest-paid player in 2029-30 after ranking second on the roster in 2028-29.",
-    "type": "rank_shift",
     "value": 24195628
    }
   ],
@@ -30335,9 +30335,9 @@
      "season": "2026-27",
      "value": 42166510
     },
-    "rank": 4,
+    "rank": 5,
     "scope_note": "Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Pelicans franchise history here includes the New Orleans Hornets and New Orleans/Oklahoma City Hornets seasons.",
-    "text": "Jalen Green's $36.3 million in 2026-27 is the fourth-highest single-season salary in Pelicans history, behind Zion Williamson's $42.2 million (2026-27).",
+    "text": "Jalen Green's $36.3 million in 2026-27 is the fifth-highest single-season salary in Pelicans history, behind Zion Williamson's $42.2 million (2026-27).",
     "type": "approaches",
     "value": 36251166
    }
@@ -33809,7 +33809,7 @@
   "Jaylen Brown|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 342,
+    "comparison_size": 343,
     "contracted": true,
     "family": "cap_context",
     "id": "6fd5fceac0976e72",
@@ -34699,7 +34699,7 @@
   "Jayson Tatum|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 342,
+    "comparison_size": 343,
     "contracted": true,
     "family": "cap_context",
     "id": "09e50a389baf8b78",
@@ -37583,7 +37583,7 @@
   "Joel Embiid|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 342,
+    "comparison_size": 343,
     "contracted": true,
     "family": "cap_context",
     "id": "5d498253662a0d1c",
@@ -41861,7 +41861,7 @@
   "Karl-Anthony Towns|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 342,
+    "comparison_size": 343,
     "contracted": true,
     "family": "cap_context",
     "id": "80f34857e76d03f8",
@@ -52193,21 +52193,21 @@
    },
    {
     "ahead": null,
-    "comparison_size": 546,
+    "comparison_size": 385,
     "contracted": false,
     "family": "franchise",
-    "id": "ce31f6d95099ce6f",
-    "key": "franchise|BKN|Michael Porter|2026-27",
+    "id": "46e0ccc91c1f5c26",
+    "key": "franchise|NOP|Michael Porter|2026-27",
     "lead": null,
-    "margin": -1212750,
+    "margin": -1360360,
     "previous_holder": {
-     "player": "Kevin Durant",
-     "season": "2021-22",
-     "value": 42018900
+     "player": "Zion Williamson",
+     "season": "2026-27",
+     "value": 42166510
     },
     "rank": 2,
-    "scope_note": "Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Nets franchise history here includes the New Jersey Nets seasons.",
-    "text": "Michael Porter's $40.8 million in 2026-27 is the second-highest single-season salary in Nets history, behind Kevin Durant's $42 million (2021-22).",
+    "scope_note": "Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Pelicans franchise history here includes the New Orleans Hornets and New Orleans/Oklahoma City Hornets seasons.",
+    "text": "Michael Porter's $40.8 million in 2026-27 is the second-highest single-season salary in Pelicans history, behind Zion Williamson's $42.2 million (2026-27).",
     "type": "approaches",
     "value": 40806150
    },
@@ -52994,24 +52994,6 @@
     "value": 84278941
    }
   ],
-  "Mikel Brown|2028-29": [
-   {
-    "ahead": null,
-    "comparison_size": 7,
-    "contracted": true,
-    "family": "rank_shift",
-    "id": "aa6a3d7fd2dc8c99",
-    "key": "team_high_becomes|Mikel Brown|2028-29",
-    "lead": null,
-    "margin": null,
-    "previous_holder": null,
-    "rank": 1,
-    "scope_note": "Same franchise in consecutive seasons. Roster of 7 players with a salary on file.",
-    "text": "Mikel Brown would be the Nets' highest-paid player in 2028-29 after ranking fifth on the roster in 2027-28.",
-    "type": "rank_shift",
-    "value": 9666000
-   }
-  ],
   "Mikel Brown|2029-30": [
    {
     "ahead": null,
@@ -53031,6 +53013,22 @@
     "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Mikel Brown's $12.3 million in 2029-30 would be the third-highest single-season salary in the 2026 draft class, behind AJ Dybantsa and Darryn Peterson.",
     "type": "approaches",
+    "value": 12256488
+   },
+   {
+    "ahead": null,
+    "comparison_size": 2,
+    "contracted": true,
+    "family": "rank_shift",
+    "id": "9daed4a3253f485c",
+    "key": "team_high_becomes|Mikel Brown|2029-30",
+    "lead": null,
+    "margin": null,
+    "previous_holder": null,
+    "rank": 1,
+    "scope_note": "Same franchise in consecutive seasons. Roster of 2 players with a salary on file.",
+    "text": "Mikel Brown would be the Nets' highest-paid player in 2029-30 after ranking second on the roster in 2028-29.",
+    "type": "rank_shift",
     "value": 12256488
    }
   ],
@@ -55491,7 +55489,7 @@
   "Nikola Jokic|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 342,
+    "comparison_size": 343,
     "contracted": true,
     "family": "cap_context",
     "id": "bb66588c11f56c0a",
@@ -64113,7 +64111,7 @@
   "Shai Gilgeous-Alexander|2027-28": [
    {
     "ahead": null,
-    "comparison_size": 342,
+    "comparison_size": 343,
     "contracted": true,
     "family": "cap_context",
     "id": "e51f2b2e894f50ba",
@@ -64345,7 +64343,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 343,
+    "comparison_size": 344,
     "contracted": true,
     "family": "rank_shift",
     "id": "40f7e4ca57654a70",
@@ -70441,7 +70439,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 5,
+    "comparison_size": 8,
     "contracted": true,
     "family": "rank_shift",
     "id": "cd5e461b43294e9a",
@@ -70450,8 +70448,8 @@
     "margin": null,
     "previous_holder": null,
     "rank": 1,
-    "scope_note": "Same franchise in consecutive seasons. Roster of 5 players with a salary on file.",
-    "text": "Trey Murphy would be the Pelicans' highest-paid player in 2028-29 after ranking third on the roster in 2027-28.",
+    "scope_note": "Same franchise in consecutive seasons. Roster of 8 players with a salary on file.",
+    "text": "Trey Murphy would be the Nets' highest-paid player in 2028-29 after ranking second on the roster in 2027-28.",
     "type": "rank_shift",
     "value": 31000000
    }
@@ -73869,15 +73867,15 @@
     "id": "c5c0ebf8f71082d1",
     "key": "franchise|NOP|Zion Williamson|2026-27",
     "lead": null,
-    "margin": 2720420,
+    "margin": 1360360,
     "previous_holder": {
-     "player": "Zion Williamson",
-     "season": "2025-26",
-     "value": 39446090
+     "player": "Michael Porter",
+     "season": "2026-27",
+     "value": 40806150
     },
     "rank": 1,
     "scope_note": "Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Pelicans franchise history here includes the New Orleans Hornets and New Orleans/Oklahoma City Hornets seasons.",
-    "text": "Zion Williamson's $42.2 million in 2026-27 is the highest single-season salary in Pelicans history, breaking his own mark of $39.4 million in 2025-26.",
+    "text": "Zion Williamson's $42.2 million in 2026-27 is the highest single-season salary in Pelicans history, passing Michael Porter's $40.8 million (2026-27).",
     "type": "sets",
     "value": 42166510
    }
@@ -74215,7 +74213,7 @@
    "split_season_records": 2221,
    "truncated_careers": 359
   },
-  "record_count": 1322,
+  "record_count": 1321,
   "scope_first_season": "1990-91",
   "seasons_covered": [
    "2017-18",
