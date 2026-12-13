@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12T21:23:10.424349",
+ "built": "2026-12-13T20:42:26.455543",
  "season": "2026-27",
  "players": [
   {
@@ -1495,6 +1495,15 @@
    ],
    "total": 15000,
    "birth_date": "1997-02-01"
+  },
+  {
+   "player": "Drew Peterson",
+   "team": "CHI",
+   "contract": "non_guaranteed",
+   "current_salary": 1750018,
+   "dead_money": [],
+   "total": 1750018,
+   "birth_date": "1999-11-09"
   },
   {
    "player": "Drew Timme",
