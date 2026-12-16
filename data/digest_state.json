@@ -1,7 +1,7 @@
 {
- "changes_posted": 0,
- "last_commit": "452df6f962434e4bd20878849aa396366721d95a",
- "last_run": "2026-12-15T00:07:51Z",
+ "changes_posted": 1,
+ "last_commit": "e0f9f9c35dde8d9b28e0d2fe0f206d4ac6706e0f",
+ "last_run": "2026-12-16T01:52:14Z",
  "league_year_opened": "2026-07-01",
  "raises": [
   {
@@ -98,6 +98,12 @@
    "amount": 1044150,
    "date": "2026-12-02",
    "player": "Cam Thomas",
+   "season": "2027-28"
+  },
+  {
+   "amount": 1006894,
+   "date": "2026-12-16",
+   "player": "Drew Peterson",
    "season": "2027-28"
   },
   {
