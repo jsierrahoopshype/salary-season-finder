@@ -1,10 +1,10 @@
 {
- "built": "2026-12-16T16:33:02.541058",
+ "built": "2026-12-17T12:11:23.592617",
  "season": "2026-27",
  "players": [
   {
    "player": "Aaron Gordon",
-   "team": "DEN",
+   "team": "LAC",
    "contract": "guaranteed",
    "current_salary": 31978037,
    "dead_money": [],
@@ -1321,7 +1321,7 @@
   },
   {
    "player": "Derrick Jones",
-   "team": "LAC",
+   "team": "DEN",
    "contract": "guaranteed",
    "current_salary": 10476190,
    "dead_money": [],
@@ -3277,7 +3277,7 @@
   },
   {
    "player": "Kris Dunn",
-   "team": "LAC",
+   "team": "DEN",
    "contract": "guaranteed",
    "current_salary": 5684800,
    "dead_money": [],
@@ -4526,7 +4526,7 @@
   },
   {
    "player": "Rui Hachimura",
-   "team": "LAC",
+   "team": "DEN",
    "contract": "guaranteed",
    "current_salary": 14000000,
    "dead_money": [],
@@ -5404,7 +5404,7 @@
   },
   {
    "player": "Zeke Nnaji",
-   "team": "DEN",
+   "team": "LAC",
    "contract": "guaranteed",
    "current_salary": 7466667,
    "dead_money": [],
