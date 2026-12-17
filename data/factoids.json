@@ -376,6 +376,22 @@
     "text": "Aaron Gordon's $37.1 million in 2028-29 would be the fourth-highest single-season salary among players out of Arizona, behind Lauri Markkanen's $46.4 million (2025-26).",
     "type": "approaches",
     "value": 37094523
+   },
+   {
+    "ahead": null,
+    "comparison_size": 6,
+    "contracted": true,
+    "family": "rank_shift",
+    "id": "f4e77fd8c03cd1a0",
+    "key": "team_high_becomes|Aaron Gordon|2028-29",
+    "lead": null,
+    "margin": null,
+    "previous_holder": null,
+    "rank": 1,
+    "scope_note": "Same franchise in consecutive seasons. Roster of 6 players with a salary on file.",
+    "text": "Aaron Gordon would be the Clippers' highest-paid player in 2028-29 after ranking third on the roster in 2027-28.",
+    "type": "rank_shift",
+    "value": 37094523
    }
   ],
   "Aaron Nesmith|2026-27": [
@@ -11943,7 +11959,7 @@
     "previous_holder": null,
     "rank": 1,
     "scope_note": "Same franchise in consecutive seasons. Roster of 2 players with a salary on file.",
-    "text": "Christian Braun would be the Nuggets' highest-paid player in 2029-30 after ranking third on the roster in 2028-29.",
+    "text": "Christian Braun would be the Nuggets' highest-paid player in 2029-30 after ranking second on the roster in 2028-29.",
     "type": "rank_shift",
     "value": 26724137
    }
@@ -13909,7 +13925,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 21,
+    "comparison_size": 20,
     "contracted": false,
     "family": "rank_shift",
     "id": "3f778e396c17c1d9",
@@ -13918,7 +13934,7 @@
     "margin": null,
     "previous_holder": null,
     "rank": 1,
-    "scope_note": "Same franchise in consecutive seasons. Roster of 21 players with a salary on file.",
+    "scope_note": "Same franchise in consecutive seasons. Roster of 20 players with a salary on file.",
     "text": "Darius Garland is the Clippers' highest-paid player in 2026-27 after ranking second on the roster in 2025-26.",
     "type": "rank_shift",
     "value": 42166510
@@ -14003,7 +14019,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 533,
+    "comparison_size": 532,
     "contracted": true,
     "family": "franchise",
     "id": "447c48f6f042c402",
@@ -31521,7 +31537,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 515,
+    "comparison_size": 516,
     "contracted": false,
     "family": "franchise",
     "id": "939ce337a98ddcd9",
@@ -31659,7 +31675,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 516,
+    "comparison_size": 517,
     "contracted": true,
     "family": "franchise",
     "id": "ff55f70197d3e364",
@@ -31821,7 +31837,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 516,
+    "comparison_size": 517,
     "contracted": true,
     "family": "franchise",
     "id": "afafbe1a43ac89dc",
@@ -31857,7 +31873,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 5,
+    "comparison_size": 4,
     "contracted": true,
     "family": "rank_shift",
     "id": "6b0cee405cb86975",
@@ -31866,7 +31882,7 @@
     "margin": null,
     "previous_holder": null,
     "rank": 1,
-    "scope_note": "Same franchise in consecutive seasons. Roster of 5 players with a salary on file.",
+    "scope_note": "Same franchise in consecutive seasons. Roster of 4 players with a salary on file.",
     "text": "Jamal Murray would be the Nuggets' highest-paid player in 2028-29 after ranking second on the roster in 2027-28.",
     "type": "rank_shift",
     "value": 57528684
@@ -42964,22 +42980,6 @@
     "text": "Keaton Wagler's $10.6 million in 2028-29 would be the fifth-highest single-season salary in the 2026 draft class, behind AJ Dybantsa's $14.7 million (2026-27).",
     "type": "approaches",
     "value": 10641960
-   },
-   {
-    "ahead": null,
-    "comparison_size": 5,
-    "contracted": true,
-    "family": "rank_shift",
-    "id": "a7578e41c0f8a871",
-    "key": "team_high_becomes|Keaton Wagler|2028-29",
-    "lead": null,
-    "margin": null,
-    "previous_holder": null,
-    "rank": 1,
-    "scope_note": "Same franchise in consecutive seasons. Roster of 5 players with a salary on file.",
-    "text": "Keaton Wagler would be the Clippers' highest-paid player in 2028-29 after ranking fourth on the roster in 2027-28.",
-    "type": "rank_shift",
-    "value": 10641960
    }
   ],
   "Keaton Wagler|2029-30": [
@@ -43001,6 +43001,22 @@
     "scope_note": "Cohort of 62 players and 62 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. This salary is contracted, not money already paid.",
     "text": "Keaton Wagler's $13.5 million in 2029-30 would be the second-highest single-season salary in the 2026 draft class, behind AJ Dybantsa's $14.7 million (2026-27).",
     "type": "approaches",
+    "value": 13483363
+   },
+   {
+    "ahead": null,
+    "comparison_size": 3,
+    "contracted": true,
+    "family": "rank_shift",
+    "id": "3bdee39b04565e5b",
+    "key": "team_high_becomes|Keaton Wagler|2029-30",
+    "lead": null,
+    "margin": null,
+    "previous_holder": null,
+    "rank": 1,
+    "scope_note": "Same franchise in consecutive seasons. Roster of 3 players with a salary on file.",
+    "text": "Keaton Wagler would be the Clippers' highest-paid player in 2029-30 after ranking second on the roster in 2028-29.",
+    "type": "rank_shift",
     "value": 13483363
    }
   ],
@@ -55467,7 +55483,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 515,
+    "comparison_size": 516,
     "contracted": false,
     "family": "franchise",
     "id": "04918078a09754c9",
@@ -55665,7 +55681,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 516,
+    "comparison_size": 517,
     "contracted": true,
     "family": "franchise",
     "id": "73863554cece9129",
@@ -74001,7 +74017,7 @@
  },
  "meta": {
   "current_season": "2026-27",
-  "factoid_count": 3725,
+  "factoid_count": 3726,
   "families": [
    "cap_context",
    "career_earnings",
