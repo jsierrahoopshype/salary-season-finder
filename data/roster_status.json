@@ -1,5 +1,5 @@
 {
- "built": "2026-12-19T11:18:32.470799",
+ "built": "2026-12-20T11:27:09.785158",
  "season": "2026-27",
  "players": [
   {
@@ -451,16 +451,16 @@
   },
   {
    "player": "Blake Wesley",
-   "team": null,
-   "contract": "dead_money_only",
-   "current_salary": 0,
+   "team": "IND",
+   "contract": "non_guaranteed",
+   "current_salary": 1720238,
    "dead_money": [
     {
      "team": "LAC",
      "amount": 150898
     }
    ],
-   "total": 150898,
+   "total": 1871136,
    "birth_date": "2003-03-16"
   },
   {
@@ -3122,16 +3122,20 @@
   },
   {
    "player": "Kevin McCullar",
-   "team": "TOR",
-   "contract": "two_way",
-   "current_salary": 620358,
+   "team": null,
+   "contract": "dead_money_only",
+   "current_salary": 0,
    "dead_money": [
     {
      "team": "NYK",
      "amount": 91000
+    },
+    {
+     "team": "TOR",
+     "amount": 237999
     }
    ],
-   "total": 711358,
+   "total": 328999,
    "birth_date": "2001-03-25"
   },
   {
@@ -5175,6 +5179,15 @@
    ],
    "total": 85300,
    "birth_date": "2004-11-02"
+  },
+  {
+   "player": "Tyreke Key",
+   "team": "TOR",
+   "contract": "two_way",
+   "current_salary": 444785,
+   "dead_money": [],
+   "total": 444785,
+   "birth_date": "1998-10-29"
   },
   {
    "player": "Tyrese Haliburton",
