@@ -371,21 +371,97 @@ def test_the_shipped_stand_in_bios_name_their_sources_and_use_the_sheets_formats
             assert block["draft_year"] and 1 <= block["draft_pick"] <= 60, name
 
 
+def stand_in_conflicts(entries, index):
+    """Sort (name, entry) pairs into (conflicts, superseded).
+
+    A plain entry for a man bio.csv has a row for is superseded: the sheet's row
+    wins, the entry goes unused, and it stays on file for the day the row goes
+    away. That is the design working, so it is not a conflict.
+
+    Three things are, because each lets one bio quietly beat another:
+    two entries for the same man, where the last one read wins; two entries
+    claiming the same season of the same spelling; and an entry that claims
+    seasons for a man the sheet has a row for, since a claim is the one thing
+    that is read ahead of the sheet.
+    """
+    conflicts, superseded, people, claims = [], [], {}, {}
+    for name, entry in entries:
+        key = B.split_player_name(name)
+        if key in people:
+            conflicts.append("{} and {} are the same man".format(people[key], name))
+        people.setdefault(key, name)
+
+        spelled = B.split_player_name(entry.get("spelled") or name)
+        for season in entry.get("seasons") or []:
+            claim = (spelled, B.normalize_season(season))
+            if claim in claims:
+                conflicts.append("{} and {} both claim {}".format(
+                    claims[claim], name, season))
+            claims.setdefault(claim, name)
+
+        base, suffix, marker = key
+        if any(index.people[pid]["suffix"] == suffix
+               and index.people[pid]["marker"] == marker
+               for pid in index.by_base.get(base, ())):
+            if entry.get("seasons"):
+                conflicts.append("{} claims seasons over his bio.csv row".format(name))
+            else:
+                superseded.append(name)
+    return conflicts, superseded
+
+
+def test_a_superseded_stand_in_is_not_a_conflict():
+    index = register(person("Ernest Udeh", draft=2026, pick="ND", college="Miami"))
+    entries = [("Ernest Udeh", {"DRAFT": "", "PICK": "UND"}),
+               ("Nobody Known", {"DRAFT": "2024", "PICK": "UND"})]
+    assert stand_in_conflicts(entries, index) == ([], ["Ernest Udeh"])
+
+
+def test_two_stand_ins_for_one_man_are_a_conflict():
+    """Spelled two ways or typed twice, both reach the same man."""
+    for second in ("Jameer Nelson, Jr.", "Jameer Nelson Jr"):
+        conflicts, _ = stand_in_conflicts(
+            [("Jameer Nelson Jr", {"DRAFT": "2024"}), (second, {"DRAFT": "2019"})],
+            register())
+        assert len(conflicts) == 1, (second, conflicts)
+
+
+def test_two_claims_on_one_season_are_a_conflict():
+    conflicts, _ = stand_in_conflicts(
+        [("Josh Davis (1991)", {"spelled": "Josh Davis", "seasons": ["2014-15"]}),
+         ("Josh Davis (1985)", {"spelled": "Josh Davis", "seasons": ["2014-15"]})],
+        register(person("Josh Davis", draft=2002)))
+    assert len(conflicts) == 1, conflicts
+
+
+def test_a_claim_over_a_man_biocsv_carries_is_a_conflict():
+    conflicts, superseded = stand_in_conflicts(
+        [("Josh Davis (1991)", {"spelled": "Josh Davis", "seasons": ["2014-15"]})],
+        register(person("Josh Davis", draft=2002), person("Josh Davis (1991)", draft=2014)))
+    assert len(conflicts) == 1, conflicts
+    assert superseded == []
+
+
 @pytest.mark.skipif(not os.path.exists(REAL_OVERRIDES) or not os.path.exists(REAL_BIO),
                     reason="data/bio_overrides.json or data_sources/bio.csv not present")
-def test_no_shipped_stand_in_bio_shadows_a_biocsv_row():
-    """Read against the real sheet: every entry has to be for a man bio.csv has
-    no row for, so none of them can be shadowing one."""
+def test_no_shipped_stand_in_bio_fights_another_bio():
+    """Read against the real sheet. A superseded entry is only listed in the
+    test output; it is kept on purpose."""
     with open(REAL_BIO, "r", encoding="utf-8-sig") as fh:
-        index = B.PersonIndex()
-        for row in B.parse_csv_string(fh.read()):
-            index.add_person(row)
-    for name in B.load_bio_overrides():
-        base, suffix, marker = B.split_player_name(name)
-        exact = [pid for pid in index.by_base.get(base, ())
-                 if index.people[pid]["suffix"] == suffix
-                 and index.people[pid]["marker"] == marker]
-        assert not exact, (name, exact)
+        index = register(*B.parse_csv_string(fh.read()))
+    # Pairs, not a dict: a name typed twice in the file would otherwise lose
+    # its first entry before anything could notice.
+    with open(REAL_OVERRIDES, "r", encoding="utf-8") as fh:
+        entries = dict(json.load(fh, object_pairs_hook=list))["entries"]
+    conflicts, superseded = stand_in_conflicts(
+        [(name, dict(entry)) for name, entry in entries], index)
+    assert not conflicts, conflicts
+    if superseded:
+        warnings.warn(
+            "{} stand-in bio(s) in data/bio_overrides.json now have a bio.csv row, "
+            "which wins: {}".format(len(superseded), ", ".join(sorted(superseded))),
+            UserWarning,
+        )
 
 
 def test_a_stand_in_bio_that_claims_seasons_reaches_the_man_those_seasons_are():
