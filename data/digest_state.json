@@ -1,7 +1,7 @@
 {
- "changes_posted": 0,
- "last_commit": "fd743061b4d91a2ba06293aab98e77d1509f244e",
- "last_run": "2026-12-22T13:21:06Z",
+ "changes_posted": 1,
+ "last_commit": "684925eaee484192affe3d5c81ddd174ef0d010b",
+ "last_run": "2026-12-23T06:10:54Z",
  "league_year_opened": "2026-07-01",
  "raises": [
   {
@@ -75,6 +75,12 @@
    "date": "2026-10-25",
    "player": "Oso Ighodaro",
    "season": "2030-31"
+  },
+  {
+   "amount": 7918128,
+   "date": "2026-12-23",
+   "player": "Luka Doncic",
+   "season": "2028-29"
   },
   {
    "amount": 3122805,
