@@ -1,4 +1,6 @@
-name: Live check
+# The name is the subject of the email GitHub sends when a run fails, and the
+# owner's mail filter catches "DOWN".
+name: "DOWN: Salary Season Finder live check"
 
 # What the pages look like from the outside. They are built here and served by
 # GitHub Pages behind the hoopsmatic.com Worker, so a green build says nothing
@@ -6,8 +8,16 @@ name: Live check
 # Worker's cache to turn over, then asks for each page with a cache-buster.
 #
 # Read-only GETs, one a second. It opens one issue when something is wrong,
-# comments on that issue rather than opening a second, and closes it when the
-# pages come back.
+# comments on that issue at most once a day rather than opening a second, and
+# closes it when the pages come back.
+#
+# How the owner hears about it, once per problem:
+# - the issue @-mentions him (nobody watches this repo, so GitHub emails no one
+#   without that);
+# - one run fails. GitHub emails a failed run only to whoever started it, and a
+#   deployment is started by github-pages[bot], so the run that counts is the
+#   scheduled one, which is his. ISSUE_LABEL_TOLD marks a problem that has
+#   already had its failed run.
 
 on:
   workflow_run:
@@ -17,6 +27,8 @@ on:
     workflows: ["pages-build-deployment"]
     types: [completed]
     branches: [main]
+  schedule:
+    - cron: '37 1,7,13,19 * * *'
   workflow_dispatch:
 
 permissions:
@@ -32,12 +44,14 @@ env:
   # how the open issue is found again, so the title can change freely.
   ISSUE_TITLE: "DOWN: Salary Season Finder live check failed"
   ISSUE_LABEL: hm-down
+  ISSUE_LABEL_TOLD: owner-emailed
 
 jobs:
   smoke:
     # Only after a deployment that actually succeeded, or by hand.
     if: >
       github.event_name == 'workflow_dispatch' ||
+      github.event_name == 'schedule' ||
       github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
 
@@ -65,6 +79,7 @@ jobs:
           echo "status=$?" >> "$GITHUB_OUTPUT"
 
       - name: Open or update the issue
+        id: issue
         if: steps.smoke.outputs.status != '0'
         uses: actions/github-script@v7
         with:
@@ -85,15 +100,28 @@ jobs:
               ...context.repo, state: 'open', labels: process.env.ISSUE_LABEL, per_page: 100,
             });
             const open = existing.data.find(i => !i.pull_request);
+            const told = process.env.ISSUE_LABEL_TOLD;
+            // A failed run only emails the owner when he, not a bot, started it.
+            const his = !context.actor.endsWith('[bot]');
             if (open) {
-              await github.rest.issues.createComment({
-                ...context.repo, issue_number: open.number, body,
-              });
-              core.notice(`commented on #${open.number}`);
+              if (his && !open.labels.some(l => l.name === told)) {
+                await github.rest.issues.addLabels({
+                  ...context.repo, issue_number: open.number, labels: [told],
+                });
+                core.setOutput('fail', 'true');
+              }
+              if (Date.now() - Date.parse(open.updated_at) > 23 * 3600 * 1000) {
+                await github.rest.issues.createComment({
+                  ...context.repo, issue_number: open.number, body,
+                });
+              }
+              core.notice(`#${open.number} is already open`);
             } else {
               const made = await github.rest.issues.create({
-                ...context.repo, title, body, labels: [process.env.ISSUE_LABEL],
+                ...context.repo, title, body: `@${context.repo.owner} ${body}`,
+                labels: [process.env.ISSUE_LABEL, ...(his ? [told] : [])],
               });
+              core.setOutput('fail', 'true');
               core.notice(`opened #${made.data.number}`);
             }
 
@@ -118,6 +146,8 @@ jobs:
               state_reason: 'completed',
             });
 
-      - name: Fail the run when the live pages are wrong
-        if: steps.smoke.outputs.status != '0'
-        run: exit 1
+      - name: Fail once so GitHub emails the owner
+        if: steps.issue.outputs.fail == 'true'
+        run: |
+          echo "::error::The live pages are wrong. The open issue has the details."
+          exit 1
