@@ -1,7 +1,7 @@
 {
- "changes_posted": 0,
- "last_commit": "29324e25bab5a53c870f2b485051ea7281e3806b",
- "last_run": "2026-12-24T06:10:42Z",
+ "changes_posted": 4,
+ "last_commit": "2af76ffab3b5dc1c7370994249f9b2d45a540b6b",
+ "last_run": "2026-12-25T06:10:55Z",
  "league_year_opened": "2026-07-01",
  "raises": [
   {
@@ -81,6 +81,12 @@
    "date": "2026-12-23",
    "player": "Luka Doncic",
    "season": "2028-29"
+  },
+  {
+   "amount": 3814129,
+   "date": "2026-12-25",
+   "player": "Karl-Anthony Towns",
+   "season": "2030-31"
   },
   {
    "amount": 3122805,
