@@ -1,5 +1,5 @@
 {
- "built": "2026-12-25T06:06:12.336346",
+ "built": "2026-12-26T06:06:10.996484",
  "season": "2026-27",
  "players": [
   {
@@ -1744,11 +1744,16 @@
   },
   {
    "player": "Gary Trent Jr",
-   "team": "MIL",
+   "team": "POR",
    "contract": "guaranteed",
-   "current_salary": 15200000,
-   "dead_money": [],
-   "total": 15200000,
+   "current_salary": 1520330,
+   "dead_money": [
+    {
+     "team": "MIL",
+     "amount": 13023453
+    }
+   ],
+   "total": 14543783,
    "birth_date": "1999-01-18"
   },
   {
