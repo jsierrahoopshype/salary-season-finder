@@ -24597,7 +24597,7 @@
     "id": "c0c4ee7abed45526",
     "key": "cohort_career|draft_slot|37|Gary Trent Jr|2026-27",
     "lead": null,
-    "margin": 3085535,
+    "margin": 2429318,
     "previous_holder": {
      "player": "Nick Van Exel",
      "season": "2005-06",
@@ -24605,9 +24605,9 @@
     },
     "rank": 1,
     "scope_note": "Ranked on money already paid against 37 careers in this cohort, active players included. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms. Gary Trent Jr is still playing, so this is his total to date.",
-    "text": "Gary Trent Jr will have earned $77.5 million by the end of 2026-27, more than any other No. 37 pick, passing Nick Van Exel's $74.4 million (2005-06).",
+    "text": "Gary Trent Jr will have earned $76.8 million by the end of 2026-27, more than any other No. 37 pick, passing Nick Van Exel's $74.4 million (2005-06).",
     "type": "sets",
-    "value": 77494402
+    "value": 76838185
    },
    {
     "ahead": null,
@@ -24617,7 +24617,7 @@
     "id": "982f105b5a3c7b16",
     "key": "cohort_season|draft_slot|37|Gary Trent Jr|2026-27",
     "lead": null,
-    "margin": -3360000,
+    "margin": -4016217,
     "previous_holder": {
      "player": "Gary Trent Jr",
      "season": "2023-24",
@@ -24625,9 +24625,9 @@
     },
     "rank": 4,
     "scope_note": "Cohort of 37 players and 195 player seasons. Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Salary data starts in 1990-91; earlier salaries were far smaller in dollar terms.",
-    "text": "Gary Trent Jr's $15.2 million in 2026-27 is the fourth-highest single-season salary by a No. 37 pick, behind his own $18.6 million (2023-24).",
+    "text": "Gary Trent Jr's $14.5 million in 2026-27 is the fourth-highest single-season salary by a No. 37 pick, behind his own $18.6 million (2023-24).",
     "type": "approaches",
-    "value": 15200000
+    "value": 14543783
    }
   ],
   "George Hill|2017-18": [
@@ -40043,7 +40043,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 18,
+    "comparison_size": 19,
     "contracted": false,
     "family": "rank_shift",
     "id": "96fa51bb861c67fb",
@@ -40052,7 +40052,7 @@
     "margin": null,
     "previous_holder": null,
     "rank": 2,
-    "scope_note": "Same franchise in consecutive seasons. Roster of 18 players with a salary on file.",
+    "scope_note": "Same franchise in consecutive seasons. Roster of 19 players with a salary on file.",
     "text": "Jrue Holiday is no longer the Trail Blazers' highest-paid player in 2026-27 after holding that spot in 2025-26.",
     "type": "rank_shift",
     "value": 34800000
@@ -74384,7 +74384,7 @@
    "seasons_without_all_star_game": [
     "1998-99"
    ],
-   "split_season_records": 2223,
+   "split_season_records": 2224,
    "truncated_careers": 359
   },
   "record_count": 1321,
