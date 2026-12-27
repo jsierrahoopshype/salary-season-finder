@@ -32,6 +32,7 @@ REPO = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
 import factoids as F  # noqa: E402
+import sneakers  # noqa: E402
 
 from prerender import config as C  # noqa: E402
 from prerender import entities as E  # noqa: E402
@@ -190,7 +191,32 @@ def tool_filter_link(idx, ident):
 # related links on a player page
 # --------------------------------------------------------------------------
 
-def related_links(idx, ident, lookup):
+def sneaker_links(players, rows):
+    """{identity key: his Signature Sneakers page}, for the men who have one.
+
+    Matched by name and years, never by slug. nba-player-data and this repo both
+    write the birth year into a name two men share, so "Dee Brown (1968)" is only
+    ever that man, and a bare "Dee Brown" is nobody. The year in the name is also
+    held to the ages on file, and a name with two pages gets no link at all.
+    """
+    by_name = collections.defaultdict(list)
+    for ident in players:
+        by_name[ident.name].append(ident)
+    out = {}
+    for name, row in rows.items():
+        found = by_name.get(name, [])
+        if len(found) != 1:
+            continue
+        born = sneakers.birth_year(name)
+        ages = [F.season_key(r["season"]) - r["age"]
+                for r in found[0].records if r.get("age")]
+        if born and ages and min(abs(year - born) for year in ages) > 1:
+            continue
+        out[found[0].key] = sneakers.url(row)
+    return out
+
+
+def related_links(idx, ident, lookup, sneaker_url=None):
     """Teams, cohorts and the sibling tools, where those pages exist."""
     out = []
     seen = set()
@@ -237,6 +263,8 @@ def related_links(idx, ident, lookup):
     out.append(("Compare players", C.COMPARE_URL))
     out.append(("Career map", C.CAREER_MAP_URL))
     out.append(("Salary Season Finder", C.TOOL_ROOT))
+    if sneaker_url:
+        out.append(("Signature sneakers", sneaker_url))
     return out
 
 
@@ -572,6 +600,8 @@ def main(argv=None):
         "awards": C.TOOL_ROOT,
     })
     current_key = F.season_key(idx.current_season)
+    # the committed copy: with none, the pages are built without the link
+    shoes = sneaker_links(built["players"], sneakers.load(repo_path(C.SNEAKERS_PATH)))
     # One sweep of the file for every man's timeline, because what a season
     # changed is a question about the seasons before it and there is no point
     # asking it 3,353 times.
@@ -587,7 +617,7 @@ def main(argv=None):
                  if ident.extra.get("factoids_allowed") else [])
         title, description, body = P.player_page(
             idx, ident, tables.get(ident.key, ""), facts,
-            related_links(idx, ident, lookup), linker, story,
+            related_links(idx, ident, lookup, shoes.get(ident.key)), linker, story,
         )
         emit(ident, title, description, body, [
             ("Salary Season Finder", C.TOOL_ROOT), (ident.name, None),

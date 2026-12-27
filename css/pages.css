@@ -279,6 +279,19 @@ table.hm-rank-table .hm-rank {
   color: var(--text-secondary);
 }
 
+/* The sneakers link has a 44px tap area on phones, without a taller chip. */
+@media (max-width: 860px) {
+  .hm-links a[href*="/signature-sneakers/"] {
+    position: relative;
+  }
+
+  .hm-links a[href*="/signature-sneakers/"]::after {
+    content: "";
+    position: absolute;
+    inset: -7px 0;
+  }
+}
+
 .hm-links a:hover {
   border-color: var(--accent);
   color: var(--accent);

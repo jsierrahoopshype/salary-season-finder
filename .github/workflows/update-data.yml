@@ -292,6 +292,11 @@ jobs:
       - name: Install test dependencies
         run: pip install pytest
 
+      # Who has a Signature Sneakers page. It never fails: when the file cannot
+      # be read, the copy committed in data/sneakers.json stays.
+      - name: Refresh the signature sneakers list
+        run: python -c "import sys; sys.path.insert(0, 'scripts'); import sneakers; print(sneakers.refresh('data/sneakers.json'))"
+
       - name: Build the pages
         run: python scripts/prerender_pages.py
 
@@ -322,7 +327,7 @@ jobs:
             exit 1
           fi
           printf '    %s\n' "${PAGE_PATHS[@]}"
-          git add -A "${PAGE_PATHS[@]}"
+          git add -A "${PAGE_PATHS[@]}" data/sneakers.json
           if git diff --cached --quiet; then
             echo "No page changes"
             exit 0
