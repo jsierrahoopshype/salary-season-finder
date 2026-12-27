@@ -1,5 +1,5 @@
 {
- "built": "2026-12-26T06:06:10.996484",
+ "built": "2026-12-27T06:05:50.122804",
  "season": "2026-27",
  "players": [
   {
@@ -910,14 +910,14 @@
    "player": "Chucky Hepburn",
    "team": "UTA",
    "contract": "two_way",
-   "current_salary": 425277,
+   "current_salary": 417473,
    "dead_money": [
     {
      "team": "TOR",
      "amount": 91000
     }
    ],
-   "total": 516277,
+   "total": 508473,
    "birth_date": "2003-02-09"
   },
   {
@@ -3270,10 +3270,10 @@
    "dead_money": [
     {
      "team": "UTA",
-     "amount": 257507
+     "amount": 265310
     }
    ],
-   "total": 257507,
+   "total": 265310,
    "birth_date": "2003-09-21"
   },
   {
