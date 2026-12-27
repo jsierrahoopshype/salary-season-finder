@@ -33,6 +33,7 @@ CAREER_MAP_URL = SITE + "/nba-career-map/"
 SITEMAP_PATH = "sitemap.xml"
 NOT_FOUND_PATH = "404.html"
 SLUGS_PATH = os.path.join("data", "slugs.json")
+SNEAKERS_PATH = "data/sneakers.json"
 PAGE_HASHES_PATH = os.path.join("data", "page_hashes.json")
 
 #: The one line about the data window on every page. No claim carries the
