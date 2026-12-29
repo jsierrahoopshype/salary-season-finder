@@ -1,5 +1,5 @@
 {
- "built": "2026-12-28T06:08:23.157596",
+ "built": "2026-12-29T06:06:38.501400",
  "season": "2026-27",
  "players": [
   {
@@ -1271,10 +1271,14 @@
   },
   {
    "player": "DeMar DeRozan",
-   "team": "DEN",
-   "contract": "guaranteed",
-   "current_salary": 3876529,
+   "team": null,
+   "contract": "dead_money_only",
+   "current_salary": 0,
    "dead_money": [
+    {
+     "team": "DEN",
+     "amount": 3876529
+    },
     {
      "team": "SAC",
      "amount": 3333333
@@ -4377,7 +4381,7 @@
    "current_salary": 573538,
    "dead_money": [],
    "total": 573538,
-   "birth_date": null
+   "birth_date": "2003-03-20"
   },
   {
    "player": "Rasheer Fleming",
