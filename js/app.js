@@ -24,6 +24,15 @@
   let _exactPlayer = null;        // lowercased name pinned by a suggestion pick
   let PLAYER_INDEX = [];          // one entry per player, for the suggestion list
 
+  /* The table holds every result; rows past the first ROWS_STEP wait hidden
+     behind "Show 50 more of N". How many are showing, which rows are open on a
+     phone and the scroll are kept in the browser's history entry, with the sort and
+     the columns (the filters are already in the address), so Back returns to the same
+     place. Nothing is stored on the device. */
+  const ROWS_STEP = 50;
+  let shownRows = ROWS_STEP;
+  let _returning = (window.history && window.history.state && window.history.state.ssf) || null;
+
   // The mobile filter drawer breakpoint — the value the tool already shipped.
   const DRAWER_MEDIA = "(max-width: 768px)";
 
@@ -382,6 +391,13 @@
 
     loadStateFromURL();
     applyFilters();
+    window.addEventListener("pagehide", saveListPlace);
+    document.getElementById("moreRows").addEventListener("click", showMoreRows);
+    // Coming back to the list: same rows, same place, and no drawer over them.
+    if (_returning) {
+      restoreListPlace(_returning);
+      return;
+    }
 
     // Below the desktop breakpoint the drawer starts OPEN: the filters are what
     // a phone visitor came for, and the results they would otherwise see first
@@ -558,6 +574,11 @@
       // The player name is a link to his own salary history page. Let the
       // browser have that click; the rest of the cell still filters.
       if (e.target.closest("a.player-page-link")) return;
+      var more = e.target.closest(".row-more button");
+      if (more) {
+        toggleRow(more, more.getAttribute("aria-expanded") !== "true");
+        return;
+      }
       var badge = e.target.closest(".award-badge[data-award]");
       if (badge) {
         handleCellClick("awards", badge.dataset.award);
@@ -1821,6 +1842,7 @@
 
   function applyFilters() {
     if (!DATA || !DATA.seasons) return;
+    shownRows = ROWS_STEP;
 
     var f = getFilterState();
     syncFilterPageLinks(f);
@@ -2654,6 +2676,8 @@
   function renderPlayerView(records) {
     var host = document.getElementById("playerView");
     document.getElementById("tableWrapper").style.display = "none";
+    document.getElementById("sortBar").style.display = "none";
+    document.getElementById("moreRows").hidden = true;
     document.getElementById("colToggles").style.display = "none";
     document.getElementById("emptyState").style.display = "none";
     host.style.display = "";
@@ -2678,6 +2702,7 @@
     document.getElementById("playerView").innerHTML = "";
     document.getElementById("colToggles").style.display = "";
     document.getElementById("tableWrapper").style.display = "";
+    document.getElementById("sortBar").style.display = "";
 
     var activeCols = COLUMNS.filter(function (c) {
       return c.key === "rank" || visibleCols[c.key];
@@ -2699,6 +2724,7 @@
     });
     headerRow += "</tr>";
     thead.innerHTML = headerRow;
+    renderSortBar(activeCols);
 
     // Bind sort clicks
     thead.querySelectorAll("th[data-sort]").forEach(function (th) {
@@ -2725,8 +2751,13 @@
       tbody.innerHTML = "";
     } else {
       document.getElementById("emptyState").style.display = "none";
+      // A phone shows each result on two lines: name and salary, then season, team,
+      // age and the sorted figure. The other columns open with the row's own button.
+      var folded = activeCols.filter(function (c) {
+        return LINE_COLS.indexOf(c.key) < 0 && c.key !== sortCol;
+      }).length;
       filtered.forEach(function (record, idx) {
-        html += "<tr>";
+        html += idx < shownRows ? "<tr>" : "<tr hidden>";
         // Use display overrides for team-filtered multi-team records
         var displaySalary = record._display_salary != null ? record._display_salary : record.salary;
         var displayTeam = record._display_team || record.team;
@@ -2739,6 +2770,8 @@
             if (col.key === "salary") val = displaySalary;
             if (col.key === "team") val = displayTeam;
             var tdClass = columnClass(col);
+            // the column's own name and the sorted mark: css/styles.css picks a phone's two lines by them
+            tdClass += " col-" + col.key + (col.key === sortCol ? " is-sorted" : "");
 
             // Presentation only: the mobile card layout in css/styles.css prints
             // this as the cell's label once the column headings are gone.
@@ -2768,16 +2801,92 @@
             }
           }
         });
+        if (folded) {
+          html += '<td class="row-more"><button type="button" aria-expanded="false" aria-label="' + folded +
+            " more stats for " + escAttr(record.player) + '">' + folded + " more " + (folded === 1 ? "stat" : "stats") + "</button></td>";
+        }
         html += "</tr>";
       });
       tbody.innerHTML = html;
     }
+    syncMoreRows();
 
     // Results count
     var isCombined = total > 0 && filtered[0] && filtered[0]._combined;
     document.getElementById("resultsCount").textContent = isCombined
       ? "Showing " + total.toLocaleString() + (total === 1 ? " player" : " players") + " (combined)"
       : "Showing " + total.toLocaleString() + " results";
+  }
+
+  // The cells a phone keeps in sight on a result's two lines
+  const LINE_COLS = ["rank", "player", "salary", "season", "team", "age"];
+
+  // On a phone the headings become one "Sort by" menu and a direction button
+  function renderSortBar(activeCols) {
+    var bar = document.getElementById("sortBar");
+    if (!bar) return;
+    bar.innerHTML = '<label for="sortBy">Sort by</label><select id="sortBy">' +
+      activeCols.filter(function (c) { return c.sortable; }).map(function (c) {
+        return '<option value="' + c.key + '"' + (c.key === sortCol ? " selected" : "") + ">" + escHtml(c.label) + "</option>";
+      }).join("") + '</select><button type="button" id="sortDirBtn">' +
+      (sortDir === "asc" ? "Lowest first" : "Highest first") + "</button>";
+    document.getElementById("sortBy").addEventListener("change", function () {
+      sortCol = this.value;
+      sortDir = "desc";
+      sortData();
+      renderTable();
+    });
+    document.getElementById("sortDirBtn").addEventListener("click", function () {
+      sortDir = sortDir === "asc" ? "desc" : "asc";
+      sortData();
+      renderTable();
+    });
+  }
+
+  function syncMoreRows() {
+    var rows = document.getElementById("tableBody").children;
+    for (var i = 0; i < rows.length; i++) rows[i].hidden = i >= shownRows;
+    var btn = document.getElementById("moreRows");
+    btn.hidden = rows.length <= shownRows;
+    btn.textContent = "Show " + Math.min(ROWS_STEP, rows.length - shownRows) + " more of " + rows.length.toLocaleString();
+  }
+
+  function showMoreRows() {
+    var first = document.getElementById("tableBody").children[shownRows];
+    shownRows += ROWS_STEP;
+    syncMoreRows();
+    var link = first && first.querySelector("a");
+    if (link) link.focus({ preventScroll: true });
+  }
+
+  function toggleRow(btn, open) {
+    btn.closest("tr").classList.toggle("open", open);
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+
+  function saveListPlace() {
+    var open = [];
+    Array.prototype.forEach.call(document.getElementById("tableBody").children, function (tr, i) {
+      if (tr.classList.contains("open")) open.push(i);
+    });
+    var place = { n: shownRows, open: open, y: Math.round(window.scrollY), sort: sortCol, dir: sortDir, cols: visibleCols };
+    window.history.replaceState({ ssf: place }, "", window.location.href);
+  }
+
+  function restoreListPlace(place) {
+    sortCol = place.sort;
+    sortDir = place.dir;
+    visibleCols = place.cols;
+    shownRows = place.n;
+    buildColumnToggles();
+    sortData();
+    renderTable();
+    var rows = document.getElementById("tableBody").children;
+    place.open.forEach(function (i) {
+      var btn = rows[i] && rows[i].querySelector(".row-more button");
+      if (btn) toggleRow(btn, true);
+    });
+    window.requestAnimationFrame(function () { window.scrollTo(0, place.y); });
   }
 
   function scrollToTop() {
