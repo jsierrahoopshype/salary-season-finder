@@ -3387,22 +3387,22 @@
    },
    {
     "ahead": null,
-    "comparison_size": 550,
+    "comparison_size": 528,
     "contracted": false,
     "family": "franchise",
-    "id": "de9828412e030ba0",
-    "key": "franchise|WAS|Anthony Davis|2026-27",
+    "id": "90e1c0450beb6155",
+    "key": "franchise|GSW|Anthony Davis|2026-27",
     "lead": null,
-    "margin": 4330116,
+    "margin": -4130592,
     "previous_holder": {
-     "player": "Anthony Davis",
-     "season": "2025-26",
-     "value": 54126450
+     "player": "Stephen Curry",
+     "season": "2026-27",
+     "value": 62587158
     },
-    "rank": 1,
-    "scope_note": "Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Wizards franchise history here includes the Washington Bullets seasons.",
-    "text": "Anthony Davis' $58.5 million in 2026-27 is the highest single-season salary in Wizards history, breaking his own mark of $54.1 million in 2025-26.",
-    "type": "sets",
+    "rank": 3,
+    "scope_note": "Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid.",
+    "text": "Anthony Davis' $58.5 million in 2026-27 is the third-highest single-season salary in Warriors history, behind Stephen Curry and Stephen Curry.",
+    "type": "approaches",
     "value": 58456566
    }
   ],
@@ -3589,22 +3589,38 @@
    },
    {
     "ahead": null,
-    "comparison_size": 551,
+    "comparison_size": 529,
     "contracted": true,
     "family": "franchise",
-    "id": "9a3b1c21aa3f4fff",
-    "key": "franchise|WAS|Anthony Davis|2027-28",
+    "id": "d84adf012291efd3",
+    "key": "franchise|GSW|Anthony Davis|2027-28",
     "lead": null,
-    "margin": 4330116,
+    "margin": 199524,
     "previous_holder": {
-     "player": "Anthony Davis",
+     "player": "Stephen Curry",
      "season": "2026-27",
-     "value": 58456566
+     "value": 62587158
     },
     "rank": 1,
-    "scope_note": "Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Wizards franchise history here includes the Washington Bullets seasons. This salary is contracted, not money already paid.",
-    "text": "Anthony Davis' $62.8 million in 2027-28 would be the highest single-season salary in Wizards history, breaking his own mark of $58.5 million in 2026-27.",
+    "scope_note": "Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. This salary is contracted, not money already paid.",
+    "text": "Anthony Davis' $62.8 million in 2027-28 would be the highest single-season salary in Warriors history, passing Stephen Curry's $62.6 million (2026-27).",
     "type": "sets",
+    "value": 62786682
+   },
+   {
+    "ahead": null,
+    "comparison_size": 8,
+    "contracted": true,
+    "family": "rank_shift",
+    "id": "74a3d33eac1a3fb6",
+    "key": "team_high_becomes|Anthony Davis|2027-28",
+    "lead": null,
+    "margin": null,
+    "previous_holder": null,
+    "rank": 1,
+    "scope_note": "Same franchise in consecutive seasons. Roster of 8 players with a salary on file.",
+    "text": "Anthony Davis would be the Warriors' highest-paid player in 2027-28 after ranking second on the roster in 2026-27.",
+    "type": "rank_shift",
     "value": 62786682
    }
   ],
@@ -36495,7 +36511,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 530,
+    "comparison_size": 528,
     "contracted": false,
     "family": "franchise",
     "id": "7425b60dff349df2",
@@ -36507,9 +36523,9 @@
      "season": "2026-27",
      "value": 62587158
     },
-    "rank": 3,
+    "rank": 4,
     "scope_note": "Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid.",
-    "text": "Jimmy Butler's $56.8 million in 2026-27 is the third-highest single-season salary in Warriors history, behind Stephen Curry and Stephen Curry.",
+    "text": "Jimmy Butler's $56.8 million in 2026-27 is the fourth-highest single-season salary in Warriors history, behind Stephen Curry's $62.6 million (2026-27).",
     "type": "approaches",
     "value": 56832773
    }
@@ -67095,7 +67111,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 530,
+    "comparison_size": 528,
     "contracted": false,
     "family": "franchise",
     "id": "627366a7721cb0d7",
@@ -67157,22 +67173,18 @@
    },
    {
     "ahead": null,
-    "comparison_size": 531,
+    "comparison_size": 8,
     "contracted": true,
-    "family": "franchise",
-    "id": "f6bc691d9b303147",
-    "key": "franchise|GSW|Stephen Curry|2027-28",
+    "family": "rank_shift",
+    "id": "9c40115e2a8e75d7",
+    "key": "team_high_ceases|Stephen Curry|2027-28",
     "lead": null,
-    "margin": -6887158,
-    "previous_holder": {
-     "player": "Stephen Curry",
-     "season": "2026-27",
-     "value": 62587158
-    },
-    "rank": 5,
-    "scope_note": "Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. This salary is contracted, not money already paid.",
-    "text": "Stephen Curry's $55.7 million in 2027-28 would be the fifth-highest single-season salary in Warriors history, behind his own $62.6 million (2026-27).",
-    "type": "approaches",
+    "margin": null,
+    "previous_holder": null,
+    "rank": 2,
+    "scope_note": "Same franchise in consecutive seasons. Roster of 8 players with a salary on file.",
+    "text": "Stephen Curry would be no longer the Warriors' highest-paid player in 2027-28 after holding that spot in 2026-27.",
+    "type": "rank_shift",
     "value": 55700000
    }
   ],
@@ -67299,7 +67311,7 @@
    },
    {
     "ahead": null,
-    "comparison_size": 531,
+    "comparison_size": 529,
     "contracted": true,
     "family": "franchise",
     "id": "8b567a536d6c2e75",
@@ -67315,6 +67327,22 @@
     "scope_note": "Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. This salary is contracted, not money already paid.",
     "text": "Stephen Curry's $60.2 million in 2028-29 would be the second-highest single-season salary in Warriors history, behind his own $62.6 million (2026-27).",
     "type": "approaches",
+    "value": 60156000
+   },
+   {
+    "ahead": null,
+    "comparison_size": 5,
+    "contracted": true,
+    "family": "rank_shift",
+    "id": "0c9faaf2b3cfd5dc",
+    "key": "team_high_becomes|Stephen Curry|2028-29",
+    "lead": null,
+    "margin": null,
+    "previous_holder": null,
+    "rank": 1,
+    "scope_note": "Same franchise in consecutive seasons. Roster of 5 players with a salary on file.",
+    "text": "Stephen Curry would be the Warriors' highest-paid player in 2028-29 after ranking second on the roster in 2027-28.",
+    "type": "rank_shift",
     "value": 60156000
    }
   ],
@@ -69959,22 +69987,38 @@
    },
    {
     "ahead": null,
-    "comparison_size": 550,
+    "comparison_size": 552,
     "contracted": false,
     "family": "franchise",
     "id": "d3c4e09618babaf8",
     "key": "franchise|WAS|Trae Young|2026-27",
     "lead": null,
-    "margin": -8968266,
+    "margin": -4638150,
     "previous_holder": {
      "player": "Anthony Davis",
-     "season": "2026-27",
-     "value": 58456566
+     "season": "2025-26",
+     "value": 54126450
     },
-    "rank": 3,
+    "rank": 2,
     "scope_note": "Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Wizards franchise history here includes the Washington Bullets seasons.",
-    "text": "Trae Young's $49.5 million in 2026-27 is the third-highest single-season salary in Wizards history, behind Anthony Davis and Anthony Davis.",
+    "text": "Trae Young's $49.5 million in 2026-27 is the second-highest single-season salary in Wizards history, behind Anthony Davis' $54.1 million (2025-26).",
     "type": "approaches",
+    "value": 49488300
+   },
+   {
+    "ahead": null,
+    "comparison_size": 21,
+    "contracted": false,
+    "family": "rank_shift",
+    "id": "a77d5953663d533c",
+    "key": "team_high_becomes|Trae Young|2026-27",
+    "lead": null,
+    "margin": null,
+    "previous_holder": null,
+    "rank": 1,
+    "scope_note": "Same franchise in consecutive seasons. Roster of 21 players with a salary on file.",
+    "text": "Trae Young is the Wizards' highest-paid player in 2026-27 after ranking second on the roster in 2025-26.",
+    "type": "rank_shift",
     "value": 49488300
    }
   ],
@@ -70057,21 +70101,21 @@
    },
    {
     "ahead": null,
-    "comparison_size": 551,
+    "comparison_size": 553,
     "contracted": true,
     "family": "franchise",
     "id": "56f7a6bd14dfad79",
     "key": "franchise|WAS|Trae Young|2027-28",
     "lead": null,
-    "margin": -7978500,
+    "margin": -3648384,
     "previous_holder": {
      "player": "Anthony Davis",
-     "season": "2026-27",
-     "value": 58456566
+     "season": "2025-26",
+     "value": 54126450
     },
-    "rank": 3,
+    "rank": 2,
     "scope_note": "Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Wizards franchise history here includes the Washington Bullets seasons. This salary is contracted, not money already paid.",
-    "text": "Trae Young's $50.5 million in 2027-28 would be the third-highest single-season salary in Wizards history, behind Anthony Davis and Anthony Davis.",
+    "text": "Trae Young's $50.5 million in 2027-28 would be the second-highest single-season salary in Wizards history, behind Anthony Davis' $54.1 million (2025-26).",
     "type": "approaches",
     "value": 50478066
    }
@@ -70155,38 +70199,22 @@
    },
    {
     "ahead": null,
-    "comparison_size": 551,
+    "comparison_size": 553,
     "contracted": true,
     "family": "franchise",
     "id": "ff8df680e4a19806",
     "key": "franchise|WAS|Trae Young|2028-29",
     "lead": null,
-    "margin": -4019436,
+    "margin": 310680,
     "previous_holder": {
      "player": "Anthony Davis",
-     "season": "2026-27",
-     "value": 58456566
+     "season": "2025-26",
+     "value": 54126450
     },
-    "rank": 2,
-    "scope_note": "Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Wizards franchise history here includes the Washington Bullets seasons. This salary is contracted, not money already paid.",
-    "text": "Trae Young's $54.4 million in 2028-29 would be the second-highest single-season salary in Wizards history, behind Anthony Davis' $58.5 million (2026-27).",
-    "type": "approaches",
-    "value": 54437130
-   },
-   {
-    "ahead": null,
-    "comparison_size": 5,
-    "contracted": true,
-    "family": "rank_shift",
-    "id": "98ee33edd9790498",
-    "key": "team_high_becomes|Trae Young|2028-29",
-    "lead": null,
-    "margin": null,
-    "previous_holder": null,
     "rank": 1,
-    "scope_note": "Same franchise in consecutive seasons. Roster of 5 players with a salary on file.",
-    "text": "Trae Young would be the Wizards' highest-paid player in 2028-29 after ranking second on the roster in 2027-28.",
-    "type": "rank_shift",
+    "scope_note": "Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Wizards franchise history here includes the Washington Bullets seasons. This salary is contracted, not money already paid.",
+    "text": "Trae Young's $54.4 million in 2028-29 would be the highest single-season salary in Wizards history, passing Anthony Davis' $54.1 million (2025-26).",
+    "type": "sets",
     "value": 54437130
    }
   ],
@@ -70349,22 +70377,22 @@
    },
    {
     "ahead": null,
-    "comparison_size": 551,
+    "comparison_size": 553,
     "contracted": true,
     "family": "franchise",
     "id": "f78668a0730fa687",
     "key": "franchise|WAS|Trae Young|2029-30",
     "lead": null,
-    "margin": -60372,
+    "margin": 4269744,
     "previous_holder": {
      "player": "Anthony Davis",
-     "season": "2026-27",
-     "value": 58456566
+     "season": "2025-26",
+     "value": 54126450
     },
-    "rank": 2,
+    "rank": 1,
     "scope_note": "Comparison set covers seasons through 2026-27; contracted future seasons are excluded because that money has not been paid. Wizards franchise history here includes the Washington Bullets seasons. This salary is contracted, not money already paid.",
-    "text": "Trae Young's $58.4 million in 2029-30 would be the second-highest single-season salary in Wizards history, behind Anthony Davis' $58.5 million (2026-27).",
-    "type": "approaches",
+    "text": "Trae Young's $58.4 million in 2029-30 would be the highest single-season salary in Wizards history, passing Anthony Davis' $54.1 million (2025-26).",
+    "type": "sets",
     "value": 58396194
    },
    {
@@ -74177,7 +74205,7 @@
  },
  "meta": {
   "current_season": "2026-27",
-  "factoid_count": 3733,
+  "factoid_count": 3735,
   "families": [
    "cap_context",
    "career_earnings",
