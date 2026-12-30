@@ -1314,6 +1314,33 @@ table.player-season-table tbody tr.ps-contracted td.ps-salary {
    and the sort bindings carry over untouched.
    ========================================================================== */
 
+/* Long lists: every row is in the table, the later ones hidden until asked for */
+table.nba-table tbody tr[hidden],
+.more-rows[hidden] {
+  display: none !important;
+}
+
+.sort-bar,
+table.nba-table .row-more {
+  display: none;
+}
+
+.more-rows {
+  display: block;
+  width: 100%;
+  max-width: 28rem;
+  min-height: 44px;
+  margin: 1rem auto;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--accent);
+  background: var(--surface);
+  border: 1px solid var(--accent);
+  border-radius: 10px;
+  cursor: pointer;
+}
+
 @media (max-width: 860px) {
   .main-content {
     padding: .8rem .7rem 2.5rem;
@@ -1331,100 +1358,82 @@ table.player-season-table tbody tr.ps-contracted td.ps-salary {
     overflow: visible;
   }
 
-  /* the sort rail below needs saying, now that it is no longer a table head */
-  .table-wrapper::before {
-    content: "Sort by";
-    display: block;
-    font-family: var(--mono);
-    font-size: .52rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: .06em;
-    color: var(--text-secondary);
-    margin-bottom: .25rem;
-  }
-
   table.nba-table {
     display: block;
     min-width: 0;
-    font-size: .82rem;
+    font-size: 14px;
   }
 
-  /* header row → wrapping rail of sort chips */
-  table.nba-table thead,
-  table.nba-table thead tr {
-    display: block;
+  /* the headings become the "Sort by" menu above the list (renderSortBar) */
+  table.nba-table thead {
+    display: none;
   }
 
-  /* one scrolling line rather than a wrapping block: a second wrapped chip
-     field under the column toggles reads as duplicate furniture */
-  table.nba-table thead tr {
+  .sort-bar {
     display: flex;
-    flex-wrap: nowrap;
-    gap: .3rem;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    padding-bottom: .3rem;
+    align-items: center;
+    gap: .5rem;
     margin-bottom: .6rem;
+    font-size: 14px;
   }
 
-  table.nba-table thead th {
-    position: static;
-    display: inline-block;
-    flex: 0 0 auto;
+  .sort-bar select {
+    flex: 1;
+    min-width: 0;
+    min-height: 44px;
+    padding: 0 .6rem;
+    font: 500 16px var(--sans, inherit);
+    color: var(--text);
+    background: var(--surface);
     border: 1px solid var(--border);
-    border-radius: 8px;
+    border-radius: 9px;
+  }
+
+  .sort-bar button {
+    min-height: 44px;
+    padding: 0 .8rem;
+    font-size: 14px;
+    font-family: inherit;
+    color: var(--text);
     background: var(--surface);
-    padding: .26rem .55rem;
-    font-size: .62rem;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    white-space: nowrap;
   }
 
-  table.nba-table thead th:not([data-sort]) {
-    opacity: .55;
-    cursor: default;
-  }
-
-  /* the desktop sticky-column rules are :nth-child based, so they outrank the
-     plain element selectors above — unstick them explicitly */
-  table.nba-table thead th:nth-child(1),
-  table.nba-table thead th:nth-child(2) {
-    position: static;
-    left: auto;
-    z-index: auto;
-    background: var(--surface);
-  }
-
-  table.nba-table thead th.sorted:nth-child(1),
-  table.nba-table thead th.sorted:nth-child(2) {
-    background: var(--accent);
-  }
-
-  table.nba-table thead th.sorted {
-    background: var(--accent);
-    border-color: var(--accent);
-    color: #fff;
-  }
-
-  table.nba-table thead th.sorted .sort-arrow {
-    opacity: .9;
-  }
-
-  /* rows → cards */
+  /* rows → two lines: rank, name and salary; then season, team, age and the
+     figure the list is sorted by. The rest opens under them. */
   table.nba-table tbody {
     display: block;
   }
 
   table.nba-table tbody tr {
-    display: block;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: .7rem;
+    position: relative;
     background: var(--surface);
     border: 1px solid var(--border);
-    border-radius: 12px;
-    padding: .65rem .8rem .2rem;
-    margin-bottom: .6rem;
+    border-radius: 10px;
+    padding: .1rem .7rem .4rem;
+    margin-bottom: .35rem;
   }
 
   table.nba-table tbody tr:last-child {
     border-bottom: 1px solid var(--border);
+  }
+
+  /* line breaks: after the salary, and before the opened figures */
+  table.nba-table tbody tr::before,
+  table.nba-table tbody tr.open::after {
+    content: "";
+    flex: 0 0 100%;
+    order: 4;
+  }
+
+  table.nba-table tbody tr.open::after {
+    order: 7;
   }
 
   /* each row is its own card surface here, so the stripe has nothing to do */
@@ -1433,55 +1442,42 @@ table.player-season-table tbody tr.ps-contracted td.ps-salary {
     background: var(--surface);
   }
 
+  table.nba-table tbody tr td,
   table.nba-table tbody tr:nth-child(even) td:nth-child(1),
-  table.nba-table tbody tr:nth-child(even) td:nth-child(2) {
-    background: none;
-  }
-
-  /* every cell is a label/value line... */
-  table.nba-table tbody td {
-    position: static;
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: .8rem;
-    width: auto;
-    max-width: none;
-    padding: .3rem 0;
-    border-bottom: 1px solid var(--border);
-    text-align: right;
-    white-space: normal;
-    overflow: visible;
-  }
-
-  table.nba-table tbody td:nth-child(1),
-  table.nba-table tbody td:nth-child(2) {
+  table.nba-table tbody tr:nth-child(even) td:nth-child(2),
+  table.nba-table tbody tr:hover td:nth-child(1),
+  table.nba-table tbody tr:hover td:nth-child(2) {
     position: static;
     left: auto;
     z-index: auto;
     background: none;
-    width: auto;
   }
 
-  table.nba-table tbody tr:hover td:nth-child(1),
-  table.nba-table tbody tr:hover td:nth-child(2) {
-    background: none;
+  /* a folded figure: "PPG 28.4", shown when the row is open */
+  table.nba-table tbody td {
+    display: none;
+    order: 8;
+    width: auto;
+    max-width: none;
+    padding: 0;
+    min-height: 26px;
+    align-items: center;
+    gap: .3rem;
+    border: 0;
+    text-align: left;
+    white-space: normal;
+    overflow: visible;
+  }
+
+  table.nba-table tbody tr.open td {
+    display: inline-flex;
   }
 
   table.nba-table tbody td::before {
     content: attr(data-label);
-    font-family: var(--mono);
-    font-size: .58rem;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: .05em;
     color: var(--text-secondary);
-    text-align: left;
-    flex-shrink: 0;
-  }
-
-  table.nba-table tbody td:last-child {
-    border-bottom: none;
+    font-family: inherit;
+    font-weight: 400;
   }
 
   table.nba-table tbody td.clickable:hover {
@@ -1489,45 +1485,98 @@ table.player-season-table tbody tr.ps-contracted td.ps-salary {
     color: inherit;
   }
 
-  /* ...except rank and player, which share the card's head line */
+  /* the first line */
   table.nba-table tbody td.rank,
-  table.nba-table tbody td.player-name {
-    display: inline;
-    padding: 0;
-    border-bottom: none;
-    background: none;
-  }
-
-  table.nba-table tbody td.rank::before,
-  table.nba-table tbody td.player-name::before {
-    content: none;
+  table.nba-table tbody td.player-name,
+  table.nba-table tbody td.col-salary {
+    display: flex;
+    min-height: 40px;
   }
 
   table.nba-table tbody td.rank {
-    font-size: .74rem;
-    margin-right: .35rem;
+    order: 1;
+    flex: 0 0 auto;
+    width: auto;
+    min-width: 0;
+    font-size: 14px;
+    margin-right: -.2rem;
   }
 
   table.nba-table tbody td.player-name {
-    font-size: .95rem;
+    order: 2;
+    flex: 1 1 40%;
+    min-width: 0;
+    font-size: 16px;
     font-weight: 700;
   }
 
-  /* the head line needs its own rule under the name, drawn on the first
-     labelled cell that follows */
-  table.nba-table tbody td.player-name + td {
-    margin-top: .45rem;
-    border-top: 1px solid var(--border);
-    padding-top: .4rem;
+  table.nba-table tbody td.player-name a {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 44px;
+    margin: -2px 0;
+    line-height: 1.2;
+  }
+
+  table.nba-table tbody td.col-salary {
+    order: 3;
+    font-size: 15px;
+  }
+
+  table.nba-table tbody td.rank::before,
+  table.nba-table tbody td.player-name::before,
+  table.nba-table tbody td.col-salary::before,
+  table.nba-table tbody td.col-season::before,
+  table.nba-table tbody td.col-team::before,
+  table.nba-table tbody td.row-more::before {
+    content: none;
+  }
+
+  /* the second line */
+  table.nba-table tbody td.col-season,
+  table.nba-table tbody td.col-team,
+  table.nba-table tbody td.col-age,
+  table.nba-table tbody td.is-sorted:not(.col-salary):not(.player-name) {
+    display: inline-flex;
+    order: 5;
+  }
+
+  table.nba-table tbody td.row-more {
+    display: inline-flex;
+    order: 6;
+    margin-left: auto;
+  }
+
+  table.nba-table .row-more button {
+    min-height: 30px;
+    padding: 0 .1rem 0 .7rem;
+    font-size: 14px;
+    font-family: inherit;
+    color: var(--accent);
+    background: none;
+    border: 0;
+    cursor: pointer;
+  }
+
+  table.nba-table .row-more button::after {
+    content: "";
+    display: inline-block;
+    width: .4em;
+    height: .4em;
+    margin-left: .4em;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    transform: translateY(-.15em) rotate(45deg);
+  }
+
+  table.nba-table tr.open .row-more button::after {
+    transform: translateY(.1em) rotate(225deg);
   }
 
   table.nba-table tbody td.awards-cell {
     flex-wrap: wrap;
     row-gap: .2rem;
-  }
-
-  table.nba-table tbody td.salary {
-    font-size: .88rem;
   }
 
   /* the player season table stays a table rather than joining the
@@ -1552,8 +1601,10 @@ table.player-season-table tbody tr.ps-contracted td.ps-salary {
   }
 
   .col-toggle {
-    font-size: .62rem;
-    padding: .28rem .5rem;
+    font-size: 14px;
+    font-family: inherit;
+    padding: .2rem .45rem;
+    min-height: 30px;
   }
 
   .results-header {
@@ -1561,7 +1612,20 @@ table.player-season-table tbody tr.ps-contracted td.ps-salary {
   }
 
   .results-count {
-    font-size: .66rem;
+    font-size: 14px;
+  }
+
+  /* the filter drawer: nothing smaller than 14px */
+  .sidebar h3,
+  .sidebar .filter-label,
+  .sidebar .season-preset-btn,
+  .sidebar .preset-btn,
+  .sidebar .filter-chip,
+  .sidebar .clear-btn,
+  .sidebar .btn,
+  .sidebar .range-sep,
+  .sidebar .chevron {
+    font-size: 14px;
   }
 }
 
