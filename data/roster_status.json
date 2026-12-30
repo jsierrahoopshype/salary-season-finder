@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29T06:06:38.501400",
+ "built": "2026-12-30T06:06:42.097749",
  "season": "2026-27",
  "players": [
   {
@@ -275,7 +275,7 @@
   },
   {
    "player": "Anthony Davis",
-   "team": "WAS",
+   "team": "GSW",
    "contract": "guaranteed",
    "current_salary": 58456566,
    "dead_money": [],
@@ -1479,7 +1479,7 @@
   },
   {
    "player": "Draymond Green",
-   "team": "GSW",
+   "team": "WAS",
    "contract": "guaranteed",
    "current_salary": 27678571,
    "dead_money": [],
@@ -3318,7 +3318,7 @@
   },
   {
    "player": "Kristaps Porzingis",
-   "team": "GSW",
+   "team": "WAS",
    "contract": "guaranteed",
    "current_salary": 20000000,
    "dead_money": [],
@@ -3833,7 +3833,7 @@
   },
   {
    "player": "Moses Moody",
-   "team": "GSW",
+   "team": "WAS",
    "contract": "guaranteed",
    "current_salary": 12500000,
    "dead_money": [],
