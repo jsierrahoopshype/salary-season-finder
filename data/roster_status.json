@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31T06:06:29.024703",
+ "built": "2027-01-01T06:06:30.229291",
  "season": "2026-27",
  "players": [
   {
@@ -293,11 +293,16 @@
   },
   {
    "player": "Anthony Gill",
-   "team": "WAS",
-   "contract": "non_guaranteed",
-   "current_salary": 3066143,
-   "dead_money": [],
-   "total": 3066143,
+   "team": null,
+   "contract": "dead_money_only",
+   "current_salary": 0,
+   "dead_money": [
+    {
+     "team": "WAS",
+     "amount": 1321613
+    }
+   ],
+   "total": 1321613,
    "birth_date": "1992-10-17"
   },
   {
@@ -5133,10 +5138,15 @@
   },
   {
    "player": "Tristan Vukcevic",
-   "team": "WAS",
-   "contract": "guaranteed",
-   "current_salary": 3000000,
-   "dead_money": [],
+   "team": null,
+   "contract": "dead_money_only",
+   "current_salary": 0,
+   "dead_money": [
+    {
+     "team": "WAS",
+     "amount": 3000000
+    }
+   ],
    "total": 3000000,
    "birth_date": "2003-03-11"
   },
